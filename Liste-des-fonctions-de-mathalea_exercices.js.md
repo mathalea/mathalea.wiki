@@ -9,9 +9,25 @@
 <dt><a href="#Heures_decimales">Heures_decimales()</a></dt>
 <dd></dd>
 <dt><a href="#Somme_de_durees">Somme_de_durees()</a></dt>
-<dd></dd>
+<dd><p>Additions de durées de différents : </p>
+<ul>
+<li>MS+MS=1hMS sans retenue sur les s</li>
+<li>MS+MS=1hMS avec retenue</li>
+<li>HM+HM avec retenue</li>
+<li>HMS+HMS avec retenue sur les min</li>
+<li>HMS+HMS avec retenues min et s</li>
+</ul>
+</dd>
 <dt><a href="#Calculs_de_durees_ou_d_horaires">Calculs_de_durees_ou_d_horaires()</a></dt>
-<dd></dd>
+<dd><p>Problèmes où il faut calculer la durée d&#39;un évèbement ou un horaire.
+Paramétrage possible : </p>
+<ul>
+<li>1 : calculs de durées </li>
+<li>2 : calculer l&#39;heure de début</li>
+<li>3 : calculer l&#39;heure de fin</li>
+<li>4 : mélange des 3 types précédents</li>
+</ul>
+</dd>
 <dt><a href="#Exercice_decomposer_en_facteurs_premiers">Exercice_decomposer_en_facteurs_premiers()</a></dt>
 <dd></dd>
 <dt><a href="#Tables_de_multiplications">Tables_de_multiplications()</a></dt>
@@ -224,11 +240,25 @@ Classe parente de tous les exercices
 <a name="Somme_de_durees"></a>
 
 ## Somme\_de\_durees()
+Additions de durées de différents : 
+* MS+MS=1hMS sans retenue sur les s
+* MS+MS=1hMS avec retenue
+* HM+HM avec retenue
+* HMS+HMS avec retenue sur les min
+* HMS+HMS avec retenues min et s
+
 **Kind**: global function  
 **Auteur**: Rémi Angot  
 <a name="Calculs_de_durees_ou_d_horaires"></a>
 
 ## Calculs\_de\_durees\_ou\_d\_horaires()
+Problèmes où il faut calculer la durée d'un évèbement ou un horaire.
+Paramétrage possible : 
+* 1 : calculs de durées 
+* 2 : calculer l'heure de début
+* 3 : calculer l'heure de fin
+* 4 : mélange des 3 types précédents
+
 **Kind**: global function  
 **Auteur**: Rémi Angot  
 <a name="Exercice_decomposer_en_facteurs_premiers"></a>

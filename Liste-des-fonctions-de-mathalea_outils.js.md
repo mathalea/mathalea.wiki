@@ -9,11 +9,6 @@
 <dd><p>Utilise this.liste_questions et this.liste_corrections pour remplir this.contenu et this.contenu_correction</p>
 <p>La liste des questions devient une liste HTML ou LaTeX avec html_ligne() ou tex_paragraphe()</p>
 </dd>
-<dt><del><a href="#mg32_to_contenu">mg32_to_contenu(argument)</a></del></dt>
-<dd><p>Utilise this.liste_questions et this.liste_corrections pour remplir this.contenu et this.contenu_correction</p>
-<p>La liste des questions devient une liste HTML ou LaTeX avec html_ligne() </p>
-<p><strong>Doit être remplacée par liste_de_question_to_contenu()</strong></p>
-</dd>
 <dt><a href="#creer_couples">creer_couples(E1, E2, nombre_de_couples_min)</a></dt>
 <dd><p>Créé tous les couples possibles avec un élément de E1 et un élément de E2.
 L&#39;ordre est pris en compte, donc on pourra avoir (3,4) et (4,3).
@@ -236,24 +231,6 @@ La liste des questions devient une liste HTML ou LaTeX avec html\_enumerate() ou
 Utilise this.liste\_questions et this.liste\_corrections pour remplir this.contenu et this.contenu_correction
 
 La liste des questions devient une liste HTML ou LaTeX avec html\_ligne() ou tex\_paragraphe()
-
-**Kind**: global function  
-**Author**: Rémi Angot  
-
-| Param | Type |
-| --- | --- |
-| argument | <code>exercice</code> | 
-
-<a name="mg32_to_contenu"></a>
-
-## ~~mg32\_to\_contenu(argument)~~
-***Deprecated***
-
-Utilise this.liste\_questions et this.liste\_corrections pour remplir this.contenu et this.contenu_correction
-
-La liste des questions devient une liste HTML ou LaTeX avec html\_ligne() 
-
-**Doit être remplacée par liste_de_question_to_contenu()**
 
 **Kind**: global function  
 **Author**: Rémi Angot  
