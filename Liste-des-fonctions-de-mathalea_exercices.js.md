@@ -5,9 +5,19 @@
 <dd><p>Classe parente de tous les exercices</p>
 </dd>
 <dt><a href="#Conversions_de_durees">Conversions_de_durees()</a></dt>
-<dd></dd>
+<dd><p>Conversions de durées.</p>
+<ul>
+<li>1 : H vers min ou H ou min ou Hmin vers s </li>
+<li>2 : h vers j-h</li>
+<li>3 : s vers HMS</li>
+<li>4 : h vers semaines j h</li>
+<li>5 : toutes les conversions</li>
+</ul>
+</dd>
 <dt><a href="#Heures_decimales">Heures_decimales()</a></dt>
-<dd></dd>
+<dd><p>Convertir une heure décimale dans le format HMS</p>
+<p>La partie décimale est 25, 75 ou un seul chiffre</p>
+</dd>
 <dt><a href="#Somme_de_durees">Somme_de_durees()</a></dt>
 <dd><p>Additions de durées de différents : </p>
 <ul>
@@ -28,56 +38,85 @@ Paramétrage possible : </p>
 <li>4 : mélange des 3 types précédents</li>
 </ul>
 </dd>
-<dt><a href="#Exercice_decomposer_en_facteurs_premiers">Exercice_decomposer_en_facteurs_premiers()</a></dt>
-<dd></dd>
 <dt><a href="#Tables_de_multiplications">Tables_de_multiplications()</a></dt>
-<dd></dd>
+<dd><p>Tables de multiplications classiques, à trou ou un mélange des deux.</p>
+<p>Par défaut ce sont les tables de 2 à 9 mais on peut choisir les tables que l&#39;on veut</p>
+</dd>
 <dt><a href="#Tables_de_divisions">Tables_de_divisions()</a></dt>
-<dd></dd>
+<dd><p>Tables de divisions classiques, à trou ou un mélange des deux.</p>
+<p>Par défaut ce sont les tables de 2 à 9 mais on peut choisir les tables que l&#39;on veut</p>
+</dd>
 <dt><a href="#Tables_de_multiplications_et_divisions">Tables_de_multiplications_et_divisions()</a></dt>
-<dd></dd>
+<dd><p>Tables de multiplications et de divisions classiques, à trou ou un mélange des deux.</p>
+<p>Par défaut ce sont les tables de 2 à 9 mais on peut choisir les tables que l&#39;on veut</p>
+</dd>
 <dt><a href="#Quatre_operations">Quatre_operations()</a></dt>
-<dd></dd>
+<dd><p>Mélange équitable d&#39;additions, de soustractions, de multiplications et de divisions </p>
+<ul>
+<li>Niveau 1 Addition 2 chiffres + 1 chiffre, soustraction 2 chiffres - 1 chiffre, tables de 2 à 5</li>
+<li>Niveau 2 Addition 2 chiffres + 2 chiffres ne dépassant pas 100, soustraction dont le résultat est entre 11 et 19, tables de 6 à 9</li>
+<li>Niveau 3 Addition 2 chiffre + 2 chiffres dépassant 100, soustraction dont le résultat est entre 21 et 39, table de 7, 8, 11 ou 12,</li>
+</ul>
+</dd>
 <dt><a href="#Ajouter9">Ajouter9()</a></dt>
-<dd></dd>
+<dd><p>Un nombre à 2 chiffres (non multiple de 10) + 9</p>
+</dd>
 <dt><a href="#Soustraire9">Soustraire9()</a></dt>
-<dd></dd>
+<dd><p>Un nombre à 2 chiffres ne terminant pas par 9 - 9</p>
+</dd>
 <dt><a href="#Ajouter11">Ajouter11()</a></dt>
-<dd></dd>
+<dd><p>Un nombre à 2 chiffres non multiple de 10 + 11</p>
+</dd>
 <dt><a href="#Soustraire11">Soustraire11()</a></dt>
-<dd></dd>
+<dd><p>Un nombre à 2 chiffres -11</p>
+</dd>
 <dt><a href="#Somme_de_deux_nombres_maries">Somme_de_deux_nombres_maries()</a></dt>
-<dd></dd>
+<dd><p>Somme de deux nombres dont les chiffres des unités sont des compléments à 10</p>
+</dd>
 <dt><a href="#Somme_de_deux_nombres_maries_et_un_entier">Somme_de_deux_nombres_maries_et_un_entier()</a></dt>
-<dd></dd>
+<dd><p>Somme de 3 nombres dont 2 ont des chiffres des unités compléments à 10</p>
+</dd>
 <dt><a href="#Exercice_numeration_entier">Exercice_numeration_entier()</a></dt>
-<dd></dd>
+<dd><p>Le nombre de dizaines, centaines et milliers étant donné, il faut écrire le nombre.</p>
+<p>2 fois sur 5 il y a chevauchement entre les classes</p>
+</dd>
 <dt><a href="#Decomposition_nombre_decimal">Decomposition_nombre_decimal()</a></dt>
-<dd></dd>
+<dd><p>Des questions sur le nombre ou le chiffre de centaines, de dizaines, de dixièmes, de centièmes...</p>
+</dd>
 <dt><a href="#Complement_a_100">Complement_a_100()</a></dt>
-<dd></dd>
+<dd><p>100-...=</p>
+</dd>
 <dt><a href="#Complement_a_une_dizaine">Complement_a_une_dizaine()</a></dt>
-<dd></dd>
+<dd><p>Une soustraction dont le premier terme est un multiple de 10</p>
+</dd>
 <dt><a href="#Diviser_par_10_100_1000">Diviser_par_10_100_1000()</a></dt>
-<dd></dd>
+<dd><p>Division d&#39;un entier par 10, 100, 1000</p>
+</dd>
 <dt><a href="#Diviser_decimal_par_10_100_1000">Diviser_decimal_par_10_100_1000()</a></dt>
-<dd></dd>
+<dd><p>Un entier à un 1 ou 2 chiffres, un nombre décimal avec une partie décimale à un ou 2 chiffres à diviser par 10, 100 ou 1000</p>
+</dd>
 <dt><a href="#Moitie">Moitie()</a></dt>
-<dd></dd>
+<dd><p>Calculer la moitié d&#39;un nombre pair, d&#39;un impair inférieur à 20, d&#39;un multiple de 200, d&#39;un nombre de la forme a00 avec a impair, d&#39;un nombre de la forme
+ a,b avec a et b pairs ou 1xx avec xx un nombre pair</p>
+</dd>
 <dt><a href="#Tiers">Tiers()</a></dt>
-<dd></dd>
+<dd><p>Calculer le tiers d&#39;un multiple de 3, d&#39;un multiple de 300, d&#39;un multiple de 30 ou d&#39;un nombre a,b avec a et b multiples de 3</p>
+</dd>
 <dt><a href="#Quart">Quart()</a></dt>
-<dd></dd>
+<dd><p>Calculer le quart d&#39;un multiple de 4, d&#39;un impair, d&#39;un multiple de 400, d&#39;un multiple de 40, d&#39;un nombre a,b avec a et b multiples de 4</p>
+</dd>
 <dt><a href="#Double_moitie_tiers_triple">Double_moitie_tiers_triple()</a></dt>
-<dd></dd>
+<dd><p>Calculer le double ou le triple d&#39;un nombre, calculer la moitié d&#39;un nombre pair ou le tiers d&#39;un multiple de 3</p>
+</dd>
 <dt><a href="#Exercice_tables_de_multiplications_et_multiples_de_10">Exercice_tables_de_multiplications_et_multiples_de_10()</a></dt>
-<dd></dd>
+<dd><p>Les 2 facteurs peuvent terminer par aucun, 1, 2 ou 3 zéros</p>
+</dd>
 <dt><a href="#Exercice_tables_de_multiplications_et_decimaux">Exercice_tables_de_multiplications_et_decimaux()</a></dt>
-<dd></dd>
+<dd><p>Multiplier deux nombres décimaux</p>
+</dd>
 <dt><a href="#Exercice_tables_d_additions">Exercice_tables_d_additions()</a></dt>
-<dd></dd>
-<dt><a href="#Exercice_additions_relatifs">Exercice_additions_relatifs()</a></dt>
-<dd></dd>
+<dd><p>Additionner deux entiers</p>
+</dd>
 <dt><a href="#Exercice_additions_relatifs_a_trou">Exercice_additions_relatifs_a_trou()</a></dt>
 <dd></dd>
 <dt><a href="#Exercice_soustractions_relatifs">Exercice_soustractions_relatifs()</a></dt>
@@ -230,11 +269,22 @@ Classe parente de tous les exercices
 <a name="Conversions_de_durees"></a>
 
 ## Conversions\_de\_durees()
+Conversions de durées.
+* 1 : H vers min ou H ou min ou Hmin vers s 
+* 2 : h vers j-h
+* 3 : s vers HMS
+* 4 : h vers semaines j h
+* 5 : toutes les conversions
+
 **Kind**: global function  
 **Auteur**: Rémi Angot  
 <a name="Heures_decimales"></a>
 
 ## Heures\_decimales()
+Convertir une heure décimale dans le format HMS
+
+La partie décimale est 25, 75 ou un seul chiffre
+
 **Kind**: global function  
 **Auteur**: Rémi Angot  
 <a name="Somme_de_durees"></a>
@@ -261,129 +311,178 @@ Paramétrage possible :
 
 **Kind**: global function  
 **Auteur**: Rémi Angot  
-<a name="Exercice_decomposer_en_facteurs_premiers"></a>
-
-## Exercice\_decomposer\_en\_facteurs\_premiers()
-**Kind**: global function  
-**Auteur**: Rémi Angot  
 <a name="Tables_de_multiplications"></a>
 
 ## Tables\_de\_multiplications()
+Tables de multiplications classiques, à trou ou un mélange des deux.
+
+Par défaut ce sont les tables de 2 à 9 mais on peut choisir les tables que l'on veut
+
 **Kind**: global function  
 **Auteur**: Rémi Angot  
 <a name="Tables_de_divisions"></a>
 
 ## Tables\_de\_divisions()
+Tables de divisions classiques, à trou ou un mélange des deux.
+
+Par défaut ce sont les tables de 2 à 9 mais on peut choisir les tables que l'on veut
+
 **Kind**: global function  
 **Auteur**: Rémi Angot  
 <a name="Tables_de_multiplications_et_divisions"></a>
 
 ## Tables\_de\_multiplications\_et\_divisions()
+Tables de multiplications et de divisions classiques, à trou ou un mélange des deux.
+
+Par défaut ce sont les tables de 2 à 9 mais on peut choisir les tables que l'on veut
+
 **Kind**: global function  
 **Auteur**: Rémi Angot  
 <a name="Quatre_operations"></a>
 
 ## Quatre\_operations()
+Mélange équitable d'additions, de soustractions, de multiplications et de divisions 
+
+* Niveau 1 Addition 2 chiffres + 1 chiffre, soustraction 2 chiffres - 1 chiffre, tables de 2 à 5
+* Niveau 2 Addition 2 chiffres + 2 chiffres ne dépassant pas 100, soustraction dont le résultat est entre 11 et 19, tables de 6 à 9
+* Niveau 3 Addition 2 chiffre + 2 chiffres dépassant 100, soustraction dont le résultat est entre 21 et 39, table de 7, 8, 11 ou 12,
+
 **Kind**: global function  
 **Auteur**: Rémi Angot  
 <a name="Ajouter9"></a>
 
 ## Ajouter9()
+Un nombre à 2 chiffres (non multiple de 10) + 9
+
 **Kind**: global function  
 **Auteur**: Rémi Angot  
 <a name="Soustraire9"></a>
 
 ## Soustraire9()
+Un nombre à 2 chiffres ne terminant pas par 9 - 9
+
 **Kind**: global function  
 **Auteur**: Rémi Angot  
 <a name="Ajouter11"></a>
 
 ## Ajouter11()
+Un nombre à 2 chiffres non multiple de 10 + 11
+
 **Kind**: global function  
 **Auteur**: Rémi Angot  
 <a name="Soustraire11"></a>
 
 ## Soustraire11()
+Un nombre à 2 chiffres -11
+
 **Kind**: global function  
 **Auteur**: Rémi Angot  
 <a name="Somme_de_deux_nombres_maries"></a>
 
 ## Somme\_de\_deux\_nombres\_maries()
+Somme de deux nombres dont les chiffres des unités sont des compléments à 10
+
 **Kind**: global function  
 **Auteur**: Rémi Angot  
 <a name="Somme_de_deux_nombres_maries_et_un_entier"></a>
 
 ## Somme\_de\_deux\_nombres\_maries\_et\_un\_entier()
+Somme de 3 nombres dont 2 ont des chiffres des unités compléments à 10
+
 **Kind**: global function  
 **Auteur**: Rémi Angot  
 <a name="Exercice_numeration_entier"></a>
 
 ## Exercice\_numeration\_entier()
+Le nombre de dizaines, centaines et milliers étant donné, il faut écrire le nombre.
+
+2 fois sur 5 il y a chevauchement entre les classes
+
 **Kind**: global function  
 **Auteur**: Rémi Angot  
 <a name="Decomposition_nombre_decimal"></a>
 
 ## Decomposition\_nombre\_decimal()
+Des questions sur le nombre ou le chiffre de centaines, de dizaines, de dixièmes, de centièmes...
+
 **Kind**: global function  
 **Auteur**: Rémi Angot  
 <a name="Complement_a_100"></a>
 
 ## Complement\_a\_100()
+100-...=
+
 **Kind**: global function  
 **Auteur**: Rémi Angot  
 <a name="Complement_a_une_dizaine"></a>
 
 ## Complement\_a\_une\_dizaine()
+Une soustraction dont le premier terme est un multiple de 10
+
 **Kind**: global function  
 **Auteur**: Rémi Angot  
 <a name="Diviser_par_10_100_1000"></a>
 
 ## Diviser\_par\_10\_100\_1000()
+Division d'un entier par 10, 100, 1000
+
 **Kind**: global function  
 **Auteur**: Rémi Angot  
 <a name="Diviser_decimal_par_10_100_1000"></a>
 
 ## Diviser\_decimal\_par\_10\_100\_1000()
+Un entier à un 1 ou 2 chiffres, un nombre décimal avec une partie décimale à un ou 2 chiffres à diviser par 10, 100 ou 1000
+
 **Kind**: global function  
 **Auteur**: Rémi Angot  
 <a name="Moitie"></a>
 
 ## Moitie()
+Calculer la moitié d'un nombre pair, d'un impair inférieur à 20, d'un multiple de 200, d'un nombre de la forme a00 avec a impair, d'un nombre de la forme
+ a,b avec a et b pairs ou 1xx avec xx un nombre pair
+
 **Kind**: global function  
 **Auteur**: Rémi Angot  
 <a name="Tiers"></a>
 
 ## Tiers()
+Calculer le tiers d'un multiple de 3, d'un multiple de 300, d'un multiple de 30 ou d'un nombre a,b avec a et b multiples de 3
+
 **Kind**: global function  
 **Auteur**: Rémi Angot  
 <a name="Quart"></a>
 
 ## Quart()
+Calculer le quart d'un multiple de 4, d'un impair, d'un multiple de 400, d'un multiple de 40, d'un nombre a,b avec a et b multiples de 4
+
 **Kind**: global function  
 **Auteur**: Rémi Angot  
 <a name="Double_moitie_tiers_triple"></a>
 
 ## Double\_moitie\_tiers\_triple()
+Calculer le double ou le triple d'un nombre, calculer la moitié d'un nombre pair ou le tiers d'un multiple de 3
+
 **Kind**: global function  
 **Auteur**: Rémi Angot  
 <a name="Exercice_tables_de_multiplications_et_multiples_de_10"></a>
 
 ## Exercice\_tables\_de\_multiplications\_et\_multiples\_de\_10()
+Les 2 facteurs peuvent terminer par aucun, 1, 2 ou 3 zéros
+
 **Kind**: global function  
 **Auteur**: Rémi Angot  
 <a name="Exercice_tables_de_multiplications_et_decimaux"></a>
 
 ## Exercice\_tables\_de\_multiplications\_et\_decimaux()
+Multiplier deux nombres décimaux
+
 **Kind**: global function  
 **Auteur**: Rémi Angot  
 <a name="Exercice_tables_d_additions"></a>
 
 ## Exercice\_tables\_d\_additions()
-**Kind**: global function  
-**Auteur**: Rémi Angot  
-<a name="Exercice_additions_relatifs"></a>
+Additionner deux entiers
 
-## Exercice\_additions\_relatifs()
 **Kind**: global function  
 **Auteur**: Rémi Angot  
 <a name="Exercice_additions_relatifs_a_trou"></a>
