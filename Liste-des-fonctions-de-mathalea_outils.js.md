@@ -219,7 +219,6 @@ et quand toutes seront résolues on continue</p>
 <a name="liste_de_question_to_contenu"></a>
 
 ## liste\_de\_question\_to\_contenu(argument)
-
 Utilise this.liste\_questions et this.liste\_corrections pour remplir this.contenu et this.contenu_correction
 
 La liste des questions devient une liste HTML ou LaTeX avec html\_enumerate() ou tex\_enumerate()
@@ -227,14 +226,13 @@ La liste des questions devient une liste HTML ou LaTeX avec html\_enumerate() ou
 **Kind**: global function  
 **Author**: Rémi Angot  
 
-| Param    | Type                  |
-| -------- | --------------------- |
-| argument | <code>exercice</code> |
+| Param | Type |
+| --- | --- |
+| argument | <code>exercice</code> | 
 
 <a name="liste_de_question_to_contenu_sans_numero"></a>
 
 ## liste\_de\_question\_to\_contenu\_sans\_numero(argument)
-
 Utilise this.liste\_questions et this.liste\_corrections pour remplir this.contenu et this.contenu_correction
 
 La liste des questions devient une liste HTML ou LaTeX avec html\_ligne() ou tex\_paragraphe()
@@ -242,14 +240,13 @@ La liste des questions devient une liste HTML ou LaTeX avec html\_ligne() ou tex
 **Kind**: global function  
 **Author**: Rémi Angot  
 
-| Param    | Type                  |
-| -------- | --------------------- |
-| argument | <code>exercice</code> |
+| Param | Type |
+| --- | --- |
+| argument | <code>exercice</code> | 
 
 <a name="mg32_to_contenu"></a>
 
 ## ~~mg32\_to\_contenu(argument)~~
-
 ***Deprecated***
 
 Utilise this.liste\_questions et this.liste\_corrections pour remplir this.contenu et this.contenu_correction
@@ -261,117 +258,103 @@ La liste des questions devient une liste HTML ou LaTeX avec html\_ligne()
 **Kind**: global function  
 **Author**: Rémi Angot  
 
-| Param    | Type                  |
-| -------- | --------------------- |
-| argument | <code>exercice</code> |
+| Param | Type |
+| --- | --- |
+| argument | <code>exercice</code> | 
 
 <a name="creer_couples"></a>
 
 ## creer\_couples(E1, E2, nombre_de_couples_min)
-
 Créé tous les couples possibles avec un élément de E1 et un élément de E2.
 L'ordre est pris en compte, donc on pourra avoir (3,4) et (4,3).
 Si le nombre de couples possibles est inférieur à nombre_de_couples_min alors
-    on concatène 2 fois la même liste mais avec des ordres différents.
+	on concatène 2 fois la même liste mais avec des ordres différents.
 
 **Kind**: global function  
 **Author**: Rémi Angot  
 
-| Param                 | Type               | Default         | Description                 |
-| --------------------- | ------------------ | --------------- | --------------------------- |
-| E1                    | <code>liste</code> |                 | Liste                       |
-| E2                    | <code>liste</code> |                 | Liste                       |
-| nombre_de_couples_min | <code>int</code>   | <code>10</code> | Nombre de couples souhaités |
+| Param | Type | Default | Description |
+| --- | --- | --- | --- |
+| E1 | <code>liste</code> |  | Liste |
+| E2 | <code>liste</code> |  | Liste |
+| nombre_de_couples_min | <code>int</code> | <code>10</code> | Nombre de couples souhaités |
 
 <a name="randint"></a>
 
 ## randint(min, max, liste)
-
 Choisit un nombre au hasard entre min et max sans appartenir à liste\_a\_eviter.
 
 **Kind**: global function  
 **Source**: https://gist.github.com/pc035860/6546661  
 **Author**: Rémi Angot  
 
-| Param | Type               | Description                                   |
-| ----- | ------------------ | --------------------------------------------- |
-| min   | <code>int</code>   |                                               |
-| max   | <code>int</code>   |                                               |
+| Param | Type | Description |
+| --- | --- | --- |
+| min | <code>int</code> |  |
+| max | <code>int</code> |  |
 | liste | <code>liste</code> | Tous les éléments que l'on souhaite supprimer |
 
 **Example**  
-
 ```js
 // Renvoit 1, 2 ou 3
 randint(1,3)
 ```
-
 **Example**  
-
 ```js
 // Renvoit -1 ou 1
 randint(-1,1,[0])
 ```
-
 <a name="enleve_element"></a>
 
 ## enleve\_element(liste, element)
-
 Enlève toutes les occurences d'un élément d'un tableau donné
 
 **Kind**: global function  
 **Author**: Rémi Angot  
 
-| Param   |
-| ------- |
-| liste   |
-| element |
+| Param |
+| --- |
+| liste | 
+| element | 
 
 <a name="choice"></a>
 
 ## choice(liste)
-
 Retourne un élément au hasard de la liste
 
 **Kind**: global function  
 **Author**: Rémi Angot  
 
-| Param | Type               |
-| ----- | ------------------ |
-| liste | <code>liste</code> |
+| Param | Type |
+| --- | --- |
+| liste | <code>liste</code> | 
 
 **Example**  
-
 ```js
 // Renvoit 1, 2 ou 3
 choice[(1,2,3)]
 ```
-
 **Example**  
-
 ```js
 // Renvoit Rémi ou Léa
 choice(['Rémi','Léa'])
 ```
-
 <a name="range1"></a>
 
 ## range1(max, liste)
-
 Créé un tableau avec toutes les valeurs de 1 à max sauf celle de la liste à éviter
 
 **Kind**: global function  
 **Author**: Rémi Angot  
 
-| Param | Type               | Description      |
-| ----- | ------------------ | ---------------- |
-| max   | <code>int</code>   |                  |
+| Param | Type | Description |
+| --- | --- | --- |
+| max | <code>int</code> |  |
 | liste | <code>liste</code> | valeurs à éviter |
 
 <a name="compare_fractions"></a>
 
 ## compare\_fractions()
-
 Fonction de comparaison à utiliser avec tableau.sort(compare_fractions)
 
 Le tableau doit être du type [[num,den],[num2,den2]]
@@ -381,78 +364,62 @@ Le tableau doit être du type [[num,den],[num2,den2]]
 <a name="ecriture_nombre_relatif"></a>
 
 ## ecriture\_nombre\_relatif()
-
 Ajoute les parenthèses et le signe
 
 **Kind**: global function  
 **Auteur**: Rémi Angot  
 **Example**  
-
 ```js
 //(+3) ou (-3)
 ```
-
 <a name="ecriture_algebrique"></a>
 
 ## ecriture\_algebrique()
-
 Ajoute le + devant les nombres positifs
 
 **Kind**: global function  
 **Auteur**: Rémi Angot  
 **Example**  
-
 ```js
 //+3 ou -3
 ```
-
 <a name="ecriture_parenthese_si_negatif"></a>
 
 ## ecriture\_parenthese\_si\_negatif()
-
 Ajoute des parenthèses aux nombres négatifs
 
 **Kind**: global function  
 **Auteur**: Rémi Angot  
 **Example**  
-
 ```js
 // 3 ou (-3)
 ```
-
 <a name="signe"></a>
 
 ## signe()
-
 Retourne le signe d'un nombre
 
 **Kind**: global function  
 **Auteur**: Rémi Angot  
 **Example**  
-
 ```js
 // + ou -
 ```
-
 <a name="somme_des_chiffre"></a>
 
 ## somme\_des\_chiffre()
-
 Retourne un string avec la somme des chiffres
 
 **Kind**: global function  
 **Auteur**: Rémi Angot  
 **Example**  
-
 ```js
 somme_des_chiffres(123)
 // 6
 ```
-
 <a name="arrondi"></a>
 
 ## arrondi()
-
 Retourne l'arrondi (par défaut au centième près)
 
 **Kind**: global function  
@@ -460,7 +427,6 @@ Retourne l'arrondi (par défaut au centième près)
 <a name="abs"></a>
 
 ## abs()
-
 Renvoit la valeur absolue
 
 **Kind**: global function  
@@ -468,7 +434,6 @@ Renvoit la valeur absolue
 <a name="arrondi_virgule"></a>
 
 ## arrondi\_virgule()
-
 Retourne un arrondi sous la forme d'un string avec une virgule comme séparateur décimal
 
 **Kind**: global function  
@@ -476,7 +441,6 @@ Retourne un arrondi sous la forme d'un string avec une virgule comme séparateur
 <a name="pgcd"></a>
 
 ## pgcd()
-
 Renvoit le PGCD de deux nombres
 
 **Kind**: global function  
@@ -484,7 +448,6 @@ Renvoit le PGCD de deux nombres
 <a name="ppcm"></a>
 
 ## ppcm()
-
 Renvoit le PPCM de deux nombres
 
 **Kind**: global function  
@@ -492,7 +455,6 @@ Renvoit le PPCM de deux nombres
 <a name="fraction_simplifiee"></a>
 
 ## fraction\_simplifiee()
-
 Retourne le numérateur et le dénominateur de la fraction passée en argument sous la forme (numérateur,dénominateur)réduite au maximum dans un tableau [numérateur,dénominateur]
 
 **Kind**: global function  
@@ -500,7 +462,6 @@ Retourne le numérateur et le dénominateur de la fraction passée en argument s
 <a name="tex_fraction_reduite"></a>
 
 ## tex\_fraction\_reduite()
-
 Retourne le code LaTeX d'une fraction simplifiée
 
 **Kind**: global function  
@@ -508,7 +469,6 @@ Retourne le code LaTeX d'une fraction simplifiée
 <a name="simplification_de_fraction_avec_etapes"></a>
 
 ## simplification\_de\_fraction\_avec\_etapes()
-
 Simplifie une fraction en montrant les étapes
 Le résultat est un string qui doit être entouré de $ pour le mode mathématiques
 
@@ -517,7 +477,6 @@ Le résultat est un string qui doit être entouré de $ pour le mode mathématiq
 <a name="obtenir_liste_facteurs_premiers"></a>
 
 ## obtenir\_liste\_facteurs\_premiers()
-
 Donne la liste des facteurs premiers d'un nombre
 
 **Kind**: global function  
@@ -525,7 +484,6 @@ Donne la liste des facteurs premiers d'un nombre
 <a name="calcul"></a>
 
 ## calcul()
-
 Utilise Algebrite pour s'assurer qu'il n'y a pas d'erreur dans les calculs avec des décimaux
 
 **Kind**: global function  
@@ -533,7 +491,6 @@ Utilise Algebrite pour s'assurer qu'il n'y a pas d'erreur dans les calculs avec 
 <a name="tex_nombrec"></a>
 
 ## tex\_nombrec()
-
 Utilise Algebrite pour s'assurer qu'il n'y a pas d'erreur dans les calculs avec des décimaux et retourne un string avec la virgule comme séparateur décimal
 
 **Kind**: global function  
@@ -541,7 +498,6 @@ Utilise Algebrite pour s'assurer qu'il n'y a pas d'erreur dans les calculs avec 
 <a name="somme_des_termes_par_signe"></a>
 
 ## somme\_des\_termes\_par\_signe()
-
 Renvoit un tableau (somme des termes positifs, somme des termes négatifs)
 
 **Kind**: global function  
@@ -549,7 +505,6 @@ Renvoit un tableau (somme des termes positifs, somme des termes négatifs)
 <a name="polygone"></a>
 
 ## polygone()
-
 Créé un string de nbsommets caractères dans l'ordre alphabétique et en majuscule qui ne soit pas dans la liste donnée en 2e argument
 
 **Kind**: global function  
@@ -557,7 +512,6 @@ Créé un string de nbsommets caractères dans l'ordre alphabétique et en majus
 <a name="est_deja_donne"></a>
 
 ## est\_deja\_donne()
-
 Vérifie dans une liste si un élément commence par premiersommet et renvoit true si c'est le cas
 
 **Kind**: global function  
@@ -565,55 +519,42 @@ Vérifie dans une liste si un élément commence par premiersommet et renvoit tr
 <a name="lettre_depuis_chiffre"></a>
 
 ## lettre\_depuis\_chiffre()
-
 **Kind**: global function  
 **Auteur**: Rémi Angot  
 **Example**  
-
 ```js
 // 1->A ; 2->B...
 ```
-
 <a name="lettre_minuscule_depuis_chiffre"></a>
 
 ## lettre\_minuscule\_depuis\_chiffre()
-
 **Kind**: global function  
 **Auteur**: Rémi Angot  
 **Example**  
-
 ```js
 // 1->a ; 2->b...
 ```
-
 <a name="minToHoraire"></a>
 
 ## minToHoraire()
-
 **Kind**: global function  
 **Auteur**: Rémi Angot  
 **Example**  
-
 ```js
 //0h24 est accepté
 ```
-
 <a name="minToHour"></a>
 
 ## minToHour()
-
 **Kind**: global function  
 **Auteur**: Rémi Angot  
 **Example**  
-
 ```js
 //on écrira 24 minutes plutôt que 0h24
 ```
-
 <a name="prenomF"></a>
 
 ## prenomF()
-
 Renvoit un prénom féminin au hasard
 
 **Kind**: global function  
@@ -621,7 +562,6 @@ Renvoit un prénom féminin au hasard
 <a name="prenomM"></a>
 
 ## prenomM()
-
 Renvoit un prénom masculin au hasard
 
 **Kind**: global function  
@@ -629,7 +569,6 @@ Renvoit un prénom masculin au hasard
 <a name="prenom"></a>
 
 ## prenom()
-
 Renvoit un prénom au hasard
 
 **Kind**: global function  
@@ -637,50 +576,46 @@ Renvoit un prénom au hasard
 <a name="tirer_les_des"></a>
 
 ## tirer\_les\_des(nombre_tirages, nombre_faces, nombre_des)
-
 Renvoit un tableau avec les résultats des tirages successifs
 
 **Kind**: global function  
 **Auteur**: Jean-Claude Lhote  
 
-| Param          | Description                      |
-| -------------- | -------------------------------- |
-| nombre_tirages | Combien de tirages ?             |
-| nombre_faces   | Pour spécifier le type de dés    |
-| nombre_des     | Combien de dés à chaque tirage ? |
+| Param | Description |
+| --- | --- |
+| nombre_tirages | Combien de tirages ? |
+| nombre_faces | Pour spécifier le type de dés |
+| nombre_des | Combien de dés à chaque tirage ? |
 
 <a name="liste_de_notes"></a>
 
 ## liste\_de\_notes(nombre_notes, note_min, note_max)
-
 Renvoit un tableau de nombres
 
 **Kind**: global function  
 **Auteur**: Jean-Claude Lhote  
 
-| Param        |
-| ------------ |
-| nombre_notes |
-| note_min     |
-| note_max     |
+| Param |
+| --- |
+| nombre_notes | 
+| note_min | 
+| note_max | 
 
 <a name="jours_par_mois"></a>
 
 ## jours\_par\_mois(n)
-
 Renvoit le nombre de jour d'un mois donné
 
 **Kind**: global function  
 **Auteur**: Jean-Claude Lhote  
 
-| Param | Description                      |
-| ----- | -------------------------------- |
-| n     | quantième du mois (janvier=1...) |
+| Param | Description |
+| --- | --- |
+| n | quantième du mois (janvier=1...) |
 
 <a name="un_mois_de_temperature"></a>
 
 ## un\_mois\_de\_temperature(base)
-
 Renvoit un tableau de températures
 
 **Kind**: global function  
@@ -688,27 +623,25 @@ Renvoit un tableau de températures
 **Annee**: pour déterminer si elle est bissextile ou non  
 **Auteur**: Jean-Claude Lhote  
 
-| Param | Description         |
-| ----- | ------------------- |
-| base  | température médiane |
+| Param | Description |
+| --- | --- |
+| base | température médiane |
 
 <a name="nom_du_mois"></a>
 
 ## nom\_du\_mois(n)
-
 Renvoit le nom du mois
 
 **Kind**: global function  
 **Auteur**: Jean-Claude Lhote  
 
-| Param | Description       |
-| ----- | ----------------- |
-| n     | quantième du mois |
+| Param | Description |
+| --- | --- |
+| n | quantième du mois |
 
 <a name="tex_enumerate"></a>
 
 ## tex\_enumerate()
-
 * Retourne un environnement LaTeX enumerate à partir d'une liste.
 * <br> est remplacé par un saut de paragraphe
 * <br><br> est remplacé par un saut de paragraphe et un medskip
@@ -719,7 +652,6 @@ Renvoit le nom du mois
 <a name="tex_enumerate_sans_numero"></a>
 
 ## tex\_enumerate\_sans\_numero()
-
 * Retourne un environnement LaTeX enumerate à partir d'une liste sans afficher les numéros.
 * <br> est remplacé par un saut de paragraphe
 * <br><br> est remplacé par un saut de paragraphe et un medskip
@@ -730,7 +662,6 @@ Renvoit le nom du mois
 <a name="tex_paragraphe"></a>
 
 ## tex\_paragraphe()
-
 * Concatène les éléments d'une liste avec un saut de ligne entre chaque élément
 * <br> est remplacé par un saut de paragraphe
 * <br><br> est remplacé par un saut de paragraphe et un medskip
@@ -740,35 +671,32 @@ Renvoit le nom du mois
 <a name="html_enumerate"></a>
 
 ## html\_enumerate(liste, spacing)
-
 Renvoit une liste HTML à partir d'une liste
 
 **Kind**: global function  
 **Auteur**: Rémi Angot  
 
-| Param   | Description                     |
-| ------- | ------------------------------- |
-| liste   | une liste de questions          |
+| Param | Description |
+| --- | --- |
+| liste | une liste de questions |
 | spacing | interligne (line-height en css) |
 
 <a name="html_ligne"></a>
 
 ## html\_ligne(liste, spacing)
-
 Renvoit un div HTML à partir d'une liste découpée par des sauts de ligne
 
 **Kind**: global function  
 **Auteur**: Rémi Angot  
 
-| Param   | Description                     |
-| ------- | ------------------------------- |
-| liste   | une liste de questions          |
+| Param | Description |
+| --- | --- |
+| liste | une liste de questions |
 | spacing | interligne (line-height en css) |
 
 <a name="tex_multicols"></a>
 
 ## tex\_multicols()
-
 Renvoit un environnent LaTeX multicolonnes
 
 **Kind**: global function  
@@ -776,7 +704,6 @@ Renvoit un environnent LaTeX multicolonnes
 <a name="html_consigne"></a>
 
 ## html\_consigne()
-
 Renvoit la consigne en titre 4
 
 **Kind**: global function  
@@ -784,7 +711,6 @@ Renvoit la consigne en titre 4
 <a name="tex_consigne"></a>
 
 ## tex\_consigne()
-
 Renvoit \exo{consigne}
 
 **Kind**: global function  
@@ -792,7 +718,6 @@ Renvoit \exo{consigne}
 <a name="tex_nombre"></a>
 
 ## tex\_nombre()
-
 Renvoit un nombre dans le format français (séparateur de classes)
 
 **Kind**: global function  
@@ -800,7 +725,6 @@ Renvoit un nombre dans le format français (séparateur de classes)
 <a name="mise_en_evidence"></a>
 
 ## mise\_en\_evidence()
-
 Met en couleur verte si sortie HTML et en rouge si sortie PDF
 
 **Kind**: global function  
@@ -808,7 +732,6 @@ Met en couleur verte si sortie HTML et en rouge si sortie PDF
 <a name="tex_prix"></a>
 
 ## tex\_prix()
-
 Pour bien afficher les centimes avec 2 chiffres après la virgule
 
 **Kind**: global function  
@@ -816,7 +739,6 @@ Pour bien afficher les centimes avec 2 chiffres après la virgule
 <a name="nombre_de_chiffres_dans_la_partie_decimale"></a>
 
 ## nombre\_de\_chiffres\_dans\_la\_partie\_decimale()
-
 Renvoit le nombre de chiffres de la partie décimale
 
 **Kind**: global function  
@@ -824,7 +746,6 @@ Renvoit le nombre de chiffres de la partie décimale
 <a name="tex_fraction_signe"></a>
 
 ## tex\_fraction\_signe()
-
 Écrit une fraction avec - devant si le numérateur ou le dénominateur est négatif
 
 **Kind**: global function  
@@ -832,7 +753,6 @@ Renvoit le nombre de chiffres de la partie décimale
 <a name="tex_fraction_parentheses"></a>
 
 ## tex\_fraction\_parentheses()
-
 Met de grandes parenthèses autour de la fraction a/b si besoin pour inclure une fraction dans une expresion en fonction du signe
 
 **Kind**: global function  
@@ -840,7 +760,6 @@ Met de grandes parenthèses autour de la fraction a/b si besoin pour inclure une
 <a name="obtenir_liste_fractions_irreductibles"></a>
 
 ## obtenir\_liste\_fractions\_irreductibles()
-
 Retourne une liste de fractions irréductibles
 
 **Kind**: global function  
@@ -848,7 +767,6 @@ Retourne une liste de fractions irréductibles
 <a name="obtenir_liste_nombres_premiers"></a>
 
 ## obtenir\_liste\_nombres\_premiers()
-
 Retourne la liste des nombres premiers inférieurs à 300
 
 **Kind**: global function  
@@ -856,7 +774,6 @@ Retourne la liste des nombres premiers inférieurs à 300
 <a name="decomposition_facteurs_premiers"></a>
 
 ## decomposition\_facteurs\_premiers()
-
 Retourne le code LaTeX de la décomposition en produit de facteurs premiers d'un nombre
 
 **Kind**: global function  
@@ -864,7 +781,6 @@ Retourne le code LaTeX de la décomposition en produit de facteurs premiers d'un
 <a name="tex_fraction"></a>
 
 ## tex\_fraction()
-
 Retourne le code LaTeX d'une fraction a/b
 
 **Kind**: global function  
@@ -872,7 +788,6 @@ Retourne le code LaTeX d'une fraction a/b
 <a name="tex_texte"></a>
 
 ## tex\_texte()
-
 Écrit du texte en mode mathématiques
 
 **Kind**: global function  
@@ -880,7 +795,6 @@ Retourne le code LaTeX d'une fraction a/b
 <a name="itemize"></a>
 
 ## itemize()
-
 Retourne un environnement LaTeX itemize à partir d'une liste
 
 **Kind**: global function  
@@ -888,7 +802,6 @@ Retourne un environnement LaTeX itemize à partir d'une liste
 <a name="MG32_modifie_figure"></a>
 
 ## MG32\_modifie\_figure()
-
 Récupère le code JS d'un exercice qui modifie les valeurs d'une figure MG32 et actualise la figure
 
 **Kind**: global function  
@@ -896,7 +809,6 @@ Récupère le code JS d'un exercice qui modifie les valeurs d'une figure MG32 et
 <a name="MG32_modifie_toutes_les_figures"></a>
 
 ## MG32\_modifie\_toutes\_les\_figures()
-
 Actualise toutes les figures MG32 avec les nouvelles valeurs
 
 **Kind**: global function  
@@ -904,7 +816,6 @@ Actualise toutes les figures MG32 avec les nouvelles valeurs
 <a name="MG32_ajouter_figure"></a>
 
 ## MG32\_ajouter\_figure()
-
 Ajoute une figure MG32 dans le code HTML de la page
 
 **Kind**: global function  
@@ -912,7 +823,6 @@ Ajoute une figure MG32 dans le code HTML de la page
 <a name="MG32_tracer_toutes_les_figures"></a>
 
 ## MG32\_tracer\_toutes\_les\_figures()
-
 Pour chaque figure on récupère une promesse de chargement, 
 on lance tout en parallèle, 
 et quand toutes seront résolues on continue
