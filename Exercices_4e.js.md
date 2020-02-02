@@ -1,0 +1,139 @@
+## Functions
+
+<dl>
+<dt><a href="#Exercice_trouver_l_inverse">Exercice_trouver_l_inverse()</a></dt>
+<dd></dd>
+<dt><a href="#Exercice_multiplier_fractions">Exercice_multiplier_fractions()</a></dt>
+<dd></dd>
+<dt><a href="#Exercice_diviser_fractions">Exercice_diviser_fractions()</a></dt>
+<dd></dd>
+<dt><a href="#Exercice_additionner_fraction_produit">Exercice_additionner_fraction_produit()</a></dt>
+<dd></dd>
+<dt><a href="#Exercice_developper">Exercice_developper()</a></dt>
+<dd><p>Développer en utilisant la distributivité simple</p>
+<ul>
+<li>La lettre peut être x, y, z, t, a, b ou c</li>
+<li>3 fois sur 6 c&#39;est une distributivité simple :  k(ax+b)</li>
+<li>1 fois sur 6 c&#39;est une distributivité simple : (ax+b)×k</li>
+<li>1 fois sur 6, la variable est en facteur : kx(ax+b)</li>
+<li>1 fois sur 6 il faut ensuite réduire : k(ax+b)+c</li>
+</ul>
+<p>Niveau de difficulté : </p>
+<ul>
+<li>1 : Multiplication par un facteur positif</li>
+<li>2: Multiplication par un facteur relatif</li>
+</ul>
+</dd>
+<dt><a href="#Exercice_equation1">Exercice_equation1()</a></dt>
+<dd><p>Équation de la forme ax+b=0</p>
+</dd>
+<dt><a href="#Exercice_Thales">Exercice_Thales()</a></dt>
+<dd></dd>
+<dt><a href="#Exercice_Pythagore">Exercice_Pythagore()</a></dt>
+<dd></dd>
+<dt><a href="#Exercice_Trigo_longueurs">Exercice_Trigo_longueurs()</a></dt>
+<dd></dd>
+<dt><a href="#Exercice_Trigo_angles">Exercice_Trigo_angles()</a></dt>
+<dd></dd>
+<dt><a href="#Reciproque_Pythagore">Reciproque_Pythagore()</a></dt>
+<dd><p>À partir de la donnée des 3 longueurs d&#39;un triangle, déterminer si il est rectangle ou pas.</p>
+</dd>
+<dt><a href="#Problemes_Pythagore">Problemes_Pythagore()</a></dt>
+<dd><p>Problèmes utilisant le théorème de Pythagore ou sa réciproque et des propriétés des quadrilatères particuliers.</p>
+<ul>
+<li>Dans un losange, on connait la longueur du côté et une diagonale, il faut calculer l&#39;autre.</li>
+<li>Dans un rectangle on connait la longueur et une diagonale, il faut calculer la largeur.</li>
+<li>Dans un rectangle on connait la longueur et la largeur, il faut calculer la diagonale.</li>
+<li>Est-ce qu&#39;un parallélogramme est un losange ? On peut démontrer que les diagonales sont perpendiculaires ou pas.</li>
+<li>Est-ce qu&#39;un parallélogramme est un rectangle ? On peut démontrer qu&#39;il possède un angle droit ou pas .</li>
+</ul>
+</dd>
+</dl>
+
+<a name="Exercice_trouver_l_inverse"></a>
+
+## Exercice\_trouver\_l\_inverse()
+**Kind**: global function  
+**Auteur**: Jean-Claude Lhote  
+<a name="Exercice_multiplier_fractions"></a>
+
+## Exercice\_multiplier\_fractions()
+**Kind**: global function  
+**Auteur**: Jean-Claude Lhote  
+<a name="Exercice_diviser_fractions"></a>
+
+## Exercice\_diviser\_fractions()
+**Kind**: global function  
+**Auteur**: Jean-Claude Lhote  
+<a name="Exercice_additionner_fraction_produit"></a>
+
+## Exercice\_additionner\_fraction\_produit()
+**Kind**: global function  
+**Auteur**: Jean-Claude Lhote  
+<a name="Exercice_developper"></a>
+
+## Exercice\_developper()
+Développer en utilisant la distributivité simple
+
+* La lettre peut être x, y, z, t, a, b ou c
+* 3 fois sur 6 c'est une distributivité simple :  k(ax+b)
+* 1 fois sur 6 c'est une distributivité simple : (ax+b)×k
+* 1 fois sur 6, la variable est en facteur : kx(ax+b)
+* 1 fois sur 6 il faut ensuite réduire : k(ax+b)+c
+
+Niveau de difficulté : 
+* 1 : Multiplication par un facteur positif
+* 2: Multiplication par un facteur relatif
+
+**Kind**: global function  
+**Auteur**: Rémi Angot  
+<a name="Exercice_equation1"></a>
+
+## Exercice\_equation1()
+Équation de la forme ax+b=0
+
+**Kind**: global function  
+**Auteur**: Rémi Angot  
+<a name="Exercice_Thales"></a>
+
+## Exercice\_Thales()
+**Kind**: global function  
+**Auteur**: Jean-Claude Lhote  
+<a name="Exercice_Pythagore"></a>
+
+## Exercice\_Pythagore()
+**Kind**: global function  
+**Auteur**: Jean-Claude Lhote  
+<a name="Exercice_Trigo_longueurs"></a>
+
+## Exercice\_Trigo\_longueurs()
+**Kind**: global function  
+**Auteur**: Jean-Claude Lhote  
+<a name="Exercice_Trigo_angles"></a>
+
+## Exercice\_Trigo\_angles()
+**Kind**: global function  
+**Auteur**: Jean-Claude Lhote
+Calcul d'angle dans le triangle rectangle
+Le niveau 1 se limite à l'utilisation de Arccos
+Le niveau 2 utilise la fonction trigo la plus pertinente pour un calcul direct  
+<a name="Reciproque_Pythagore"></a>
+
+## Reciproque\_Pythagore()
+À partir de la donnée des 3 longueurs d'un triangle, déterminer si il est rectangle ou pas.
+
+**Kind**: global function  
+**Auteur**: Rémi Angot  
+<a name="Problemes_Pythagore"></a>
+
+## Problemes\_Pythagore()
+Problèmes utilisant le théorème de Pythagore ou sa réciproque et des propriétés des quadrilatères particuliers.
+
+* Dans un losange, on connait la longueur du côté et une diagonale, il faut calculer l'autre.
+* Dans un rectangle on connait la longueur et une diagonale, il faut calculer la largeur.
+* Dans un rectangle on connait la longueur et la largeur, il faut calculer la diagonale.
+* Est-ce qu'un parallélogramme est un losange ? On peut démontrer que les diagonales sont perpendiculaires ou pas.
+* Est-ce qu'un parallélogramme est un rectangle ? On peut démontrer qu'il possède un angle droit ou pas .
+
+**Kind**: global function  
+**Auteur**: Rémi Angot  

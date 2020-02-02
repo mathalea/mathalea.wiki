@@ -1,0 +1,400 @@
+## Functions
+
+<dl>
+<dt><a href="#Exercice_decomposer_en_facteurs_premiers">Exercice_decomposer_en_facteurs_premiers()</a></dt>
+<dd><p>Décomposer en produit de facteurs premiers un nombre (la décomposition aura 3, 4 ou 5 facteurs premiers)</p>
+</dd>
+<dt><a href="#Exercice_additions_relatifs">Exercice_additions_relatifs()</a></dt>
+<dd><p>Additionner deux relatifs inférieurs à la valeur maximale en paramètre qui est par défaut à 20.</p>
+<p>Paramètre supplémentaire ; utilisation des écritures simplifiées</p>
+</dd>
+<dt><a href="#Exercice_additions_relatifs_a_trou">Exercice_additions_relatifs_a_trou()</a></dt>
+<dd><p>Compléter une addition à trou entre 2 nombres relatifs.</p>
+<ul>
+<li>On peut paramétrer la distance à zéro maximale des deux termes (par défaut égale à 20)</li>
+<li>On peut choisir d&#39;avoir une écriture simplifiée  (par défaut ce n&#39;est pas le cas)</li>
+</ul>
+</dd>
+<dt><a href="#Exercice_soustractions_relatifs">Exercice_soustractions_relatifs()</a></dt>
+<dd><p>Effectuer la soustraction de  2 nombres relatifs.</p>
+<ul>
+<li>On peut paramétrer la distance à zéro maximale des deux termes (par défaut égale à 20)</li>
+<li>On peut choisir d&#39;avoir une écriture simplifiée  (par défaut ce n&#39;est pas le cas)</li>
+</ul>
+</dd>
+<dt><a href="#Exercice_multiplications_relatifs">Exercice_multiplications_relatifs()</a></dt>
+<dd><p>Effectuer une multiplication entre 2 nombres relatifs.</p>
+<ul>
+<li>On peut paramétrer la distance à zéro maximale des deux termes (par défaut égale à 20)</li>
+<li>On peut choisir d&#39;avoir une écriture simplifiée  (par défaut ce n&#39;est pas le cas)</li>
+</ul>
+</dd>
+<dt><a href="#Exercice_comparer_deux_fractions">Exercice_comparer_deux_fractions()</a></dt>
+<dd><p>Comparer deux fractions dont les dénominateurs sont multiples (avec un coefficient paramétrable qui est par défaut inférieur à 11)</p>
+</dd>
+<dt><a href="#Exercice_comparer_quatre_fractions">Exercice_comparer_quatre_fractions()</a></dt>
+<dd><p>4 fractions aux dénominateurs multiples et un nombre entier sont donnés, il faut les classer dans l&#39;ordre croissant ou décroissant</p>
+<p>Pour la correction, les fractions sont toute écrites avec un dénominateur commun avant d&#39;être classées</p>
+</dd>
+<dt><a href="#Exercice_additionner_des_fractions_5e">Exercice_additionner_des_fractions_5e()</a></dt>
+<dd><p>Effectuer l&#39;addition de deux fractions dont un dénominateur est un multiple de l&#39;autre.</p>
+<p>Le coefficient est paramétrable, par défaut il est inférieur à 11.</p>
+</dd>
+<dt><a href="#Exercice_additionner_ou_soustraire_des_fractions_5e">Exercice_additionner_ou_soustraire_des_fractions_5e()</a></dt>
+<dd><p>Effectuer l&#39;addition ou la soustraction de deux fractions dont un dénominateur est un multiple de l&#39;autre.</p>
+<p>Le résultat de la soustraction sera toujours positif.</p>
+<p>Le coefficient est paramétrable, par défaut il est inférieur à 11.</p>
+<p>On peut paramétrer de n&#39;avoir que des soustractions.</p>
+</dd>
+<dt><a href="#Exercice_additionner_des_fractions">Exercice_additionner_des_fractions()</a></dt>
+<dd><p>Effectuer la somme de deux fractions</p>
+<ul>
+<li>Niveau 1 : 4 fois sur 5 un dénominateur est un multiple de l&#39;autre et une fois sur 5 il faut additionner une fraction et un entier</li>
+<li>Niveau 2 : 2 fois sur 5, il faut trouver le ppcm, 1 fois sur 5 le ppcm correspond à leur produit, 1 fois sur 5 un dénominateur est multiple de l&#39;autre, 1 fois sur 5 il faut additionner une fraction et un entier</li>
+<li>Paramètre supplémentaire : utiliser des nommbres relatifs (par défaut tous les nombres sont positifs)</li>
+</ul>
+</dd>
+<dt><a href="#Exercice_additionner_ou_soustraire_des_fractions">Exercice_additionner_ou_soustraire_des_fractions()</a></dt>
+<dd><p>Effectuer la somme ou la différence de deux fractions</p>
+<ul>
+<li>Niveau 1 : 4 fois sur 5 un dénominateur est un multiple de l&#39;autre et une fois sur 5 il faut additionner une fraction et un entier</li>
+<li>Niveau 2 : 2 fois sur 5, il faut trouver le ppcm, 1 fois sur 5 le ppcm correspond à leur produit, 1 fois sur 5 un dénominateur est multiple de l&#39;autre, 1 fois sur 5 il faut additionner une fraction et un entier</li>
+<li>Paramètre supplémentaire : utiliser des nommbres relatifs (par défaut tous les nombres sont positifs)</li>
+<li>2 fois sur 4 il faut faire une soustraction</li>
+</ul>
+</dd>
+<dt><a href="#Exercice_simplification_somme_algebrique">Exercice_simplification_somme_algebrique()</a></dt>
+<dd><p>Simplifier l&#39;écriture d&#39;une somme de 2 relatifs et calculer</p>
+<p>On peut paramétrer les distances à zéro qui sont par défaut inférieures à 20</p>
+</dd>
+<dt><a href="#Exercice_additions_et_soustraction_de_relatifs">Exercice_additions_et_soustraction_de_relatifs()</a></dt>
+<dd><p>Effectuer la somme ou la différence de deux nombres relatifs</p>
+<ul>
+<li>On peut paramétrer les distances à zéro qui sont par défaut inférieures à 20</li>
+<li>On peut utiliser des écritures simplifiées (ce qui n&#39;est pas le cas par défaut)</li>
+</ul>
+</dd>
+<dt><a href="#Exercice_additions_de_5_relatifs">Exercice_additions_de_5_relatifs()</a></dt>
+<dd><p>Effectuer la somme de 5 nombres relatifs.</p>
+<p>Pour la correction, on commence par effectuer la somme des termes de même signe</p>
+<ul>
+<li>On peut paramétrer les distances à zéro qui sont par défaut inférieures à 20</li>
+<li>On peut utiliser des écritures simplifiées (ce qui n&#39;est pas le cas par défaut)</li>
+</ul>
+</dd>
+<dt><a href="#Exercice_substituer">Exercice_substituer()</a></dt>
+<dd><p>x, y, z étant 3 entiers compris entre 2 et 9, calculer : </p>
+<ul>
+<li>kx</li>
+<li>kx-y</li>
+<li>xy</li>
+<li>x+y</li>
+<li>x+y+z</li>
+<li>x(y+z)</li>
+<li>x^2</li>
+<li>x^2+ky</li>
+<li>x^2+y^2</li>
+<li>ax^2+y^2</li>
+<li>ax^2+bx+c</li>
+</ul>
+</dd>
+<dt><a href="#Calculer_des_frequences">Calculer_des_frequences()</a></dt>
+<dd></dd>
+<dt><a href="#Calculer_des_moyennes">Calculer_des_moyennes()</a></dt>
+<dd></dd>
+<dt><a href="#Calculer_des_etendues">Calculer_des_etendues()</a></dt>
+<dd></dd>
+<dt><a href="#Variation_en_pourcentages">Variation_en_pourcentages()</a></dt>
+<dd><p>Calculer +/- 20, 30, 40 ou 60 %</p>
+</dd>
+<dt><a href="#Ecrire_une_expression_litterale">Ecrire_une_expression_litterale()</a></dt>
+<dd><p>Écrire une expression littérale à partir d&#39;une phrase : </p>
+<ul>
+<li>Double, triple, moitié, tiers, quart</li>
+<li>Successeur, prédécesseur</li>
+<li>Carré, cube, opposé, inverse</li>
+<li>Somme, produit, quotient</li>
+<li>Nombre pair, nombre impair, multiple d&#39;un nombre donné</li>
+</ul>
+</dd>
+<dt><a href="#Traduire_un_programme_de_calcul">Traduire_un_programme_de_calcul()</a></dt>
+<dd><p>Traduire un programme de calcul par une expression littérale de la forme ax+b après simplification</p>
+</dd>
+<dt><a href="#Calculer_la_valeur_d_une_expression_litterale">Calculer_la_valeur_d_une_expression_litterale()</a></dt>
+<dd><p>Calculer la valeur d&#39;une expression littérale</p>
+<ul>
+<li>ax+b</li>
+<li>a(x+b)</li>
+<li>x^2+y^2</li>
+<li>x^2-y^2</li>
+<li>ax^2+b(x-1)+cy^3</li>
+<li>ax^2+bx+c</li>
+<li>ax^2+bx-c</li>
+<li>ax^2-bx+c</li>
+<li>axy+x+y</li>
+<li>(ax+b)(cy-d)</li>
+</ul>
+</dd>
+<dt><a href="#Tester_une_egalite">Tester_une_egalite()</a></dt>
+<dd><p>Tester une égalité pour 2 valeurs données (une vraie et une fausse)</p>
+<ul>
+<li>3x-a=2x+b</li>
+<li>3x+a=5x-b</li>
+<li>ax+b=(a+1)x-c</li>
+<li>a-2x=b+2x</li>
+</ul>
+</dd>
+<dt><a href="#Reduire_une_expression_litterale">Reduire_une_expression_litterale()</a></dt>
+<dd><p>Réduire une expression</p>
+<ul>
+<li>ax+bx+c    </li>
+<li>ax+b+x+c</li>
+<li>ax^2+bx+c+dx^2+x</li>
+<li>a+x+b+c+dx</li>
+<li>ax+y+bx+c+dy</li>
+<li>ax+b-cx</li>
+</ul>
+</dd>
+</dl>
+
+<a name="Exercice_decomposer_en_facteurs_premiers"></a>
+
+## Exercice\_decomposer\_en\_facteurs\_premiers()
+Décomposer en produit de facteurs premiers un nombre (la décomposition aura 3, 4 ou 5 facteurs premiers)
+
+**Kind**: global function  
+**Auteur**: Rémi Angot  
+<a name="Exercice_additions_relatifs"></a>
+
+## Exercice\_additions\_relatifs()
+Additionner deux relatifs inférieurs à la valeur maximale en paramètre qui est par défaut à 20.
+
+Paramètre supplémentaire ; utilisation des écritures simplifiées
+
+**Kind**: global function  
+**Auteur**: Rémi Angot  
+<a name="Exercice_additions_relatifs_a_trou"></a>
+
+## Exercice\_additions\_relatifs\_a\_trou()
+Compléter une addition à trou entre 2 nombres relatifs.
+
+* On peut paramétrer la distance à zéro maximale des deux termes (par défaut égale à 20)
+* On peut choisir d'avoir une écriture simplifiée  (par défaut ce n'est pas le cas)
+
+**Kind**: global function  
+**Auteur**: Rémi Angot  
+<a name="Exercice_soustractions_relatifs"></a>
+
+## Exercice\_soustractions\_relatifs()
+Effectuer la soustraction de  2 nombres relatifs.
+
+* On peut paramétrer la distance à zéro maximale des deux termes (par défaut égale à 20)
+* On peut choisir d'avoir une écriture simplifiée  (par défaut ce n'est pas le cas)
+
+**Kind**: global function  
+**Auteur**: Rémi Angot  
+<a name="Exercice_multiplications_relatifs"></a>
+
+## Exercice\_multiplications\_relatifs()
+Effectuer une multiplication entre 2 nombres relatifs.
+
+* On peut paramétrer la distance à zéro maximale des deux termes (par défaut égale à 20)
+* On peut choisir d'avoir une écriture simplifiée  (par défaut ce n'est pas le cas)
+
+**Kind**: global function  
+**Auteur**: Rémi Angot  
+<a name="Exercice_comparer_deux_fractions"></a>
+
+## Exercice\_comparer\_deux\_fractions()
+Comparer deux fractions dont les dénominateurs sont multiples (avec un coefficient paramétrable qui est par défaut inférieur à 11)
+
+**Kind**: global function  
+**Auteur**: Rémi Angot  
+<a name="Exercice_comparer_quatre_fractions"></a>
+
+## Exercice\_comparer\_quatre\_fractions()
+4 fractions aux dénominateurs multiples et un nombre entier sont donnés, il faut les classer dans l'ordre croissant ou décroissant
+
+Pour la correction, les fractions sont toute écrites avec un dénominateur commun avant d'être classées
+
+**Kind**: global function  
+**Auteur**: Rémi Angot  
+<a name="Exercice_additionner_des_fractions_5e"></a>
+
+## Exercice\_additionner\_des\_fractions\_5e()
+Effectuer l'addition de deux fractions dont un dénominateur est un multiple de l'autre.
+
+Le coefficient est paramétrable, par défaut il est inférieur à 11.
+
+**Kind**: global function  
+**Auteur**: Rémi Angot  
+<a name="Exercice_additionner_ou_soustraire_des_fractions_5e"></a>
+
+## Exercice\_additionner\_ou\_soustraire\_des\_fractions\_5e()
+Effectuer l'addition ou la soustraction de deux fractions dont un dénominateur est un multiple de l'autre.
+
+Le résultat de la soustraction sera toujours positif.
+
+Le coefficient est paramétrable, par défaut il est inférieur à 11.
+
+On peut paramétrer de n'avoir que des soustractions.
+
+**Kind**: global function  
+**Auteur**: Rémi Angot  
+<a name="Exercice_additionner_des_fractions"></a>
+
+## Exercice\_additionner\_des\_fractions()
+Effectuer la somme de deux fractions
+
+* Niveau 1 : 4 fois sur 5 un dénominateur est un multiple de l'autre et une fois sur 5 il faut additionner une fraction et un entier
+* Niveau 2 : 2 fois sur 5, il faut trouver le ppcm, 1 fois sur 5 le ppcm correspond à leur produit, 1 fois sur 5 un dénominateur est multiple de l'autre, 1 fois sur 5 il faut additionner une fraction et un entier
+* Paramètre supplémentaire : utiliser des nommbres relatifs (par défaut tous les nombres sont positifs)
+
+**Kind**: global function  
+**Auteur**: Rémi Angot  
+<a name="Exercice_additionner_ou_soustraire_des_fractions"></a>
+
+## Exercice\_additionner\_ou\_soustraire\_des\_fractions()
+Effectuer la somme ou la différence de deux fractions
+
+* Niveau 1 : 4 fois sur 5 un dénominateur est un multiple de l'autre et une fois sur 5 il faut additionner une fraction et un entier
+* Niveau 2 : 2 fois sur 5, il faut trouver le ppcm, 1 fois sur 5 le ppcm correspond à leur produit, 1 fois sur 5 un dénominateur est multiple de l'autre, 1 fois sur 5 il faut additionner une fraction et un entier
+* Paramètre supplémentaire : utiliser des nommbres relatifs (par défaut tous les nombres sont positifs)
+* 2 fois sur 4 il faut faire une soustraction
+
+**Kind**: global function  
+**Auteur**: Rémi Angot  
+<a name="Exercice_simplification_somme_algebrique"></a>
+
+## Exercice\_simplification\_somme\_algebrique()
+Simplifier l'écriture d'une somme de 2 relatifs et calculer
+
+On peut paramétrer les distances à zéro qui sont par défaut inférieures à 20
+
+**Kind**: global function  
+**Auteur**: Rémi Angot  
+<a name="Exercice_additions_et_soustraction_de_relatifs"></a>
+
+## Exercice\_additions\_et\_soustraction\_de\_relatifs()
+Effectuer la somme ou la différence de deux nombres relatifs
+
+* On peut paramétrer les distances à zéro qui sont par défaut inférieures à 20
+* On peut utiliser des écritures simplifiées (ce qui n'est pas le cas par défaut)
+
+**Kind**: global function  
+**Auteur**: Rémi Angot  
+<a name="Exercice_additions_de_5_relatifs"></a>
+
+## Exercice\_additions\_de\_5\_relatifs()
+Effectuer la somme de 5 nombres relatifs.
+
+Pour la correction, on commence par effectuer la somme des termes de même signe
+
+* On peut paramétrer les distances à zéro qui sont par défaut inférieures à 20
+* On peut utiliser des écritures simplifiées (ce qui n'est pas le cas par défaut)
+
+**Kind**: global function  
+**Auteur**: Rémi Angot  
+<a name="Exercice_substituer"></a>
+
+## Exercice\_substituer()
+x, y, z étant 3 entiers compris entre 2 et 9, calculer : 
+* kx
+* kx-y
+* xy
+* x+y
+* x+y+z
+* x(y+z)
+* x^2
+* x^2+ky
+* x^2+y^2
+* ax^2+y^2
+* ax^2+bx+c
+
+**Kind**: global function  
+**Auteur**: Rémi Angot  
+<a name="Calculer_des_frequences"></a>
+
+## Calculer\_des\_frequences()
+**Kind**: global function  
+**Auteur**: Jean-Claude Lhote  
+<a name="Calculer_des_moyennes"></a>
+
+## Calculer\_des\_moyennes()
+**Kind**: global function  
+**Auteur**: Jean-Claude Lhote  
+<a name="Calculer_des_etendues"></a>
+
+## Calculer\_des\_etendues()
+**Kind**: global function  
+**Auteur**: Jean-Claude Lhote  
+<a name="Variation_en_pourcentages"></a>
+
+## Variation\_en\_pourcentages()
+Calculer +/- 20, 30, 40 ou 60 %
+
+**Kind**: global function  
+**Auteur**: Rémi Angot  
+<a name="Ecrire_une_expression_litterale"></a>
+
+## Ecrire\_une\_expression\_litterale()
+Écrire une expression littérale à partir d'une phrase : 
+* Double, triple, moitié, tiers, quart
+* Successeur, prédécesseur
+* Carré, cube, opposé, inverse
+* Somme, produit, quotient
+* Nombre pair, nombre impair, multiple d'un nombre donné
+
+**Kind**: global function  
+**Auteur**: Rémi Angot  
+<a name="Traduire_un_programme_de_calcul"></a>
+
+## Traduire\_un\_programme\_de\_calcul()
+Traduire un programme de calcul par une expression littérale de la forme ax+b après simplification
+
+**Kind**: global function  
+**Auteur**: Rémi Angot  
+<a name="Calculer_la_valeur_d_une_expression_litterale"></a>
+
+## Calculer\_la\_valeur\_d\_une\_expression\_litterale()
+Calculer la valeur d'une expression littérale
+
+* ax+b
+* a(x+b)
+* x^2+y^2
+* x^2-y^2
+* ax^2+b(x-1)+cy^3
+* ax^2+bx+c
+* ax^2+bx-c
+* ax^2-bx+c
+* axy+x+y
+* (ax+b)(cy-d)
+
+**Kind**: global function  
+**Auteur**: Rémi Angot  
+<a name="Tester_une_egalite"></a>
+
+## Tester\_une\_egalite()
+Tester une égalité pour 2 valeurs données (une vraie et une fausse)
+
+* 3x-a=2x+b
+* 3x+a=5x-b
+* ax+b=(a+1)x-c
+* a-2x=b+2x
+
+**Kind**: global function  
+**Auteur**: Rémi Angot  
+<a name="Reduire_une_expression_litterale"></a>
+
+## Reduire\_une\_expression\_litterale()
+Réduire une expression
+
+* ax+bx+c	
+* ax+b+x+c
+* ax^2+bx+c+dx^2+x
+* a+x+b+c+dx
+* ax+y+bx+c+dy
+* ax+b-cx
+
+**Kind**: global function  
+**Auteur**: Rémi Angot  

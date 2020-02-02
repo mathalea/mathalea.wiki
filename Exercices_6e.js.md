@@ -117,140 +117,218 @@ Paramétrage possible : </p>
 <dt><a href="#Exercice_tables_d_additions">Exercice_tables_d_additions()</a></dt>
 <dd><p>Additionner deux entiers</p>
 </dd>
-<dt><a href="#Exercice_additions_relatifs_a_trou">Exercice_additions_relatifs_a_trou()</a></dt>
-<dd></dd>
-<dt><a href="#Exercice_soustractions_relatifs">Exercice_soustractions_relatifs()</a></dt>
-<dd></dd>
-<dt><a href="#Exercice_multiplications_relatifs">Exercice_multiplications_relatifs()</a></dt>
-<dd></dd>
 <dt><a href="#Exercice_fractions_simplifier">Exercice_fractions_simplifier()</a></dt>
-<dd></dd>
+<dd><p>Simplifier une fraction, le facteur commun est inférieur à une valeur donnée en paramètre qui est 11 par défaut</p>
+</dd>
 <dt><a href="#Egalites_entre_fractions">Egalites_entre_fractions()</a></dt>
-<dd></dd>
+<dd><p>Écrire une fraction avec un nouveau dénominateur qui est un multiple de son dénominateur (ce multiple est inférieur à une valeur maximale de 11 par défaut)</p>
+</dd>
 <dt><a href="#Criteres_de_divisibilite">Criteres_de_divisibilite()</a></dt>
-<dd></dd>
-<dt><a href="#Exercice_comparer_deux_fractions">Exercice_comparer_deux_fractions()</a></dt>
-<dd></dd>
-<dt><a href="#Exercice_comparer_quatre_fractions">Exercice_comparer_quatre_fractions()</a></dt>
-<dd></dd>
-<dt><a href="#Exercice_additionner_des_fractions_5e">Exercice_additionner_des_fractions_5e()</a></dt>
-<dd></dd>
-<dt><a href="#Exercice_additionner_ou_soustraire_des_fractions_5e">Exercice_additionner_ou_soustraire_des_fractions_5e()</a></dt>
-<dd></dd>
-<dt><a href="#Exercice_additionner_des_fractions">Exercice_additionner_des_fractions()</a></dt>
-<dd></dd>
-<dt><a href="#Exercice_additionner_ou_soustraire_des_fractions">Exercice_additionner_ou_soustraire_des_fractions()</a></dt>
-<dd></dd>
-<dt><a href="#Exercice_trouver_l_inverse">Exercice_trouver_l_inverse()</a></dt>
-<dd></dd>
-<dt><a href="#Exercice_multiplier_fractions">Exercice_multiplier_fractions()</a></dt>
-<dd></dd>
-<dt><a href="#Exercice_diviser_fractions">Exercice_diviser_fractions()</a></dt>
-<dd></dd>
-<dt><a href="#Exercice_additionner_fraction_produit">Exercice_additionner_fraction_produit()</a></dt>
-<dd></dd>
+<dd><p>Un nombre est-il divisible par : </p>
+<ul>
+<li>2, 5, 10 ?</li>
+<li>3, 9 ?</li>
+<li>2, 3, 5, 9, 10 ? </li>
+<li>2, 3, 5, 9, 10  et un autre nombre qui peut être 7, 13, 17, ou 19 ?</li>
+</ul>
+</dd>
 <dt><a href="#Exercice_fractions_differentes_ecritures">Exercice_fractions_differentes_ecritures()</a></dt>
-<dd></dd>
+<dd><p>Décomposer une fraction (partie entière + fraction inférieure à 1) puis donner l&#39;écriture décimale.</p>
+</dd>
 <dt><a href="#Exercice_fractions_decomposer">Exercice_fractions_decomposer()</a></dt>
 <dd></dd>
 <dt><a href="#Exercice_conversions_de_longueurs">Exercice_conversions_de_longueurs()</a></dt>
-<dd></dd>
+<dd><p>Conversions de longueur en utilisant le préfixe pour déterminer la multiplication ou division à faire.</p>
+<ul>
+<li>1 : De dam, hm, km vers m</li>
+<li>2 : De dm, cm, mm vers m</li>
+<li>3 : Conversions en mètres</li>
+<li>4 : Toutes les conversions de longueurs</li>
+<li>Paramètre supplémentaire : utiliser des nombres décimaux (par défaut tous les nombres sont entiers)</li>
+</ul>
+</dd>
 <dt><a href="#Exercice_conversions">Exercice_conversions()</a></dt>
-<dd></dd>
+<dd><p>Conversions  mètres, litres, grammes, octets (et euros pour la version LaTeX) en utilisant le préfixe pour déterminer la multiplication ou division à faire.</p>
+<ul>
+<li>1 : De da, h, k vers l&#39;unité de référence</li>
+<li>2 : De d, c, m vers l&#39;unité de référence</li>
+<li>3 : Multiplications ou divisions vers l&#39;unité de référence</li>
+<li>4 : Conversions d&#39;octets</li>
+<li>5 : Un mélange de toutes les conversions</li>
+<li>Paramètre supplémentaire : utiliser des nombres décimaux (par défaut tous les nombres sont entiers)</li>
+</ul>
+</dd>
 <dt><a href="#Exercice_conversions_aires">Exercice_conversions_aires()</a></dt>
-<dd></dd>
+<dd><p>Conversions d&#39;aires en utilisant le préfixe pour déterminer la multiplication ou division à faire.</p>
+<p>Dans la correction, on montre que l&#39;on multiplie ou divisie à 2 reprises par le coefficient donné par le préfixe</p>
+<ul>
+<li>1 : De dam², hm², km² vers m²</li>
+<li>2 : De dm², cm², mm² vers m²</li>
+<li>3 : Conversions en mètres-carrés</li>
+<li>4 : Conversions avec des multiplications ou des divisions</li>
+<li>5 : Conversions avec des ares, des centiares et des hectares</li>
+<li>6 : Un mélange de toutes les conversions</li>
+<li>Paramètre supplémentaire : utiliser des nombres décimaux (par défaut tous les nombres sont entiers)</li>
+</ul>
+</dd>
 <dt><a href="#Exercice_conversions_volumes">Exercice_conversions_volumes()</a></dt>
-<dd></dd>
+<dd><p>Conversions de volumes.</p>
+<p>Dans la correction, on ne voit qu&#39;une multiplication ou qu&#39;un division pour obtenir le résultat</p>
+<ul>
+<li>1 : Conversions en mètres-cubes avec des multiplications</li>
+<li>2 : Conversions en mètres-cubes avec des divisions</li>
+<li>3 : Conversions en mètres-cubes avec des multiplications ou divisions</li>
+<li>4 : Conversions avec des multiplications ou divisions</li>
+<li>Paramètre supplémentaire : utiliser des nombres décimaux (par défaut tous les nombres sont entiers)</li>
+</ul>
+</dd>
 <dt><a href="#Exercice_perimetres_et_aires">Exercice_perimetres_et_aires()</a></dt>
-<dd></dd>
-<dt><a href="#Exercice_simplification_somme_algebrique">Exercice_simplification_somme_algebrique()</a></dt>
-<dd></dd>
-<dt><a href="#Exercice_additions_et_soustraction_de_relatifs">Exercice_additions_et_soustraction_de_relatifs()</a></dt>
-<dd></dd>
-<dt><a href="#Exercice_additions_de_5_relatifs">Exercice_additions_de_5_relatifs()</a></dt>
-<dd></dd>
-<dt><a href="#Exercice_developper">Exercice_developper()</a></dt>
-<dd></dd>
-<dt><a href="#Double_distributivite">Double_distributivite()</a></dt>
-<dd></dd>
-<dt><a href="#Developper_Identites_remarquables2">Developper_Identites_remarquables2()</a></dt>
-<dd></dd>
-<dt><a href="#Developper_Identites_remarquables3">Developper_Identites_remarquables3()</a></dt>
-<dd></dd>
-<dt><a href="#Factoriser_Identites_remarquables3">Factoriser_Identites_remarquables3()</a></dt>
-<dd></dd>
-<dt><a href="#Factoriser_Identites_remarquables2">Factoriser_Identites_remarquables2()</a></dt>
-<dd></dd>
-<dt><a href="#Exercice_substituer">Exercice_substituer()</a></dt>
-<dd></dd>
-<dt><a href="#Exercice_equation1">Exercice_equation1()</a></dt>
-<dd></dd>
+<dd><p>Déterminer le périmètre et l&#39;aire d&#39;un carré, d&#39;un rectangle, d&#39;un triangle rectangle, d&#39;un cercle</p>
+<ul>
+<li>1 : Carré, rectangle et triangle rectangle</li>
+<li>2: Uniquement des cercles</li>
+<li>3 : Les 4 sont demandés</li>
+</ul>
+</dd>
 <dt><a href="#Exercice_ecriture_decimale_a_partir_de_fraction_decimale">Exercice_ecriture_decimale_a_partir_de_fraction_decimale()</a></dt>
-<dd></dd>
+<dd><p>On donne une fraction qui a pour dénominateur 10, 100 ou 1 000, il faut donner l&#39;écriture décimale.</p>
+<p>Le numérateur est de la forme X, XX, X0X, X00X ou XXX</p>
+</dd>
 <dt><a href="#Exercice_multiplier_ou_diviser_un_nombre_entier_par_10_100_1000">Exercice_multiplier_ou_diviser_un_nombre_entier_par_10_100_1000()</a></dt>
-<dd></dd>
+<dd><p>Multiplier ou diviser un nombre entier par 10, 100 ou 1 000</p>
+<p>Le nombre entier est de la forme X, XX, X0X, X00X ou XXX</p>
+</dd>
 <dt><a href="#Comparer_decimaux">Comparer_decimaux()</a></dt>
-<dd></dd>
+<dd><p>Comparer deux nombres décimaux</p>
+<p>Les types de comparaisons sont : </p>
+<ul>
+<li>ab ? ba</li>
+<li>aa,bb ? aa,cc</li>
+<li>a,b  a,cc avec b&gt;c</li>
+<li>0,ab 0,ba</li>
+<li>0,a0b 0,b0a</li>
+<li>a,b a,b0    </li>
+<li>0,0ab 0,0a0b</li>
+<li>a,bb  a,ccc avec b&gt;c    </li>
+<li>a+1,bb  a,cccc avec cccc&gt;bb</li>
+</ul>
+<p>aa, bb, cc correspondent à des nombres à 2 chiffres (ces 2 chiffres pouvant être distincts)</p>
+</dd>
 <dt><a href="#Pourcentage_d_un_nombre">Pourcentage_d_un_nombre()</a></dt>
-<dd></dd>
+<dd><p>Calculer 10, 20, 30, 40 ou 50% d&#39;un nombre</p>
+</dd>
 <dt><a href="#Fraction_d_un_nombre">Fraction_d_un_nombre()</a></dt>
-<dd></dd>
-<dt><a href="#Calculer_des_frequences">Calculer_des_frequences()</a></dt>
-<dd></dd>
-<dt><a href="#Calculer_des_moyennes">Calculer_des_moyennes()</a></dt>
-<dd></dd>
-<dt><a href="#Calculer_des_etendues">Calculer_des_etendues()</a></dt>
-<dd></dd>
-<dt><a href="#Variation_en_pourcentages">Variation_en_pourcentages()</a></dt>
-<dd></dd>
+<dd><p>Calculer la fracton d&#39;un nombre divisible par le dénominateur</p>
+<p>Par défaut la division du nombre par le dénominateur est inférieure à 11</p>
+</dd>
 <dt><a href="#Probleme_course">Probleme_course()</a></dt>
-<dd></dd>
+<dd><p>On achète 2 aliments dont on connait la masse (un en grammes et l&#39;autre en kilogrammes) et le prix au kilogramme. Il faut calculer le prix total.</p>
+</dd>
 <dt><a href="#Aire_de_triangles">Aire_de_triangles()</a></dt>
-<dd></dd>
+<dd><p>Calculer l&#39;aire de 3 triangles dont une hauteur est tracée.</p>
+<p>Une figure dynamique est disponible sur laquelle on peut déplacer le pied de la hauteur.</p>
+<p>Il n&#39;existe pas de version LaTeX de cet exercice.</p>
+</dd>
 <dt><a href="#Perimetre_aire_disques">Perimetre_aire_disques()</a></dt>
-<dd></dd>
+<dd><p>4 cercles sont tracés, 2 dont on connait le rayon et 2 dont on connait le diamètre.</p>
+<ul>
+<li>1 : Calculer le périmètre de cercles</li>
+<li>2 : Calculer l&#39;aire de disques</li>
+<li>3 : Calculer le périmètre et l&#39;aire de disques</li>
+</ul>
+<p>Pas de version LaTeX</p>
+</dd>
 <dt><a href="#Perimetre_aire_et_portions_de_disques">Perimetre_aire_et_portions_de_disques()</a></dt>
-<dd></dd>
+<dd><p>3 figures sont données, 1 quart de disque, un demi-disque et un 3-quarts de disque</p>
+<ul>
+<li>1 : Calculer les périmètres </li>
+<li>2 : Calculer les aires</li>
+<li>3 : Calculer les périmètres et aires
+Pas de version LaTeX</li>
+</ul>
+</dd>
 <dt><a href="#Perimetre_ou_aire_de_carres_rectangles_triangles">Perimetre_ou_aire_de_carres_rectangles_triangles()</a></dt>
-<dd></dd>
+<dd><p>Un carré, un rectangle et un triangle rectangle sont tracés.</p>
+<p>Il faut calculer les aires et périmètres.</p>
+<p>Pas de version LaTeX</p>
+</dd>
 <dt><a href="#Perimetre_ou_aire_de_figures_composees">Perimetre_ou_aire_de_figures_composees()</a></dt>
-<dd></dd>
+<dd><p>Deux figures composés de rectangles et de triangles sont tracés.</p>
+<p>Il faut calculer le périmètre et l&#39;aire par addition ou soustraction d&#39;aires</p>
+<p>Pas de version LaTeX</p>
+<p>Un seul type de figure pour l&#39;instant.</p>
+</dd>
 <dt><a href="#Exercice_differentes_ecritures_nombres_decimaux">Exercice_differentes_ecritures_nombres_decimaux()</a></dt>
-<dd></dd>
+<dd><p>Compléter des égalités sur les nombres décimaux</p>
+<ul>
+<li>n/100 = .../10 + .../100</li>
+<li>n/100 = .../100 + .../10</li>
+<li>.../100 = u+ d/10 + c/100</li>
+<li>u = .../10</li>
+<li>u = .../100</li>
+<li>n/10 = ... + .../10 + .../100</li>
+</ul>
+</dd>
 <dt><a href="#Additions_soustractions_multiplications_posees">Additions_soustractions_multiplications_posees()</a></dt>
-<dd></dd>
+<dd><p>Additions, soustractions et multiplications posées de nombres entiers</p>
+<ul>
+<li>abcd +efg</li>
+<li>abc0-efg</li>
+<li>1abc-def</li>
+<li>abc*d0e tables de 2 à 5</li>
+<li>abc*de tables de 5 à 9</li>
+</ul>
+</dd>
 <dt><a href="#Additionner_soustraires_decimaux">Additionner_soustraires_decimaux()</a></dt>
-<dd></dd>
+<dd><p>Additions et soustractions de nombres décimaux</p>
+<ul>
+<li>xxx-xx,x</li>
+<li>xxx-xx,xx</li>
+<li>xxx,x-xxx</li>
+<li>x0x-xx9,x</li>
+<li>xxx+xx,x</li>
+<li>xxx+xx,xx</li>
+<li>xxx,x+xxx</li>
+<li>x0x+xx9,x</li>
+</ul>
+</dd>
 <dt><a href="#Divisions_euclidiennes">Divisions_euclidiennes()</a></dt>
-<dd></dd>
+<dd><p>Poser et effectuer les divisions euclidiennes suivantes puis donner l&#39;égalité fondamentale correspondante.</p>
+<p>Niveau de difficulté 1 :</p>
+<ul>
+<li>division par 2, 3 , 4 ou 5</li>
+<li>division par 6 à 9</li>
+<li>un 0 dans le quotient</li>
+</ul>
+<p>Niveau de difficulté 2 : </p>
+<ul>
+<li>division par 11, 12, 15, 25</li>
+<li>division par 13,14,21,22,23 ou 24 et un 0 dans le quotient</li>
+<li>division par un multiple de 10 et un 0 dans le quotient</li>
+</ul>
+</dd>
 <dt><a href="#Division_decimale">Division_decimale()</a></dt>
-<dd></dd>
+<dd><p>Effectuer les divisions décimales suivantes et donner la valeur exacte de leur quotient.</p>
+<p>Niveau de difficulté 1 : </p>
+<ul>
+<li>entier divisé par 4 quotient : xx,25 ou xx,75</li>
+<li>entier divisé par 8 quotient : x,125 ou x,375 ou x,625 ou x,875</li>
+<li>entier divisé par 6 quotient : xxx,5</li>
+<li>quotient xx,xx division par 2, 3 , 4 ou 5</li>
+<li>quotient x,xxx division par 6 à 9</li>
+<li>un 0 dans le quotient</li>
+</ul>
+<p>Niveau de difficulté 2 : division par 3, 7 ou 9</p>
+</dd>
 <dt><a href="#Multiplier_decimaux">Multiplier_decimaux()</a></dt>
-<dd></dd>
-<dt><a href="#Ecrire_une_expression_litterale">Ecrire_une_expression_litterale()</a></dt>
-<dd></dd>
-<dt><a href="#Traduire_un_programme_de_calcul">Traduire_un_programme_de_calcul()</a></dt>
-<dd></dd>
-<dt><a href="#Calculer_la_valeur_d_une_expression_litterale">Calculer_la_valeur_d_une_expression_litterale()</a></dt>
-<dd></dd>
-<dt><a href="#Tester_une_egalite">Tester_une_egalite()</a></dt>
-<dd></dd>
-<dt><a href="#Reduire_une_expression_litterale">Reduire_une_expression_litterale()</a></dt>
-<dd></dd>
-<dt><a href="#Exercice_Thales">Exercice_Thales()</a></dt>
-<dd></dd>
-<dt><a href="#Exercice_Pythagore">Exercice_Pythagore()</a></dt>
-<dd></dd>
-<dt><a href="#Exercice_Trigo_longueurs">Exercice_Trigo_longueurs()</a></dt>
-<dd></dd>
-<dt><a href="#Exercice_Trigo_angles">Exercice_Trigo_angles()</a></dt>
-<dd></dd>
-<dt><a href="#Reciproque_Pythagore">Reciproque_Pythagore()</a></dt>
-<dd></dd>
-<dt><a href="#Problemes_Pythagore">Problemes_Pythagore()</a></dt>
-<dd></dd>
-<dt><a href="#Resoudre_une_equation_produit_nul">Resoudre_une_equation_produit_nul()</a></dt>
-<dd></dd>
+<dd><p>Multiplication de deux nombres décimaux</p>
+<ul>
+<li>xxx * xx,x chiffres inférieurs à 5</li>
+<li>xx,x * x,x</li>
+<li>x,xx * x0x</li>
+<li>0,xx * x,x</li>
+</ul>
+</dd>
 <dt><a href="#Code_LaTeX_personnalise">Code_LaTeX_personnalise()</a></dt>
 <dd></dd>
 <dt><a href="#HTML_personnalise">HTML_personnalise()</a></dt>
@@ -485,89 +563,37 @@ Additionner deux entiers
 
 **Kind**: global function  
 **Auteur**: Rémi Angot  
-<a name="Exercice_additions_relatifs_a_trou"></a>
-
-## Exercice\_additions\_relatifs\_a\_trou()
-**Kind**: global function  
-**Auteur**: Rémi Angot  
-<a name="Exercice_soustractions_relatifs"></a>
-
-## Exercice\_soustractions\_relatifs()
-**Kind**: global function  
-**Auteur**: Rémi Angot  
-<a name="Exercice_multiplications_relatifs"></a>
-
-## Exercice\_multiplications\_relatifs()
-**Kind**: global function  
-**Auteur**: Rémi Angot  
 <a name="Exercice_fractions_simplifier"></a>
 
 ## Exercice\_fractions\_simplifier()
+Simplifier une fraction, le facteur commun est inférieur à une valeur donnée en paramètre qui est 11 par défaut
+
 **Kind**: global function  
 **Auteur**: Rémi Angot  
 <a name="Egalites_entre_fractions"></a>
 
 ## Egalites\_entre\_fractions()
+Écrire une fraction avec un nouveau dénominateur qui est un multiple de son dénominateur (ce multiple est inférieur à une valeur maximale de 11 par défaut)
+
 **Kind**: global function  
 **Auteur**: Rémi Angot  
 <a name="Criteres_de_divisibilite"></a>
 
 ## Criteres\_de\_divisibilite()
+Un nombre est-il divisible par : 
+
+* 2, 5, 10 ?
+* 3, 9 ?
+* 2, 3, 5, 9, 10 ? 
+* 2, 3, 5, 9, 10  et un autre nombre qui peut être 7, 13, 17, ou 19 ?
+
 **Kind**: global function  
 **Auteur**: Rémi Angot  
-<a name="Exercice_comparer_deux_fractions"></a>
-
-## Exercice\_comparer\_deux\_fractions()
-**Kind**: global function  
-**Auteur**: Rémi Angot  
-<a name="Exercice_comparer_quatre_fractions"></a>
-
-## Exercice\_comparer\_quatre\_fractions()
-**Kind**: global function  
-**Auteur**: Rémi Angot  
-<a name="Exercice_additionner_des_fractions_5e"></a>
-
-## Exercice\_additionner\_des\_fractions\_5e()
-**Kind**: global function  
-**Auteur**: Rémi Angot  
-<a name="Exercice_additionner_ou_soustraire_des_fractions_5e"></a>
-
-## Exercice\_additionner\_ou\_soustraire\_des\_fractions\_5e()
-**Kind**: global function  
-**Auteur**: Rémi Angot  
-<a name="Exercice_additionner_des_fractions"></a>
-
-## Exercice\_additionner\_des\_fractions()
-**Kind**: global function  
-**Auteur**: Rémi Angot  
-<a name="Exercice_additionner_ou_soustraire_des_fractions"></a>
-
-## Exercice\_additionner\_ou\_soustraire\_des\_fractions()
-**Kind**: global function  
-**Auteur**: Rémi Angot  
-<a name="Exercice_trouver_l_inverse"></a>
-
-## Exercice\_trouver\_l\_inverse()
-**Kind**: global function  
-**Auteur**: Jean-Claude Lhote  
-<a name="Exercice_multiplier_fractions"></a>
-
-## Exercice\_multiplier\_fractions()
-**Kind**: global function  
-**Auteur**: Jean-Claude Lhote  
-<a name="Exercice_diviser_fractions"></a>
-
-## Exercice\_diviser\_fractions()
-**Kind**: global function  
-**Auteur**: Jean-Claude Lhote  
-<a name="Exercice_additionner_fraction_produit"></a>
-
-## Exercice\_additionner\_fraction\_produit()
-**Kind**: global function  
-**Auteur**: Jean-Claude Lhote  
 <a name="Exercice_fractions_differentes_ecritures"></a>
 
 ## Exercice\_fractions\_differentes\_ecritures()
+Décomposer une fraction (partie entière + fraction inférieure à 1) puis donner l'écriture décimale.
+
 **Kind**: global function  
 **Auteur**: Rémi Angot  
 <a name="Exercice_fractions_decomposer"></a>
@@ -578,251 +604,279 @@ Additionner deux entiers
 <a name="Exercice_conversions_de_longueurs"></a>
 
 ## Exercice\_conversions\_de\_longueurs()
+Conversions de longueur en utilisant le préfixe pour déterminer la multiplication ou division à faire.
+
+* 1 : De dam, hm, km vers m
+* 2 : De dm, cm, mm vers m
+* 3 : Conversions en mètres
+* 4 : Toutes les conversions de longueurs
+* Paramètre supplémentaire : utiliser des nombres décimaux (par défaut tous les nombres sont entiers)
+
 **Kind**: global function  
 **Auteur**: Rémi Angot  
 <a name="Exercice_conversions"></a>
 
 ## Exercice\_conversions()
+Conversions  mètres, litres, grammes, octets (et euros pour la version LaTeX) en utilisant le préfixe pour déterminer la multiplication ou division à faire.
+
+* 1 : De da, h, k vers l'unité de référence
+* 2 : De d, c, m vers l'unité de référence
+* 3 : Multiplications ou divisions vers l'unité de référence
+* 4 : Conversions d'octets
+* 5 : Un mélange de toutes les conversions
+* Paramètre supplémentaire : utiliser des nombres décimaux (par défaut tous les nombres sont entiers)
+
 **Kind**: global function  
 **Auteur**: Rémi Angot  
 <a name="Exercice_conversions_aires"></a>
 
 ## Exercice\_conversions\_aires()
+Conversions d'aires en utilisant le préfixe pour déterminer la multiplication ou division à faire.
+
+Dans la correction, on montre que l'on multiplie ou divisie à 2 reprises par le coefficient donné par le préfixe
+
+* 1 : De dam², hm², km² vers m²
+* 2 : De dm², cm², mm² vers m²
+* 3 : Conversions en mètres-carrés
+* 4 : Conversions avec des multiplications ou des divisions
+* 5 : Conversions avec des ares, des centiares et des hectares
+* 6 : Un mélange de toutes les conversions
+* Paramètre supplémentaire : utiliser des nombres décimaux (par défaut tous les nombres sont entiers)
+
 **Kind**: global function  
 **Auteur**: Rémi Angot  
 <a name="Exercice_conversions_volumes"></a>
 
 ## Exercice\_conversions\_volumes()
+Conversions de volumes.
+
+Dans la correction, on ne voit qu'une multiplication ou qu'un division pour obtenir le résultat
+
+* 1 : Conversions en mètres-cubes avec des multiplications
+* 2 : Conversions en mètres-cubes avec des divisions
+* 3 : Conversions en mètres-cubes avec des multiplications ou divisions
+* 4 : Conversions avec des multiplications ou divisions
+* Paramètre supplémentaire : utiliser des nombres décimaux (par défaut tous les nombres sont entiers)
+
 **Kind**: global function  
 **Auteur**: Rémi Angot  
 <a name="Exercice_perimetres_et_aires"></a>
 
 ## Exercice\_perimetres\_et\_aires()
-**Kind**: global function  
-**Auteur**: Rémi Angot  
-<a name="Exercice_simplification_somme_algebrique"></a>
+Déterminer le périmètre et l'aire d'un carré, d'un rectangle, d'un triangle rectangle, d'un cercle
 
-## Exercice\_simplification\_somme\_algebrique()
-**Kind**: global function  
-**Auteur**: Rémi Angot  
-<a name="Exercice_additions_et_soustraction_de_relatifs"></a>
+* 1 : Carré, rectangle et triangle rectangle
+* 2: Uniquement des cercles
+* 3 : Les 4 sont demandés
 
-## Exercice\_additions\_et\_soustraction\_de\_relatifs()
-**Kind**: global function  
-**Auteur**: Rémi Angot  
-<a name="Exercice_additions_de_5_relatifs"></a>
-
-## Exercice\_additions\_de\_5\_relatifs()
-**Kind**: global function  
-**Auteur**: Rémi Angot  
-<a name="Exercice_developper"></a>
-
-## Exercice\_developper()
-**Kind**: global function  
-**Auteur**: Rémi Angot  
-<a name="Double_distributivite"></a>
-
-## Double\_distributivite()
-**Kind**: global function  
-**Auteur**: Jean-Claude Lhote  
-<a name="Developper_Identites_remarquables2"></a>
-
-## Developper\_Identites\_remarquables2()
-**Kind**: global function  
-**Auteur**: Jean-Claude Lhote  
-<a name="Developper_Identites_remarquables3"></a>
-
-## Developper\_Identites\_remarquables3()
-**Kind**: global function  
-**Auteur**: Jean-Claude Lhote  
-<a name="Factoriser_Identites_remarquables3"></a>
-
-## Factoriser\_Identites\_remarquables3()
-**Kind**: global function  
-**Auteur**: Jean-Claude Lhote  
-<a name="Factoriser_Identites_remarquables2"></a>
-
-## Factoriser\_Identites\_remarquables2()
-**Kind**: global function  
-**Auteur**: Jean-Claude Lhote  
-<a name="Exercice_substituer"></a>
-
-## Exercice\_substituer()
-**Kind**: global function  
-**Auteur**: Rémi Angot  
-<a name="Exercice_equation1"></a>
-
-## Exercice\_equation1()
 **Kind**: global function  
 **Auteur**: Rémi Angot  
 <a name="Exercice_ecriture_decimale_a_partir_de_fraction_decimale"></a>
 
 ## Exercice\_ecriture\_decimale\_a\_partir\_de\_fraction\_decimale()
+On donne une fraction qui a pour dénominateur 10, 100 ou 1 000, il faut donner l'écriture décimale.
+
+Le numérateur est de la forme X, XX, X0X, X00X ou XXX
+
 **Kind**: global function  
 **Auteur**: Rémi Angot  
 <a name="Exercice_multiplier_ou_diviser_un_nombre_entier_par_10_100_1000"></a>
 
 ## Exercice\_multiplier\_ou\_diviser\_un\_nombre\_entier\_par\_10\_100\_1000()
+Multiplier ou diviser un nombre entier par 10, 100 ou 1 000
+
+Le nombre entier est de la forme X, XX, X0X, X00X ou XXX
+
 **Kind**: global function  
 **Auteur**: Rémi Angot  
 <a name="Comparer_decimaux"></a>
 
 ## Comparer\_decimaux()
+Comparer deux nombres décimaux
+
+Les types de comparaisons sont : 
+* ab ? ba
+* aa,bb ? aa,cc
+* a,b  a,cc avec b>c
+* 0,ab 0,ba
+* 0,a0b 0,b0a
+* a,b a,b0	
+* 0,0ab 0,0a0b
+* a,bb  a,ccc avec b>c	
+* a+1,bb  a,cccc avec cccc>bb
+
+aa, bb, cc correspondent à des nombres à 2 chiffres (ces 2 chiffres pouvant être distincts)
+
 **Kind**: global function  
 **Auteur**: Rémi Angot  
 <a name="Pourcentage_d_un_nombre"></a>
 
 ## Pourcentage\_d\_un\_nombre()
+Calculer 10, 20, 30, 40 ou 50% d'un nombre
+
 **Kind**: global function  
 **Auteur**: Rémi Angot  
 <a name="Fraction_d_un_nombre"></a>
 
 ## Fraction\_d\_un\_nombre()
-**Kind**: global function  
-**Auteur**: Rémi Angot  
-<a name="Calculer_des_frequences"></a>
+Calculer la fracton d'un nombre divisible par le dénominateur
 
-## Calculer\_des\_frequences()
-**Kind**: global function  
-**Auteur**: Jean-Claude Lhote  
-<a name="Calculer_des_moyennes"></a>
+Par défaut la division du nombre par le dénominateur est inférieure à 11
 
-## Calculer\_des\_moyennes()
-**Kind**: global function  
-**Auteur**: Jean-Claude Lhote  
-<a name="Calculer_des_etendues"></a>
-
-## Calculer\_des\_etendues()
-**Kind**: global function  
-**Auteur**: Jean-Claude Lhote  
-<a name="Variation_en_pourcentages"></a>
-
-## Variation\_en\_pourcentages()
 **Kind**: global function  
 **Auteur**: Rémi Angot  
 <a name="Probleme_course"></a>
 
 ## Probleme\_course()
+On achète 2 aliments dont on connait la masse (un en grammes et l'autre en kilogrammes) et le prix au kilogramme. Il faut calculer le prix total.
+
 **Kind**: global function  
 **Auteur**: Rémi Angot  
 <a name="Aire_de_triangles"></a>
 
 ## Aire\_de\_triangles()
+Calculer l'aire de 3 triangles dont une hauteur est tracée.
+
+Une figure dynamique est disponible sur laquelle on peut déplacer le pied de la hauteur.
+
+Il n'existe pas de version LaTeX de cet exercice.
+
 **Kind**: global function  
 **Auteur**: Rémi Angot  
 <a name="Perimetre_aire_disques"></a>
 
 ## Perimetre\_aire\_disques()
+4 cercles sont tracés, 2 dont on connait le rayon et 2 dont on connait le diamètre.
+* 1 : Calculer le périmètre de cercles
+* 2 : Calculer l'aire de disques
+* 3 : Calculer le périmètre et l'aire de disques
+
+Pas de version LaTeX
+
 **Kind**: global function  
 **Auteur**: Rémi Angot  
 <a name="Perimetre_aire_et_portions_de_disques"></a>
 
 ## Perimetre\_aire\_et\_portions\_de\_disques()
+3 figures sont données, 1 quart de disque, un demi-disque et un 3-quarts de disque
+* 1 : Calculer les périmètres 
+* 2 : Calculer les aires
+* 3 : Calculer les périmètres et aires
+Pas de version LaTeX
+
 **Kind**: global function  
 **Auteur**: Rémi Angot  
 <a name="Perimetre_ou_aire_de_carres_rectangles_triangles"></a>
 
 ## Perimetre\_ou\_aire\_de\_carres\_rectangles\_triangles()
+Un carré, un rectangle et un triangle rectangle sont tracés.
+
+Il faut calculer les aires et périmètres.
+
+Pas de version LaTeX
+
 **Kind**: global function  
 **Auteur**: Rémi Angot  
 <a name="Perimetre_ou_aire_de_figures_composees"></a>
 
 ## Perimetre\_ou\_aire\_de\_figures\_composees()
+Deux figures composés de rectangles et de triangles sont tracés.
+
+Il faut calculer le périmètre et l'aire par addition ou soustraction d'aires
+
+Pas de version LaTeX
+
+Un seul type de figure pour l'instant.
+
 **Kind**: global function  
 **Auteur**: Rémi Angot  
 <a name="Exercice_differentes_ecritures_nombres_decimaux"></a>
 
 ## Exercice\_differentes\_ecritures\_nombres\_decimaux()
+Compléter des égalités sur les nombres décimaux
+* n/100 = .../10 + .../100
+* n/100 = .../100 + .../10
+* .../100 = u+ d/10 + c/100
+* u = .../10
+* u = .../100
+* n/10 = ... + .../10 + .../100
+
 **Kind**: global function  
 **Auteur**: Rémi Angot  
 <a name="Additions_soustractions_multiplications_posees"></a>
 
 ## Additions\_soustractions\_multiplications\_posees()
+Additions, soustractions et multiplications posées de nombres entiers
+
+* abcd +efg
+* abc0-efg
+* 1abc-def
+* abc*d0e tables de 2 à 5
+* abc*de tables de 5 à 9
+
 **Kind**: global function  
 **Auteur**: Rémi Angot  
 <a name="Additionner_soustraires_decimaux"></a>
 
 ## Additionner\_soustraires\_decimaux()
+Additions et soustractions de nombres décimaux
+* xxx-xx,x
+* xxx-xx,xx
+* xxx,x-xxx
+* x0x-xx9,x
+* xxx+xx,x
+* xxx+xx,xx
+* xxx,x+xxx
+* x0x+xx9,x
+
 **Kind**: global function  
 **Auteur**: Rémi Angot  
 <a name="Divisions_euclidiennes"></a>
 
 ## Divisions\_euclidiennes()
+Poser et effectuer les divisions euclidiennes suivantes puis donner l'égalité fondamentale correspondante.
+
+Niveau de difficulté 1 :
+* division par 2, 3 , 4 ou 5
+* division par 6 à 9
+* un 0 dans le quotient
+
+Niveau de difficulté 2 : 
+* division par 11, 12, 15, 25
+* division par 13,14,21,22,23 ou 24 et un 0 dans le quotient
+* division par un multiple de 10 et un 0 dans le quotient
+
 **Kind**: global function  
 **Auteur**: Rémi Angot  
 <a name="Division_decimale"></a>
 
 ## Division\_decimale()
+Effectuer les divisions décimales suivantes et donner la valeur exacte de leur quotient.
+
+Niveau de difficulté 1 : 
+* entier divisé par 4 quotient : xx,25 ou xx,75
+* entier divisé par 8 quotient : x,125 ou x,375 ou x,625 ou x,875
+* entier divisé par 6 quotient : xxx,5
+* quotient xx,xx division par 2, 3 , 4 ou 5
+* quotient x,xxx division par 6 à 9
+* un 0 dans le quotient
+
+Niveau de difficulté 2 : division par 3, 7 ou 9
+
 **Kind**: global function  
 **Auteur**: Rémi Angot  
 <a name="Multiplier_decimaux"></a>
 
 ## Multiplier\_decimaux()
+Multiplication de deux nombres décimaux
+
+* xxx * xx,x chiffres inférieurs à 5
+* xx,x * x,x
+* x,xx * x0x
+* 0,xx * x,x
+
 **Kind**: global function  
 **Auteur**: Rémi Angot  
-<a name="Ecrire_une_expression_litterale"></a>
-
-## Ecrire\_une\_expression\_litterale()
-**Kind**: global function  
-**Auteur**: Rémi Angot  
-<a name="Traduire_un_programme_de_calcul"></a>
-
-## Traduire\_un\_programme\_de\_calcul()
-**Kind**: global function  
-**Auteur**: Rémi Angot  
-<a name="Calculer_la_valeur_d_une_expression_litterale"></a>
-
-## Calculer\_la\_valeur\_d\_une\_expression\_litterale()
-**Kind**: global function  
-**Auteur**: Rémi Angot  
-<a name="Tester_une_egalite"></a>
-
-## Tester\_une\_egalite()
-**Kind**: global function  
-**Auteur**: Rémi Angot  
-<a name="Reduire_une_expression_litterale"></a>
-
-## Reduire\_une\_expression\_litterale()
-**Kind**: global function  
-**Auteur**: Rémi Angot  
-<a name="Exercice_Thales"></a>
-
-## Exercice\_Thales()
-**Kind**: global function  
-**Auteur**: Jean-Claude Lhote  
-<a name="Exercice_Pythagore"></a>
-
-## Exercice\_Pythagore()
-**Kind**: global function  
-**Auteur**: Jean-Claude Lhote  
-<a name="Exercice_Trigo_longueurs"></a>
-
-## Exercice\_Trigo\_longueurs()
-**Kind**: global function  
-**Auteur**: Jean-Claude Lhote  
-<a name="Exercice_Trigo_angles"></a>
-
-## Exercice\_Trigo\_angles()
-**Kind**: global function  
-**Auteur**: Jean-Claude Lhote
-Calcul d'angle dans le triangle rectangle
-Le niveau 1 se limite à l'utilisation de Arccos
-Le niveau 2 utilise la fonction trigo la plus pertinente pour un calcul direct  
-<a name="Reciproque_Pythagore"></a>
-
-## Reciproque\_Pythagore()
-**Kind**: global function  
-**Auteur**: Rémi Angot  
-<a name="Problemes_Pythagore"></a>
-
-## Problemes\_Pythagore()
-**Kind**: global function  
-**Auteur**: Rémi Angot  
-<a name="Resoudre_une_equation_produit_nul"></a>
-
-## Resoudre\_une\_equation\_produit\_nul()
-**Kind**: global function  
-**Auteur**: Jean-Claude Lhote  
 <a name="Code_LaTeX_personnalise"></a>
 
 ## Code\_LaTeX\_personnalise()
