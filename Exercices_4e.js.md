@@ -2,13 +2,42 @@
 
 <dl>
 <dt><a href="#Exercice_trouver_l_inverse">Exercice_trouver_l_inverse()</a></dt>
-<dd></dd>
+<dd><ul>
+<li>Calcul de l&#39;inverse d&#39;un nombre. </li>
+</ul>
+<p>Paramétrages possibles :</p>
+<ul>
+<li>1 : inverse d&#39;un nombre entier</li>
+<li>2 : inverse d&#39;une fraction</li>
+<li>3 : inverse d&#39;un nombre décimal</li>
+<li>4 : mélange des trois autres niveaux</li>
+</ul>
+</dd>
 <dt><a href="#Exercice_multiplier_fractions">Exercice_multiplier_fractions()</a></dt>
-<dd></dd>
+<dd><p>Exercice de calcul de produit de deux fractions. </p>
+<p>Paramétrages possibles :</p>
+<ul>
+<li>1 : Produits de nombres positifs seulement</li>
+<li>2 : deux questions niveau 1 puis deux questions niveau 3</li>
+<li>3 : Produits de nombres relatifs</li>
+<li>Si décomposition cochée : les nombres utilisés sont plus importants.</li>
+</ul>
+</dd>
 <dt><a href="#Exercice_diviser_fractions">Exercice_diviser_fractions()</a></dt>
-<dd></dd>
+<dd><p>Calcul du quotient de deux fractions. Paramétrages possibles :</p>
+<ul>
+<li>1 : Nombres positifs exclusivement</li>
+<li>2 : nombres relatifs</li>
+</ul>
+</dd>
 <dt><a href="#Exercice_additionner_fraction_produit">Exercice_additionner_fraction_produit()</a></dt>
-<dd></dd>
+<dd><ul>
+<li>Calcul fractionnaire : somme d&#39;une fraction et du produit de deux autres fractions. Paramétrages possibles :
+1 : Calcul avec nombres positifs sans piège de priorité</li>
+<li>2 : Calcul avec nombres positifs avec piège</li>
+<li>3 : Calcul avec nombres relatifs</li>
+</ul>
+</dd>
 <dt><a href="#Exercice_developper">Exercice_developper()</a></dt>
 <dd><p>Développer en utilisant la distributivité simple</p>
 <ul>
@@ -53,21 +82,46 @@
 <a name="Exercice_trouver_l_inverse"></a>
 
 ## Exercice\_trouver\_l\_inverse()
+* Calcul de l'inverse d'un nombre. 
+
+Paramétrages possibles :
+* 1 : inverse d'un nombre entier
+* 2 : inverse d'une fraction
+* 3 : inverse d'un nombre décimal
+* 4 : mélange des trois autres niveaux
+
 **Kind**: global function  
 **Auteur**: Jean-Claude Lhote  
 <a name="Exercice_multiplier_fractions"></a>
 
 ## Exercice\_multiplier\_fractions()
+Exercice de calcul de produit de deux fractions. 
+
+Paramétrages possibles :
+* 1 : Produits de nombres positifs seulement
+* 2 : deux questions niveau 1 puis deux questions niveau 3
+* 3 : Produits de nombres relatifs
+* Si décomposition cochée : les nombres utilisés sont plus importants.
+
 **Kind**: global function  
 **Auteur**: Jean-Claude Lhote  
 <a name="Exercice_diviser_fractions"></a>
 
 ## Exercice\_diviser\_fractions()
+Calcul du quotient de deux fractions. Paramétrages possibles :
+* 1 : Nombres positifs exclusivement
+* 2 : nombres relatifs
+
 **Kind**: global function  
 **Auteur**: Jean-Claude Lhote  
 <a name="Exercice_additionner_fraction_produit"></a>
 
 ## Exercice\_additionner\_fraction\_produit()
+* Calcul fractionnaire : somme d'une fraction et du produit de deux autres fractions. Paramétrages possibles :
+1 : Calcul avec nombres positifs sans piège de priorité
+* 2 : Calcul avec nombres positifs avec piège
+* 3 : Calcul avec nombres relatifs
+
 **Kind**: global function  
 **Auteur**: Jean-Claude Lhote  
 <a name="Exercice_developper"></a>

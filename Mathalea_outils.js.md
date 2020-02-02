@@ -29,7 +29,7 @@ Si le nombre de couples possibles est inférieur à nombre_de_couples_min alors
 </dd>
 <dt><a href="#compare_fractions">compare_fractions()</a></dt>
 <dd><p>Fonction de comparaison à utiliser avec tableau.sort(compare_fractions)</p>
-<p>Le tableau doit être du type [[num,den],[num2,den2]]</p>
+<p>Le tableau doit être du type <code>[[num,den],[num2,den2]]</code></p>
 </dd>
 <dt><a href="#ecriture_nombre_relatif">ecriture_nombre_relatif()</a></dt>
 <dd><p>Ajoute les parenthèses et le signe</p>
@@ -124,24 +124,24 @@ Le résultat est un string qui doit être entouré de $ pour le mode mathématiq
 <dt><a href="#tex_enumerate">tex_enumerate()</a></dt>
 <dd><ul>
 <li>Retourne un environnement LaTeX enumerate à partir d&#39;une liste.</li>
-<li><br> est remplacé par un saut de paragraphe</li>
-<li><br><br> est remplacé par un saut de paragraphe et un medskip</li>
+<li><code>&lt;br&gt;</code>est remplacé par un saut de paragraphe</li>
+<li><code>&lt;br&gt;&lt;br&gt;</code> est remplacé par un saut de paragraphe et un medskip</li>
 <li>L&#39;espacement est généré avec spacing</li>
 </ul>
 </dd>
 <dt><a href="#tex_enumerate_sans_numero">tex_enumerate_sans_numero()</a></dt>
 <dd><ul>
 <li>Retourne un environnement LaTeX enumerate à partir d&#39;une liste sans afficher les numéros.</li>
-<li><br> est remplacé par un saut de paragraphe</li>
-<li><br><br> est remplacé par un saut de paragraphe et un medskip</li>
+<li><code>&lt;br&gt;</code> est remplacé par un saut de paragraphe</li>
+<li><code>&lt;br&gt;&lt;br&gt;</code> est remplacé par un saut de paragraphe et un medskip</li>
 <li>L&#39;espacement est généré avec spacing</li>
 </ul>
 </dd>
 <dt><a href="#tex_paragraphe">tex_paragraphe()</a></dt>
 <dd><ul>
 <li>Concatène les éléments d&#39;une liste avec un saut de ligne entre chaque élément</li>
-<li><br> est remplacé par un saut de paragraphe</li>
-<li><br><br> est remplacé par un saut de paragraphe et un medskip</li>
+<li><code>&lt;br&gt;</code> est remplacé par un saut de paragraphe</li>
+<li><code>&lt;br&gt;&lt;br&gt;</code> est remplacé par un saut de paragraphe et un medskip</li>
 </ul>
 </dd>
 <dt><a href="#html_enumerate">html_enumerate(liste, spacing)</a></dt>
@@ -334,7 +334,7 @@ Créé un tableau avec toutes les valeurs de 1 à max sauf celle de la liste à 
 ## compare\_fractions()
 Fonction de comparaison à utiliser avec tableau.sort(compare_fractions)
 
-Le tableau doit être du type [[num,den],[num2,den2]]
+Le tableau doit être du type `[[num,den],[num2,den2]]`
 
 **Kind**: global function  
 **Author**: Rémi Angot  
@@ -620,8 +620,8 @@ Renvoit le nom du mois
 
 ## tex\_enumerate()
 * Retourne un environnement LaTeX enumerate à partir d'une liste.
-* <br> est remplacé par un saut de paragraphe
-* <br><br> est remplacé par un saut de paragraphe et un medskip
+* `<br>`est remplacé par un saut de paragraphe
+* `<br><br>` est remplacé par un saut de paragraphe et un medskip
 * L'espacement est généré avec spacing
 
 **Kind**: global function  
@@ -630,8 +630,8 @@ Renvoit le nom du mois
 
 ## tex\_enumerate\_sans\_numero()
 * Retourne un environnement LaTeX enumerate à partir d'une liste sans afficher les numéros.
-* <br> est remplacé par un saut de paragraphe
-* <br><br> est remplacé par un saut de paragraphe et un medskip
+* `<br>` est remplacé par un saut de paragraphe
+* `<br><br>` est remplacé par un saut de paragraphe et un medskip
 * L'espacement est généré avec spacing
 
 **Kind**: global function  
@@ -640,8 +640,8 @@ Renvoit le nom du mois
 
 ## tex\_paragraphe()
 * Concatène les éléments d'une liste avec un saut de ligne entre chaque élément
-* <br> est remplacé par un saut de paragraphe
-* <br><br> est remplacé par un saut de paragraphe et un medskip
+* `<br>` est remplacé par un saut de paragraphe
+* `<br><br>` est remplacé par un saut de paragraphe et un medskip
 
 **Kind**: global function  
 **Auteur**: Rémi Angot  
