@@ -21,8 +21,8 @@ Si le nombre de couples possibles est inférieur à nombre_de_couples_min alors
 <dt><a href="#enleve_element">enleve_element(liste, element)</a></dt>
 <dd><p>Enlève toutes les occurences d&#39;un élément d&#39;un tableau donné</p>
 </dd>
-<dt><a href="#choice">choice(liste)</a></dt>
-<dd><p>Retourne un élément au hasard de la liste</p>
+<dt><a href="#choice">choice(liste, liste_a_eviter)</a></dt>
+<dd><p>Retourne un élément au hasard de la liste sans appartenir à une liste donnée</p>
 </dd>
 <dt><a href="#range1">range1(max, liste)</a></dt>
 <dd><p>Créé un tableau avec toutes les valeurs de 1 à max sauf celle de la liste à éviter</p>
@@ -186,6 +186,9 @@ Le résultat est un string qui doit être entouré de $ pour le mode mathématiq
 <dt><a href="#decomposition_facteurs_premiers">decomposition_facteurs_premiers()</a></dt>
 <dd><p>Retourne le code LaTeX de la décomposition en produit de facteurs premiers d&#39;un nombre</p>
 </dd>
+<dt><a href="#liste_des_diviseurs">liste_des_diviseurs()</a></dt>
+<dd><p>Retourne la liste des diviseurs d&#39;un entier</p>
+</dd>
 <dt><a href="#tex_fraction">tex_fraction()</a></dt>
 <dd><p>Retourne le code LaTeX d&#39;une fraction a/b</p>
 </dd>
@@ -296,8 +299,8 @@ Enlève toutes les occurences d'un élément d'un tableau donné
 
 <a name="choice"></a>
 
-## choice(liste)
-Retourne un élément au hasard de la liste
+## choice(liste, liste_a_eviter)
+Retourne un élément au hasard de la liste sans appartenir à une liste donnée
 
 **Kind**: global function  
 **Author**: Rémi Angot  
@@ -305,6 +308,7 @@ Retourne un élément au hasard de la liste
 | Param | Type |
 | --- | --- |
 | liste | <code>liste</code> | 
+| liste_a_eviter | <code>liste\_a\_eviter</code> | 
 
 **Example**  
 ```js
@@ -752,6 +756,13 @@ Retourne la liste des nombres premiers inférieurs à 300
 
 ## decomposition\_facteurs\_premiers()
 Retourne le code LaTeX de la décomposition en produit de facteurs premiers d'un nombre
+
+**Kind**: global function  
+**Auteur**: Rémi Angot  
+<a name="liste_des_diviseurs"></a>
+
+## liste\_des\_diviseurs()
+Retourne la liste des diviseurs d'un entier
 
 **Kind**: global function  
 **Auteur**: Rémi Angot  

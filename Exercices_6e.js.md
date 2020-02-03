@@ -258,6 +258,9 @@ Pas de version LaTeX</li>
 <p>Pas de version LaTeX</p>
 <p>Un seul type de figure pour l&#39;instant.</p>
 </dd>
+<dt><a href="#Connaitre_formules_de_perimetre_et_aires">Connaitre_formules_de_perimetre_et_aires()</a></dt>
+<dd><p>Citer des formules de périmètre, des formules d&#39;aire ou la définition de π</p>
+</dd>
 <dt><a href="#Exercice_differentes_ecritures_nombres_decimaux">Exercice_differentes_ecritures_nombres_decimaux()</a></dt>
 <dd><p>Compléter des égalités sur les nombres décimaux</p>
 <ul>
@@ -327,6 +330,39 @@ Pas de version LaTeX</li>
 <li>xx,x * x,x</li>
 <li>x,xx * x0x</li>
 <li>0,xx * x,x</li>
+</ul>
+</dd>
+<dt><a href="#Priorites">Priorites()</a></dt>
+<dd><p>Plusieurs type de calcul avec des entiers.</p>
+<p>Sans parenthèses :  </p>
+<ul>
+<li>a+b*c</li>
+<li>a+b÷c</li>
+<li>a÷b*c</li>
+<li>a-b*c</li>
+<li>a*b÷c</li>
+<li>a*b+c</li>
+<li>a-b+c</li>
+<li>a+b+c*d</li>
+<li>a<em>b+c</em>d</li>
+<li>a<em>b</em>c-d</li>
+<li>a*b-c÷d</li>
+<li>a*b+c÷d</li>
+</ul>
+<p>Avec parenthèses : </p>
+<ul>
+<li>a*(b-c)</li>
+<li>(a-b)*c</li>
+<li>(a-b)÷c</li>
+<li>a÷(b+c)</li>
+<li>(a-b)÷c</li>
+<li>a<em>(b-c)</em>d</li>
+<li>a<em>b</em>(c-d)</li>
+<li>a<em>(b-c</em>d)</li>
+<li>(a+b*c)÷d</li>
+<li>a<em>(b-c</em>d)</li>
+<li>a*b÷(c+d)</li>
+<li>a*(b÷c+d)</li>
 </ul>
 </dd>
 <dt><a href="#Code_LaTeX_personnalise">Code_LaTeX_personnalise()</a></dt>
@@ -790,6 +826,13 @@ Un seul type de figure pour l'instant.
 
 **Kind**: global function  
 **Auteur**: Rémi Angot  
+<a name="Connaitre_formules_de_perimetre_et_aires"></a>
+
+## Connaitre\_formules\_de\_perimetre\_et\_aires()
+Citer des formules de périmètre, des formules d'aire ou la définition de π
+
+**Kind**: global function  
+**Auteur**: Rémi Angot  
 <a name="Exercice_differentes_ecritures_nombres_decimaux"></a>
 
 ## Exercice\_differentes\_ecritures\_nombres\_decimaux()
@@ -874,6 +917,41 @@ Multiplication de deux nombres décimaux
 * xx,x * x,x
 * x,xx * x0x
 * 0,xx * x,x
+
+**Kind**: global function  
+**Auteur**: Rémi Angot  
+<a name="Priorites"></a>
+
+## Priorites()
+Plusieurs type de calcul avec des entiers.
+
+Sans parenthèses :  
+* a+b*c
+* a+b÷c
+* a÷b*c
+* a-b*c
+* a*b÷c
+* a*b+c
+* a-b+c
+* a+b+c*d
+* a*b+c*d
+* a*b*c-d
+* a*b-c÷d
+* a*b+c÷d
+
+Avec parenthèses : 
+* a*(b-c)
+* (a-b)*c
+* (a-b)÷c
+* a÷(b+c)
+* (a-b)÷c
+* a*(b-c)*d
+* a*b*(c-d)
+* a*(b-c*d)
+* (a+b*c)÷d
+* a*(b-c*d)
+* a*b÷(c+d)
+* a*(b÷c+d)
 
 **Kind**: global function  
 **Auteur**: Rémi Angot  
