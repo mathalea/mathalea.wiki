@@ -98,6 +98,22 @@
 <li>ax^2+bx+c</li>
 </ul>
 </dd>
+<dt><a href="#Exercice_angles_triangles">Exercice_angles_triangles()</a></dt>
+<dd><p>Déterminer la valeur d&#39;un angle dans un triangle.</p>
+<p>Correction avec détails ou pas. 9 cas différents</p>
+<ul>
+<li>On connait 2 angles sur 3.</li>
+<li>Dans un triangle rectangle, on connait un angle aigu.</li>
+<li>Dans un triangle isocèle, on connait un angle à la base.</li>
+<li>Dans un triangle isocèle, on connait l&#39;angle au sommet principal.</li>
+<li>Quelle est la mesure d&#39;un angle aigu dans un triangle rectangle qui a 2 angles égaux ?</li>
+<li>Dans un triangle rectangle, un angle aigu mesure le double de l&#39;autre.</li>
+<li>Dans un triangle rectangle, un angle aigu mesure le quart de l&#39;autre.</li>
+<li>Dans un triangle rectangle, un angle aigu mesure 5 fois l&#39;autre.</li>
+<li>Un triangle a 3 angles égaux.</li>
+<li>Dans un triangle rectangle, un angle mesure le tiers de l&#39;autre.</li>
+</ul>
+</dd>
 <dt><a href="#Calculer_des_frequences">Calculer_des_frequences()</a></dt>
 <dd></dd>
 <dt><a href="#Calculer_des_moyennes">Calculer_des_moyennes()</a></dt>
@@ -313,6 +329,25 @@ x, y, z étant 3 entiers compris entre 2 et 9, calculer :
 
 **Kind**: global function  
 **Auteur**: Rémi Angot  
+<a name="Exercice_angles_triangles"></a>
+
+## Exercice\_angles\_triangles()
+Déterminer la valeur d'un angle dans un triangle.
+
+Correction avec détails ou pas. 9 cas différents
+* On connait 2 angles sur 3.
+* Dans un triangle rectangle, on connait un angle aigu.
+* Dans un triangle isocèle, on connait un angle à la base.
+* Dans un triangle isocèle, on connait l'angle au sommet principal.
+* Quelle est la mesure d'un angle aigu dans un triangle rectangle qui a 2 angles égaux ?
+* Dans un triangle rectangle, un angle aigu mesure le double de l'autre.
+* Dans un triangle rectangle, un angle aigu mesure le quart de l'autre.
+* Dans un triangle rectangle, un angle aigu mesure 5 fois l'autre.
+* Un triangle a 3 angles égaux.
+* Dans un triangle rectangle, un angle mesure le tiers de l'autre.
+
+**Kind**: global function  
+**Auteur**: Jean-Claude Lhote  
 <a name="Calculer_des_frequences"></a>
 
 ## Calculer\_des\_frequences()

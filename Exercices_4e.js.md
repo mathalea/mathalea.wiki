@@ -77,6 +77,13 @@
 <li>Est-ce qu&#39;un parallélogramme est un rectangle ? On peut démontrer qu&#39;il possède un angle droit ou pas .</li>
 </ul>
 </dd>
+<dt><a href="#Puissances_d_un_relatif_1">Puissances_d_un_relatif_1()</a></dt>
+<dd><p>Puissances d&#39;un relatif-1</p>
+<ul>
+<li>Travailler des résultats automatisés </li>
+<li>mais aussi d’utiliser les propriétés du produit de puissance, du quotient de puissances et des puissances de puissances</li>
+</ul>
+</dd>
 </dl>
 
 <a name="Exercice_trouver_l_inverse"></a>
@@ -191,3 +198,12 @@ Problèmes utilisant le théorème de Pythagore ou sa réciproque et des propri�
 
 **Kind**: global function  
 **Auteur**: Rémi Angot  
+<a name="Puissances_d_un_relatif_1"></a>
+
+## Puissances\_d\_un\_relatif\_1()
+Puissances d'un relatif-1
+* Travailler des résultats automatisés 
+* mais aussi d’utiliser les propriétés du produit de puissance, du quotient de puissances et des puissances de puissances
+
+**Kind**: global function  
+**Auteur**: Sébastien Lozano  

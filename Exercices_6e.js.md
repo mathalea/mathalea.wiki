@@ -4,6 +4,9 @@
 <dt><a href="#Exercice">Exercice()</a></dt>
 <dd><p>Classe parente de tous les exercices</p>
 </dd>
+<dt><a href="#Droite_graduee">Droite_graduee()</a></dt>
+<dd><p>Lire l&#39;abscisse fractionnaire d&#39;un point</p>
+</dd>
 <dt><a href="#Conversions_de_durees">Conversions_de_durees()</a></dt>
 <dd><p>Conversions de durées.</p>
 <ul>
@@ -377,6 +380,13 @@ Pas de version LaTeX</li>
 
 ## Exercice()
 Classe parente de tous les exercices
+
+**Kind**: global function  
+**Auteur**: Rémi Angot  
+<a name="Droite_graduee"></a>
+
+## Droite\_graduee()
+Lire l'abscisse fractionnaire d'un point
 
 **Kind**: global function  
 **Auteur**: Rémi Angot  

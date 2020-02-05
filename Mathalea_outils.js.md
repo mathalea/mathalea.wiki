@@ -212,6 +212,9 @@ Le résultat est un string qui doit être entouré de $ pour le mode mathématiq
 on lance tout en parallèle, 
 et quand toutes seront résolues on continue</p>
 </dd>
+<dt><a href="#SVG_graduation">SVG_graduation(mon_svg, pas, derniere_graduation, taille, y, color, width)</a></dt>
+<dd><p>Trace une graduation avec sur le SVG</p>
+</dd>
 </dl>
 
 <a name="liste_de_question_to_contenu"></a>
@@ -817,3 +820,21 @@ et quand toutes seront résolues on continue
 
 **Kind**: global function  
 **Auteur**: Rémi Angot  
+<a name="SVG_graduation"></a>
+
+## SVG\_graduation(mon_svg, pas, derniere_graduation, taille, y, color, width)
+Trace une graduation avec sur le SVG
+
+**Kind**: global function  
+**Auteur**: Rémi Angot  
+
+| Param | Default | Description |
+| --- | --- | --- |
+| mon_svg |  | Objet SVG |
+| pas |  |  |
+| derniere_graduation |  |  |
+| taille | <code>10</code> | taille verticale |
+| y | <code>100</code> | ordonnée de la droite |
+| color | <code>black</code> |  |
+| width | <code>5</code> |  |
+
