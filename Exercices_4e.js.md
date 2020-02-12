@@ -54,7 +54,13 @@
 </ul>
 </dd>
 <dt><a href="#Exercice_equation1">Exercice_equation1()</a></dt>
-<dd><p>Équation de la forme ax+b=0</p>
+<dd><p>Équation du premier degré</p>
+<ul>
+<li>Type 1 : x+a=b ou ax=b</li>
+<li>Type 2 : ax+b=c</li>
+<li>Type 3 : ax+b=cx+d</li>
+<li>Tous les types</li>
+</ul>
 </dd>
 <dt><a href="#Exercice_Thales">Exercice_Thales()</a></dt>
 <dd></dd>
@@ -78,10 +84,24 @@
 </ul>
 </dd>
 <dt><a href="#Puissances_d_un_relatif_1">Puissances_d_un_relatif_1()</a></dt>
-<dd><p>Puissances d&#39;un relatif-1</p>
+<dd><p>Puissances d&#39;un relatif (1)</p>
+<ul>
+<li>L’objectif est de travailler le sens des règles de calcul sur les puissances plutôt que les formules magiques</li>
+</ul>
+<p>Paramétrages possibles :</p>
+<ul>
+<li>1 : produit de puissances de même base</li>
+<li>2 : quotient de puissances de même base</li>
+<li>3 : puissance de puissance</li>
+<li>4 : produit de puissances de même exposant</li>
+<li>5 : mélange des trois autres niveaux</li>
+</ul>
+</dd>
+<dt><a href="#Puissances_d_un_relatif_2">Puissances_d_un_relatif_2()</a></dt>
+<dd><p>Puissances d&#39;un relatif (2)</p>
 <ul>
 <li>Travailler des résultats automatisés </li>
-<li>mais aussi d’utiliser les propriétés du produit de puissance, du quotient de puissances et des puissances de puissances</li>
+<li>mais aussi d&#39;utiliser les propriétés du produit de puissance, du quotient de puissances et des puissances de puissances</li>
 </ul>
 </dd>
 </dl>
@@ -151,7 +171,11 @@ Niveau de difficulté :
 <a name="Exercice_equation1"></a>
 
 ## Exercice\_equation1()
-Équation de la forme ax+b=0
+Équation du premier degré
+* Type 1 : x+a=b ou ax=b
+* Type 2 : ax+b=c
+* Type 3 : ax+b=cx+d
+* Tous les types
 
 **Kind**: global function  
 **Auteur**: Rémi Angot  
@@ -201,9 +225,24 @@ Problèmes utilisant le théorème de Pythagore ou sa réciproque et des propri�
 <a name="Puissances_d_un_relatif_1"></a>
 
 ## Puissances\_d\_un\_relatif\_1()
-Puissances d'un relatif-1
+Puissances d'un relatif (1)
+* L’objectif est de travailler le sens des règles de calcul sur les puissances plutôt que les formules magiques
+
+Paramétrages possibles :
+* 1 : produit de puissances de même base
+* 2 : quotient de puissances de même base
+* 3 : puissance de puissance
+* 4 : produit de puissances de même exposant
+* 5 : mélange des trois autres niveaux
+
+**Kind**: global function  
+**Auteur**: Sébastien Lozano  
+<a name="Puissances_d_un_relatif_2"></a>
+
+## Puissances\_d\_un\_relatif\_2()
+Puissances d'un relatif (2)
 * Travailler des résultats automatisés 
-* mais aussi d’utiliser les propriétés du produit de puissance, du quotient de puissances et des puissances de puissances
+* mais aussi d'utiliser les propriétés du produit de puissance, du quotient de puissances et des puissances de puissances
 
 **Kind**: global function  
 **Auteur**: Sébastien Lozano  

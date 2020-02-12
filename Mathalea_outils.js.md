@@ -31,6 +31,9 @@ Si le nombre de couples possibles est inférieur à nombre_de_couples_min alors
 <dd><p>Fonction de comparaison à utiliser avec tableau.sort(compare_fractions)</p>
 <p>Le tableau doit être du type <code>[[num,den],[num2,den2]]</code></p>
 </dd>
+<dt><a href="#rien_si_1">rien_si_1()</a></dt>
+<dd><p>N&#39;écrit pas un nombre s&#39;il est égal à 1</p>
+</dd>
 <dt><a href="#ecriture_nombre_relatif">ecriture_nombre_relatif()</a></dt>
 <dd><p>Ajoute les parenthèses et le signe</p>
 </dd>
@@ -65,17 +68,22 @@ Si le nombre de couples possibles est inférieur à nombre_de_couples_min alors
 <dd><p>Retourne le numérateur et le dénominateur de la fraction passée en argument sous la forme (numérateur,dénominateur)réduite au maximum dans un tableau [numérateur,dénominateur]</p>
 </dd>
 <dt><a href="#tex_fraction_reduite">tex_fraction_reduite()</a></dt>
-<dd><p>Retourne le code LaTeX d&#39;une fraction simplifiée</p>
+<dd><p>Retourne le code LaTeX d&#39;une fraction simplifiée ou d&#39;un nombre entier</p>
 </dd>
 <dt><a href="#simplification_de_fraction_avec_etapes">simplification_de_fraction_avec_etapes()</a></dt>
 <dd><p>Simplifie une fraction en montrant les étapes
+Le résultat est un string qui doit être entouré de $ pour le mode mathématiques</p>
+</dd>
+<dt><a href="#quatrieme_proportionnelle">quatrieme_proportionnelle()</a></dt>
+<dd><p>Retourne la quatrième proportionnelle de 3 nombres en fonction d&#39;une précision demandée
 Le résultat est un string qui doit être entouré de $ pour le mode mathématiques</p>
 </dd>
 <dt><a href="#obtenir_liste_facteurs_premiers">obtenir_liste_facteurs_premiers()</a></dt>
 <dd><p>Donne la liste des facteurs premiers d&#39;un nombre</p>
 </dd>
 <dt><a href="#calcul">calcul()</a></dt>
-<dd><p>Utilise Algebrite pour s&#39;assurer qu&#39;il n&#39;y a pas d&#39;erreur dans les calculs avec des décimaux</p>
+<dd><p>Utilise Algebrite pour s&#39;assurer qu&#39;il n&#39;y a pas d&#39;erreur dans les calculs avec des décimaux
+Le 2e argument facultatif permet de préciser l&#39;arrondi souhaité</p>
 </dd>
 <dt><a href="#tex_nombrec">tex_nombrec()</a></dt>
 <dd><p>Utilise Algebrite pour s&#39;assurer qu&#39;il n&#39;y a pas d&#39;erreur dans les calculs avec des décimaux et retourne un string avec la virgule comme séparateur décimal</p>
@@ -90,9 +98,11 @@ Le résultat est un string qui doit être entouré de $ pour le mode mathématiq
 <dd><p>Vérifie dans une liste si un élément commence par premiersommet et renvoit true si c&#39;est le cas</p>
 </dd>
 <dt><a href="#lettre_depuis_chiffre">lettre_depuis_chiffre()</a></dt>
-<dd></dd>
+<dd><p>Renvoit une lettre majuscule depuis un nombre compris entre 1 et 702</p>
+</dd>
 <dt><a href="#lettre_minuscule_depuis_chiffre">lettre_minuscule_depuis_chiffre()</a></dt>
-<dd></dd>
+<dd><p>Renvoit une lettre majuscule depuis un nombre compris entre 1 et 702</p>
+</dd>
 <dt><a href="#minToHoraire">minToHoraire()</a></dt>
 <dd></dd>
 <dt><a href="#minToHour">minToHour()</a></dt>
@@ -165,6 +175,15 @@ Le résultat est un string qui doit être entouré de $ pour le mode mathématiq
 <dt><a href="#mise_en_evidence">mise_en_evidence()</a></dt>
 <dd><p>Met en couleur verte si sortie HTML et en rouge si sortie PDF</p>
 </dd>
+<dt><a href="#texte_en_couleur">texte_en_couleur(texte, couleur)</a></dt>
+<dd><p>Met en couleur un texte</p>
+</dd>
+<dt><a href="#texte_en_couleur_et_gras">texte_en_couleur_et_gras(texte, couleur)</a></dt>
+<dd><p>Met en couleur et gras un texte</p>
+</dd>
+<dt><a href="#href">href(texte, URL)</a></dt>
+<dd><p>Affiche un lien vers une URL</p>
+</dd>
 <dt><a href="#tex_prix">tex_prix()</a></dt>
 <dd><p>Pour bien afficher les centimes avec 2 chiffres après la virgule</p>
 </dd>
@@ -212,8 +231,30 @@ Le résultat est un string qui doit être entouré de $ pour le mode mathématiq
 on lance tout en parallèle, 
 et quand toutes seront résolues on continue</p>
 </dd>
-<dt><a href="#SVG_graduation">SVG_graduation(mon_svg, pas, derniere_graduation, taille, y, color, width)</a></dt>
-<dd><p>Trace une graduation avec sur le SVG</p>
+<dt><a href="#SVG_graduation">SVG_graduation(pas, mon_svg, derniere_graduation, taille, y, color, width)</a></dt>
+<dd><p>Trace une graduation sur le SVG</p>
+</dd>
+<dt><a href="#SVG_reperage_sur_un_axe">SVG_reperage_sur_un_axe(origine, longueur, pas1, pas2, points_inconnus, points_connus, fraction)</a></dt>
+<dd><p>Trace une graduation sur le SVG</p>
+</dd>
+<dt><a href="#Latex_reperage_sur_un_axe">Latex_reperage_sur_un_axe(origine, longueur, pas1, pas2, points_inconnus, points_connus)</a></dt>
+<dd><p>Trace une graduation en Latex</p>
+</dd>
+<dt><a href="#simpExp">simpExp(b, e)</a></dt>
+<dd><p>fonction pour simplifier l&#39;ecriture lorsque l&#39;exposant vaut 0 ou 1
+retourne 1, la base ou rien</p>
+</dd>
+<dt><a href="#simpNotPuissance">simpNotPuissance(b, e)</a></dt>
+<dd><p>fonction pour simplifier les notations puissance dans certains cas
+si la base vaut 1 ou -1 quelque soit l&#39;exposant, retourne 1 ou -1,
+si la base est négative on teste la parité de l&#39;exposant pour alléger la notation sans le signe
+si l&#39;exposant vaut 0 ou 1 retourne 1, la base ou rien</p>
+</dd>
+<dt><a href="#eclatePuissance">eclatePuissance(b, e, couleur)</a></dt>
+<dd><p>fonction pour écrire en couleur la forme éclatée d&#39;une puissance</p>
+</dd>
+<dt><a href="#reorganiseProduitPuissance">reorganiseProduitPuissance(b1, b2, e, couleur1, couleur2)</a></dt>
+<dd><p>fonction pour écrire avec deux couleurs la forme éclatée d&#39;un produit de puissances de même exposant</p>
 </dd>
 </dl>
 
@@ -345,6 +386,18 @@ Le tableau doit être du type `[[num,den],[num2,den2]]`
 
 **Kind**: global function  
 **Author**: Rémi Angot  
+<a name="rien_si_1"></a>
+
+## rien\_si\_1()
+N'écrit pas un nombre s'il est égal à 1
+
+**Kind**: global function  
+**Auteur**: Rémi Angot  
+**Example**  
+```js
+//rien_si_1(1)+'x' -> x
+//rien_si_1(-1)+'x' -> -x
+```
 <a name="ecriture_nombre_relatif"></a>
 
 ## ecriture\_nombre\_relatif()
@@ -446,7 +499,7 @@ Retourne le numérateur et le dénominateur de la fraction passée en argument s
 <a name="tex_fraction_reduite"></a>
 
 ## tex\_fraction\_reduite()
-Retourne le code LaTeX d'une fraction simplifiée
+Retourne le code LaTeX d'une fraction simplifiée ou d'un nombre entier
 
 **Kind**: global function  
 **Auteur**: Rémi Angot  
@@ -458,6 +511,14 @@ Le résultat est un string qui doit être entouré de $ pour le mode mathématiq
 
 **Kind**: global function  
 **Auteur**: Rémi Angot  
+<a name="quatrieme_proportionnelle"></a>
+
+## quatrieme\_proportionnelle()
+Retourne la quatrième proportionnelle de 3 nombres en fonction d'une précision demandée
+Le résultat est un string qui doit être entouré de $ pour le mode mathématiques
+
+**Kind**: global function  
+**Auteur**: Jean-Claude Lhote  
 <a name="obtenir_liste_facteurs_premiers"></a>
 
 ## obtenir\_liste\_facteurs\_premiers()
@@ -469,6 +530,7 @@ Donne la liste des facteurs premiers d'un nombre
 
 ## calcul()
 Utilise Algebrite pour s'assurer qu'il n'y a pas d'erreur dans les calculs avec des décimaux
+Le 2e argument facultatif permet de préciser l'arrondi souhaité
 
 **Kind**: global function  
 **Auteur**: Rémi Angot  
@@ -503,20 +565,26 @@ Vérifie dans une liste si un élément commence par premiersommet et renvoit tr
 <a name="lettre_depuis_chiffre"></a>
 
 ## lettre\_depuis\_chiffre()
+Renvoit une lettre majuscule depuis un nombre compris entre 1 et 702
+
 **Kind**: global function  
 **Auteur**: Rémi Angot  
 **Example**  
 ```js
-// 1->A ; 2->B...
+// 0 -> @ 1->A ; 2->B...
+// 27->AA ; 28 ->AB ...
 ```
 <a name="lettre_minuscule_depuis_chiffre"></a>
 
 ## lettre\_minuscule\_depuis\_chiffre()
+Renvoit une lettre majuscule depuis un nombre compris entre 1 et 702
+
 **Kind**: global function  
 **Auteur**: Rémi Angot  
 **Example**  
 ```js
-// 1->a ; 2->b...
+// 0 -> @ 1->a ; 2->b...
+// 27->aa ; 28 ->ab ...
 ```
 <a name="minToHoraire"></a>
 
@@ -713,6 +781,45 @@ Met en couleur verte si sortie HTML et en rouge si sortie PDF
 
 **Kind**: global function  
 **Auteur**: Rémi Angot  
+<a name="texte_en_couleur"></a>
+
+## texte\_en\_couleur(texte, couleur)
+Met en couleur un texte
+
+**Kind**: global function  
+**Auteur**: Rémi Angot  
+
+| Param | Type | Default | Description |
+| --- | --- | --- | --- |
+| texte | <code>string</code> |  | à mettre en couleur |
+| couleur | <code>string</code> | <code>&quot;#f15929&quot;</code> | en anglais ou code couleur hexadécimal par défaut c'est le orange de CoopMaths |
+
+<a name="texte_en_couleur_et_gras"></a>
+
+## texte\_en\_couleur\_et\_gras(texte, couleur)
+Met en couleur et gras un texte
+
+**Kind**: global function  
+**Auteur**: Rémi Angot  
+
+| Param | Type | Default | Description |
+| --- | --- | --- | --- |
+| texte | <code>string</code> |  | à mettre en couleur |
+| couleur | <code>string</code> | <code>&quot;#f15929&quot;</code> | en anglais ou code couleur hexadécimal par défaut c'est le orange de CoopMaths |
+
+<a name="href"></a>
+
+## href(texte, URL)
+Affiche un lien vers une URL
+
+**Kind**: global function  
+**Auteur**: Rémi Angot  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| texte | <code>string</code> | à afficher |
+| URL | <code>string</code> |  |
+
 <a name="tex_prix"></a>
 
 ## tex\_prix()
@@ -822,19 +929,114 @@ et quand toutes seront résolues on continue
 **Auteur**: Rémi Angot  
 <a name="SVG_graduation"></a>
 
-## SVG\_graduation(mon_svg, pas, derniere_graduation, taille, y, color, width)
-Trace une graduation avec sur le SVG
+## SVG\_graduation(pas, mon_svg, derniere_graduation, taille, y, color, width)
+Trace une graduation sur le SVG
 
 **Kind**: global function  
 **Auteur**: Rémi Angot  
 
-| Param | Default | Description |
-| --- | --- | --- |
-| mon_svg |  | Objet SVG |
-| pas |  |  |
-| derniere_graduation |  |  |
-| taille | <code>10</code> | taille verticale |
-| y | <code>100</code> | ordonnée de la droite |
-| color | <code>black</code> |  |
-| width | <code>5</code> |  |
+| Param | Description |
+| --- | --- |
+| pas |  |
+| mon_svg | Objet SVG |
+| derniere_graduation |  |
+| taille | taille verticale |
+| y | ordonnée de la droite |
+| color |  |
+| width |  |
+
+<a name="SVG_reperage_sur_un_axe"></a>
+
+## SVG\_reperage\_sur\_un\_axe(origine, longueur, pas1, pas2, points_inconnus, points_connus, fraction)
+Trace une graduation sur le SVG
+
+**Kind**: global function  
+**Auteur**: Jean-Claude Lhote  
+
+| Param | Description |
+| --- | --- |
+| origine | la première abscisse de la droite ou demi-droite |
+| longueur | le nombre d'intervalles entre l'origine et la dernière graduation |
+| pas1 | le fractionnement de l'unité utilisé : 10 pour 0,1 ; 2 pour 0,5 ... |
+| pas2 | Idem pas1 pour la petite graduation |
+| points_inconnus | tableau tableau [Nom,nb_pas1,nb_pas2,affiche_ou_pas] |
+| points_connus | tableau [valeur,nb_pas1,nb_pas2] |
+| fraction | booléen : true pour fractions, false pour décimaux |
+
+<a name="Latex_reperage_sur_un_axe"></a>
+
+## Latex\_reperage\_sur\_un\_axe(origine, longueur, pas1, pas2, points_inconnus, points_connus)
+Trace une graduation en Latex
+
+**Kind**: global function  
+**Auteur**: Jean-Claude Lhote  
+
+| Param | Description |
+| --- | --- |
+| origine | la première abscisse de la droite ou demi-droite |
+| longueur | le nombre d'intervalles entre l'origine et la dernière graduation |
+| pas1 | le fractionnement de l'unité utilisé : 10 pour 0,1 ; 2 pour 0,5 ... |
+| pas2 | Idem pas1 pour la petite graduation |
+| points_inconnus | tableau tableau [Nom,nb_pas1,nb_pas2,affiche_ou_pas] |
+| points_connus | tableau [valeur,nb_pas1,nb_pas2] |
+
+<a name="simpExp"></a>
+
+## simpExp(b, e)
+fonction pour simplifier l'ecriture lorsque l'exposant vaut 0 ou 1
+retourne 1, la base ou rien
+
+**Kind**: global function  
+**Auteur**: Sébastien Lozano  
+
+| Param | Description |
+| --- | --- |
+| b | base |
+| e | exposant |
+
+<a name="simpNotPuissance"></a>
+
+## simpNotPuissance(b, e)
+fonction pour simplifier les notations puissance dans certains cas
+si la base vaut 1 ou -1 quelque soit l'exposant, retourne 1 ou -1,
+si la base est négative on teste la parité de l'exposant pour alléger la notation sans le signe
+si l'exposant vaut 0 ou 1 retourne 1, la base ou rien
+
+**Kind**: global function  
+**Auteur**: Sébastien Lozano  
+
+| Param | Description |
+| --- | --- |
+| b | base |
+| e | exposant |
+
+<a name="eclatePuissance"></a>
+
+## eclatePuissance(b, e, couleur)
+fonction pour écrire en couleur la forme éclatée d'une puissance
+
+**Kind**: global function  
+**Auteur**: Sébastien Lozano  
+
+| Param | Description |
+| --- | --- |
+| b | base |
+| e | exposant |
+| couleur |  |
+
+<a name="reorganiseProduitPuissance"></a>
+
+## reorganiseProduitPuissance(b1, b2, e, couleur1, couleur2)
+fonction pour écrire avec deux couleurs la forme éclatée d'un produit de puissances de même exposant
+
+**Kind**: global function  
+**Auteur**: Sébastien Lozano  
+
+| Param | Description |
+| --- | --- |
+| b1 | base1 |
+| b2 | base2 |
+| e | exposant |
+| couleur1 |  |
+| couleur2 |  |
 

@@ -4,8 +4,14 @@
 <dt><a href="#Exercice">Exercice()</a></dt>
 <dd><p>Classe parente de tous les exercices</p>
 </dd>
-<dt><a href="#Droite_graduee">Droite_graduee()</a></dt>
+<dt><a href="#Lire_abscisse_decimale">Lire_abscisse_decimale()</a></dt>
+<dd><p>Lire l&#39;abscisse décimale d&#39;un point</p>
+</dd>
+<dt><a href="#Lire_abscisse_fractionnaire">Lire_abscisse_fractionnaire()</a></dt>
 <dd><p>Lire l&#39;abscisse fractionnaire d&#39;un point</p>
+</dd>
+<dt><a href="#Placer_points_sur_axe">Placer_points_sur_axe()</a></dt>
+<dd><p>Placer Un point d&#39;abscisse décimale</p>
 </dd>
 <dt><a href="#Conversions_de_durees">Conversions_de_durees()</a></dt>
 <dd><p>Conversions de durées.</p>
@@ -383,13 +389,27 @@ Classe parente de tous les exercices
 
 **Kind**: global function  
 **Auteur**: Rémi Angot  
-<a name="Droite_graduee"></a>
+<a name="Lire_abscisse_decimale"></a>
 
-## Droite\_graduee()
+## Lire\_abscisse\_decimale()
+Lire l'abscisse décimale d'un point
+
+**Kind**: global function  
+**Auteur**: Jean-Claude Lhote et Rémi Angot  
+<a name="Lire_abscisse_fractionnaire"></a>
+
+## Lire\_abscisse\_fractionnaire()
 Lire l'abscisse fractionnaire d'un point
 
 **Kind**: global function  
-**Auteur**: Rémi Angot  
+**Auteur**: Jean-Claude Lhote et Rémi Angot  
+<a name="Placer_points_sur_axe"></a>
+
+## Placer\_points\_sur\_axe()
+Placer Un point d'abscisse décimale
+
+**Kind**: global function  
+**Auteur**: Jean-Claude Lhote et Rémi Angot  
 <a name="Conversions_de_durees"></a>
 
 ## Conversions\_de\_durees()
