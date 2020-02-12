@@ -171,6 +171,12 @@
 <li>ax+b-cx</li>
 </ul>
 </dd>
+<dt><a href="#Lire_abscisse_relative">Lire_abscisse_relative()</a></dt>
+<dd><p>Lire l&#39;abscisse décimale d&#39;un point</p>
+</dd>
+<dt><a href="#Placer_points_sur_axe_relatifs">Placer_points_sur_axe_relatifs()</a></dt>
+<dd><p>Placer un point d&#39;abscisse un nombre relatif</p>
+</dd>
 </dl>
 
 <a name="Exercice_decomposer_en_facteurs_premiers"></a>
@@ -433,3 +439,17 @@ Réduire une expression
 
 **Kind**: global function  
 **Auteur**: Rémi Angot  
+<a name="Lire_abscisse_relative"></a>
+
+## Lire\_abscisse\_relative()
+Lire l'abscisse décimale d'un point
+
+**Kind**: global function  
+**Auteur**: Jean-Claude Lhote et Rémi Angot  
+<a name="Placer_points_sur_axe_relatifs"></a>
+
+## Placer\_points\_sur\_axe\_relatifs()
+Placer un point d'abscisse un nombre relatif
+
+**Kind**: global function  
+**Auteur**: Jean-Claude Lhote et Rémi Angot  

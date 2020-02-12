@@ -172,6 +172,9 @@ Le 2e argument facultatif permet de préciser l&#39;arrondi souhaité</p>
 <dt><a href="#tex_nombre">tex_nombre()</a></dt>
 <dd><p>Renvoit un nombre dans le format français (séparateur de classes)</p>
 </dd>
+<dt><a href="#string_nombre">string_nombre()</a></dt>
+<dd><p>Renvoit un nombre dans le format français (séparateur de classes) version sans Katex (pour les SVG)</p>
+</dd>
 <dt><a href="#mise_en_evidence">mise_en_evidence()</a></dt>
 <dd><p>Met en couleur verte si sortie HTML et en rouge si sortie PDF</p>
 </dd>
@@ -234,10 +237,29 @@ et quand toutes seront résolues on continue</p>
 <dt><a href="#SVG_graduation">SVG_graduation(pas, mon_svg, derniere_graduation, taille, y, color, width)</a></dt>
 <dd><p>Trace une graduation sur le SVG</p>
 </dd>
+<dt><a href="#Latex_graduation">Latex_graduation(pas, taille, y, couleur, width)</a> ⇒ <code>string</code></dt>
+<dd><p>Trace une série de graduations</p>
+</dd>
+<dt><a href="#SVG_label">SVG_label(liste_d_abscisses, couleur)</a></dt>
+<dd><p>Ecris des nombres ou des textes à une position donnée dans un SVG</p>
+</dd>
+<dt><a href="#SVG_fraction">SVG_fraction(mon_svg, num, den, x, y, couleur)</a></dt>
+<dd><p>Ecris une fraction dans un SVG</p>
+</dd>
+<dt><a href="#Latex_label">Latex_label(liste_d_abscisses, couleur)</a> ⇒ <code>string</code></dt>
+<dd><p>Ecris des nombres ou des textes à une position donnée version Latex -&gt; String</p>
+</dd>
+<dt><a href="#SVG_tracer_point">SVG_tracer_point(mon_svg, x, y, nom, couleur)</a></dt>
+<dd></dd>
+<dt><a href="#Latex_tracer_point">Latex_tracer_point(x, nom, couleur, width)</a></dt>
+<dd></dd>
+<dt><a href="#SVG_tracer_fleche">SVG_tracer_fleche(mon_svg, x, y)</a></dt>
+<dd><p>Trace une flèche dans le SVG pour une demi-droite graduée</p>
+</dd>
 <dt><a href="#SVG_reperage_sur_un_axe">SVG_reperage_sur_un_axe(origine, longueur, pas1, pas2, points_inconnus, points_connus, fraction)</a></dt>
 <dd><p>Trace une graduation sur le SVG</p>
 </dd>
-<dt><a href="#Latex_reperage_sur_un_axe">Latex_reperage_sur_un_axe(origine, longueur, pas1, pas2, points_inconnus, points_connus)</a></dt>
+<dt><a href="#Latex_reperage_sur_un_axe">Latex_reperage_sur_un_axe(origine, longueur, pas1, pas2, points_inconnus, points_connus, fraction)</a></dt>
 <dd><p>Trace une graduation en Latex</p>
 </dd>
 <dt><a href="#simpExp">simpExp(b, e)</a></dt>
@@ -255,6 +277,21 @@ si l&#39;exposant vaut 0 ou 1 retourne 1, la base ou rien</p>
 </dd>
 <dt><a href="#reorganiseProduitPuissance">reorganiseProduitPuissance(b1, b2, e, couleur1, couleur2)</a></dt>
 <dd><p>fonction pour écrire avec deux couleurs la forme éclatée d&#39;un produit de puissances de même exposant</p>
+</dd>
+<dt><a href="#creer_modal">creer_modal(numero_de_l_exercice, contenu, icone)</a></dt>
+<dd><p>Fonction créant le bouton d&#39;aide utilisée par les différentes fonctions modal_ type de contenu</p>
+</dd>
+<dt><a href="#modal_texte_court">modal_texte_court(numero_de_l_exercice, texte, label_bouton, icone)</a></dt>
+<dd><p>Créé un bouton pour une aide modale avec un texte court</p>
+</dd>
+<dt><a href="#modal_youtube">modal_youtube(numero_de_l_exercice, id_youtube, texte, label_bouton, icone)</a></dt>
+<dd><p>Créé un bouton pour une aide modale avec un texte et une vidéo YouTube</p>
+</dd>
+<dt><a href="#modal_texte_long">modal_texte_long(numero_de_l_exercice, titre, label_bouton, icone)</a></dt>
+<dd><p>Créé un bouton pour une aide modale avec un titre et un texte</p>
+</dd>
+<dt><a href="#modal_pdf">modal_pdf(numero_de_l_exercice, url_pdf, texte, label_bouton, icone)</a></dt>
+<dd><p>Créé un bouton pour une aide modale avec un texte et une vidéo YouTube</p>
 </dd>
 </dl>
 
@@ -774,6 +811,13 @@ Renvoit un nombre dans le format français (séparateur de classes)
 
 **Kind**: global function  
 **Auteur**: Rémi Angot  
+<a name="string_nombre"></a>
+
+## string\_nombre()
+Renvoit un nombre dans le format français (séparateur de classes) version sans Katex (pour les SVG)
+
+**Kind**: global function  
+**Auteur**: Jean-Claude Lhote  
 <a name="mise_en_evidence"></a>
 
 ## mise\_en\_evidence()
@@ -945,6 +989,106 @@ Trace une graduation sur le SVG
 | color |  |
 | width |  |
 
+<a name="Latex_graduation"></a>
+
+## Latex\_graduation(pas, taille, y, couleur, width) ⇒ <code>string</code>
+Trace une série de graduations
+
+**Kind**: global function  
+**Returns**: <code>string</code> - La série de commandes Latex Tikz.  
+**Auteur**: Jean-Claude Lhote  
+
+| Param | Type | Default | Description |
+| --- | --- | --- | --- |
+| pas | <code>number</code> |  | intervalle entre deux graduations |
+| taille | <code>number</code> | <code>1</code> | hauteur des graduations |
+| y | <code>number</code> | <code>0</code> | ordonnée de la graduation (centre) |
+| couleur | <code>string</code> |  | couleur de la graduation |
+| width | <code>number</code> |  | épaisseur de la graduation |
+
+<a name="SVG_label"></a>
+
+## SVG\_label(liste_d_abscisses, couleur)
+Ecris des nombres ou des textes à une position donnée dans un SVG
+
+**Kind**: global function  
+**Auteur**: Rémi Angot  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| liste_d_abscisses | <code>array</code> | [[nombre à écrire,abscisse,ordonnée]] |
+| couleur | <code>string</code> | couleur du nombre |
+
+<a name="SVG_fraction"></a>
+
+## SVG\_fraction(mon_svg, num, den, x, y, couleur)
+Ecris une fraction dans un SVG
+
+**Kind**: global function  
+**Auteur**: Rémi Angot  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| mon_svg | <code>any</code> | l'Id du SVG |
+| num | <code>number</code> | le numérateur de la fraction |
+| den | <code>number</code> | le dénominateur de la fraction |
+| x | <code>number</code> | l'abscisse de sa position |
+| y | <code>number</code> | l'ordonnée de sa position |
+| couleur | <code>string</code> | la couleur de la fraction |
+
+<a name="Latex_label"></a>
+
+## Latex\_label(liste_d_abscisses, couleur) ⇒ <code>string</code>
+Ecris des nombres ou des textes à une position donnée version Latex -> String
+
+**Kind**: global function  
+**Auteur**: Jean-Claude Lhote  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| liste_d_abscisses | <code>array</code> | [[nombre à écrire,abscisse,ordonnée]] |
+| couleur | <code>string</code> | couleur du nombre |
+
+<a name="SVG_tracer_point"></a>
+
+## SVG\_tracer\_point(mon_svg, x, y, nom, couleur)
+**Kind**: global function  
+**Auteur**: Rémi Angot  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| mon_svg | <code>any</code> | L'id du SVG |
+| x | <code>number</code> | l'abscisse du point |
+| y | <code>number</code> | l'ordonnée du point |
+| nom | <code>string</code> | le nom du point |
+| couleur | <code>string</code> | la couleur du point |
+
+<a name="Latex_tracer_point"></a>
+
+## Latex\_tracer\_point(x, nom, couleur, width)
+**Kind**: global function  
+**Auteur**: Jean-Claude Lhote  
+
+| Param | Type |
+| --- | --- |
+| x | <code>number</code> | 
+| nom | <code>string</code> | 
+| couleur | <code>string</code> | 
+| width | <code>number</code> | 
+
+<a name="SVG_tracer_fleche"></a>
+
+## SVG\_tracer\_fleche(mon_svg, x, y)
+Trace une flèche dans le SVG pour une demi-droite graduée
+
+**Kind**: global function  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| mon_svg | <code>any</code> | l'identifiant du SVG |
+| x | <code>number</code> | l'abscisse de la pointe |
+| y | <code>number</code> | l'ordonnée de la pointe |
+
 <a name="SVG_reperage_sur_un_axe"></a>
 
 ## SVG\_reperage\_sur\_un\_axe(origine, longueur, pas1, pas2, points_inconnus, points_connus, fraction)
@@ -965,7 +1109,7 @@ Trace une graduation sur le SVG
 
 <a name="Latex_reperage_sur_un_axe"></a>
 
-## Latex\_reperage\_sur\_un\_axe(origine, longueur, pas1, pas2, points_inconnus, points_connus)
+## Latex\_reperage\_sur\_un\_axe(origine, longueur, pas1, pas2, points_inconnus, points_connus, fraction)
 Trace une graduation en Latex
 
 **Kind**: global function  
@@ -979,6 +1123,7 @@ Trace une graduation en Latex
 | pas2 | Idem pas1 pour la petite graduation |
 | points_inconnus | tableau tableau [Nom,nb_pas1,nb_pas2,affiche_ou_pas] |
 | points_connus | tableau [valeur,nb_pas1,nb_pas2] |
+| fraction | booléen : true pour fraction, false pour décimaux |
 
 <a name="simpExp"></a>
 
@@ -1039,4 +1184,81 @@ fonction pour écrire avec deux couleurs la forme éclatée d'un produit de puis
 | e | exposant |
 | couleur1 |  |
 | couleur2 |  |
+
+<a name="creer_modal"></a>
+
+## creer\_modal(numero_de_l_exercice, contenu, icone)
+Fonction créant le bouton d'aide utilisée par les différentes fonctions modal_ type de contenu
+
+**Kind**: global function  
+**Auteur**: Rémi Angot  
+
+| Param | Description |
+| --- | --- |
+| numero_de_l_exercice |  |
+| contenu | code HTML |
+| icone |  |
+
+<a name="modal_texte_court"></a>
+
+## modal\_texte\_court(numero_de_l_exercice, texte, label_bouton, icone)
+Créé un bouton pour une aide modale avec un texte court
+
+**Kind**: global function  
+**Auteur**: Rémi Angot  
+
+| Param | Default | Description |
+| --- | --- | --- |
+| numero_de_l_exercice |  |  |
+| texte |  | Texte court qui sera affiché comme un titre |
+| label_bouton | <code>Aide</code> | Titre du bouton (par défaut Aide) |
+| icone | <code>info circle</code> | Nom de l'icone (par défaut c'est info circle icon), liste complète sur https://semantic-ui.com/elements/icon.html |
+
+<a name="modal_youtube"></a>
+
+## modal\_youtube(numero_de_l_exercice, id_youtube, texte, label_bouton, icone)
+Créé un bouton pour une aide modale avec un texte et une vidéo YouTube
+
+**Kind**: global function  
+**Auteur**: Rémi Angot  
+
+| Param | Default | Description |
+| --- | --- | --- |
+| numero_de_l_exercice |  |  |
+| id_youtube |  |  |
+| texte |  | Texte court qui sera affiché comme un titre |
+| label_bouton | <code>Aide - Vidéo</code> | Titre du bouton (par défaut Aide) |
+| icone | <code>youtube</code> | Nom de l'icone (par défaut c'est youtube icon), liste complète sur https://semantic-ui.com/elements/icon.html |
+
+<a name="modal_texte_long"></a>
+
+## modal\_texte\_long(numero_de_l_exercice, titre, label_bouton, icone)
+Créé un bouton pour une aide modale avec un titre et un texte
+
+**Kind**: global function  
+**Parma**: texte  
+**Auteur**: Rémi Angot  
+
+| Param | Default | Description |
+| --- | --- | --- |
+| numero_de_l_exercice |  |  |
+| titre |  |  |
+| label_bouton | <code>Aide</code> | Titre du bouton (par défaut Aide) |
+| icone | <code>info circle</code> | Nom de l'icone (par défaut c'est info circle icon), liste complète sur https://semantic-ui.com/elements/icon.html |
+
+<a name="modal_pdf"></a>
+
+## modal\_pdf(numero_de_l_exercice, url_pdf, texte, label_bouton, icone)
+Créé un bouton pour une aide modale avec un texte et une vidéo YouTube
+
+**Kind**: global function  
+**Auteur**: Rémi Angot  
+
+| Param | Default | Description |
+| --- | --- | --- |
+| numero_de_l_exercice |  |  |
+| url_pdf |  |  |
+| texte | <code>Aide</code> | Texte court qui sera affiché comme un titre |
+| label_bouton | <code>Aide - PDF</code> | Titre du bouton (par défaut Aide) |
+| icone | <code>file pdf</code> | Nom de l'icone (par défaut c'est file pdf icon), liste complète sur https://semantic-ui.com/elements/icon.html |
 
