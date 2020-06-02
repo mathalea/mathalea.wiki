@@ -5,10 +5,15 @@
 <dd><p>Classe parente de tous les exercices</p>
 </dd>
 <dt><a href="#Lire_abscisse_entiere">Lire_abscisse_entiere()</a></dt>
-<dd><p>Lire l&#39;abscisse décimale d&#39;un point</p>
+<dd><p>Lire l&#39;abscisse entière d&#39;un point</p>
 </dd>
 <dt><a href="#Placer_un_point_abscisse_entiere">Placer_un_point_abscisse_entiere()</a></dt>
-<dd><p>Lire l&#39;abscisse décimale d&#39;un point</p>
+<dd><p>Placer un point d&#39;abscisse entière</p>
+</dd>
+<dt><a href="#Questions_de_cours">Questions_de_cours()</a></dt>
+<dd><p>Questions statiques issues d&#39;un fichier Markdown </p>
+<p>Les thèmes sont des titres de niveaux 2</p>
+<p>suivies d&#39;une liste qui alterne question et réponse</p>
 </dd>
 <dt><a href="#Lire_abscisse_decimale">Lire_abscisse_decimale()</a></dt>
 <dd><p>Lire l&#39;abscisse décimale d&#39;un point</p>
@@ -91,6 +96,9 @@ Paramétrage possible : </p>
 <dt><a href="#Somme_de_deux_nombres_maries_et_un_entier">Somme_de_deux_nombres_maries_et_un_entier()</a></dt>
 <dd><p>Somme de 3 nombres dont 2 ont des chiffres des unités compléments à 10</p>
 </dd>
+<dt><a href="#Le_compte_est_bonV2">Le_compte_est_bonV2()</a></dt>
+<dd><p>Générateur de tirages pour un compte est bon avec en correction la solution mathador (4 opérations différentes).</p>
+</dd>
 <dt><a href="#Exercice_numeration_entier">Exercice_numeration_entier()</a></dt>
 <dd><p>Le nombre de dizaines, centaines et milliers étant donné, il faut écrire le nombre.</p>
 <p>2 fois sur 5 il y a chevauchement entre les classes</p>
@@ -147,6 +155,16 @@ Paramétrage possible : </p>
 <li>2, 3, 5, 9, 10  et un autre nombre qui peut être 7, 13, 17, ou 19 ?</li>
 </ul>
 </dd>
+<dt><a href="#Tableau_criteres_de_divisibilite">Tableau_criteres_de_divisibilite()</a></dt>
+<dd><p>Un nombre est-il divisible par 2, 3, 5, 9 ?</p>
+</dd>
+<dt><a href="#Proportionnalite_pas_proportionnalite">Proportionnalite_pas_proportionnalite()</a></dt>
+<dd><p>Exercice sur la notion de proportionnalité (ou pas)</p>
+</dd>
+<dt><a href="#Proportionnalite_par_linearite">Proportionnalite_par_linearite()</a></dt>
+<dd><p>On donne une relation de proportionnalité du type n objets coûtent x€ et on demande le prix de y objets
+et le nombre d&#39;objets qu&#39;on peut acheter avec z€.</p>
+</dd>
 <dt><a href="#Exercice_fractions_differentes_ecritures">Exercice_fractions_differentes_ecritures()</a></dt>
 <dd><p>Décomposer une fraction (partie entière + fraction inférieure à 1) puis donner l&#39;écriture décimale.</p>
 </dd>
@@ -197,6 +215,19 @@ Paramétrage possible : </p>
 <li>Paramètre supplémentaire : utiliser des nombres décimaux (par défaut tous les nombres sont entiers)</li>
 </ul>
 </dd>
+<dt><a href="#Unites_de_volumes_et_de_capacite">Unites_de_volumes_et_de_capacite()</a></dt>
+<dd><p>Conversions d&#39;unités de volumes vers les unités de capacité ou inversement.</p>
+<p>Dans la correction, on passe systématiquement par l&#39;équivalence dm3 = L </p>
+<ul>
+<li>1 : De dam3, m3, dm3, cm3 ou mm3 vers L ou inversement</li>
+<li>2 : </li>
+<li>3 : </li>
+<li>4 : </li>
+<li>5 : </li>
+<li>6 : Un mélange de toutes les conversions</li>
+<li>Paramètre supplémentaire : utiliser des nombres décimaux (par défaut tous les nombres sont entiers)</li>
+</ul>
+</dd>
 <dt><a href="#Exercice_perimetres_et_aires">Exercice_perimetres_et_aires()</a></dt>
 <dd><p>Déterminer le périmètre et l&#39;aire d&#39;un carré, d&#39;un rectangle, d&#39;un triangle rectangle, d&#39;un cercle</p>
 <ul>
@@ -233,7 +264,7 @@ Paramétrage possible : </p>
 <dd><p>Calculer 10, 20, 30, 40 ou 50% d&#39;un nombre</p>
 </dd>
 <dt><a href="#Fraction_d_un_nombre">Fraction_d_un_nombre()</a></dt>
-<dd><p>Calculer la fracton d&#39;un nombre divisible par le dénominateur</p>
+<dd><p>Calculer la fracton d&#39;un nombre divisible par le dénominateur ... ou pas.</p>
 <p>Par défaut la division du nombre par le dénominateur est inférieure à 11</p>
 </dd>
 <dt><a href="#Probleme_course">Probleme_course()</a></dt>
@@ -347,6 +378,17 @@ Pas de version LaTeX</li>
 <li>0,xx * x,x</li>
 </ul>
 </dd>
+<dt><a href="#Multiplier_decimaux_par_10_100_1000">Multiplier_decimaux_par_10_100_1000()</a></dt>
+<dd><p>Multiplication d&#39;un nombre décimal dans différentes écritures par 10, 100, 1000</p>
+<ul>
+<li>Type 1 : écriture décimale</li>
+<li>Type 2 : écriture fractionnaire</li>
+<li>Type 3 : écritures fractionnaires et décimales</li>
+</ul>
+<ul>
+<li>Sup2 : avec ou sans calculs à trous</li>
+</ul>
+</dd>
 <dt><a href="#Priorites">Priorites()</a></dt>
 <dd><p>Plusieurs type de calcul avec des entiers.</p>
 <p>Sans parenthèses :  </p>
@@ -384,6 +426,12 @@ Pas de version LaTeX</li>
 <dd></dd>
 <dt><a href="#HTML_personnalise">HTML_personnalise()</a></dt>
 <dd></dd>
+<dt><a href="#Calcul_de_volumes">Calcul_de_volumes()</a></dt>
+<dd><p>Calcul de volumes (cube et pavé droit).</p>
+</dd>
+<dt><a href="#reperage_point_du_quart_de_plan">reperage_point_du_quart_de_plan()</a></dt>
+<dd><p>Lire les coordonnées d&#39;un point du quart de plan positif avec une précision allant de l&#39;unité à 0,25.</p>
+</dd>
 <dt><a href="#LaTeX_static">LaTeX_static()</a></dt>
 <dd></dd>
 </dl>
@@ -398,17 +446,28 @@ Classe parente de tous les exercices
 <a name="Lire_abscisse_entiere"></a>
 
 ## Lire\_abscisse\_entiere()
-Lire l'abscisse décimale d'un point
+Lire l'abscisse entière d'un point
 
 **Kind**: global function  
 **Auteur**: Jean-Claude Lhote et Rémi Angot  
 <a name="Placer_un_point_abscisse_entiere"></a>
 
 ## Placer\_un\_point\_abscisse\_entiere()
-Lire l'abscisse décimale d'un point
+Placer un point d'abscisse entière
 
 **Kind**: global function  
 **Auteur**: Jean-Claude Lhote et Rémi Angot  
+<a name="Questions_de_cours"></a>
+
+## Questions\_de\_cours()
+Questions statiques issues d'un fichier Markdown 
+
+Les thèmes sont des titres de niveaux 2
+
+suivies d'une liste qui alterne question et réponse
+
+**Kind**: global function  
+**Auteur**: Rémi Angot  
 <a name="Lire_abscisse_decimale"></a>
 
 ## Lire\_abscisse\_decimale()
@@ -555,6 +614,13 @@ Somme de 3 nombres dont 2 ont des chiffres des unités compléments à 10
 
 **Kind**: global function  
 **Auteur**: Rémi Angot  
+<a name="Le_compte_est_bonV2"></a>
+
+## Le\_compte\_est\_bonV2()
+Générateur de tirages pour un compte est bon avec en correction la solution mathador (4 opérations différentes).
+
+**Kind**: global function  
+**Auteur**: Jean-Claude Lhote  
 <a name="Exercice_numeration_entier"></a>
 
 ## Exercice\_numeration\_entier()
@@ -675,6 +741,28 @@ Un nombre est-il divisible par :
 
 **Kind**: global function  
 **Auteur**: Rémi Angot  
+<a name="Tableau_criteres_de_divisibilite"></a>
+
+## Tableau\_criteres\_de\_divisibilite()
+Un nombre est-il divisible par 2, 3, 5, 9 ?
+
+**Kind**: global function  
+**Auteur**: Rémi Angot  
+<a name="Proportionnalite_pas_proportionnalite"></a>
+
+## Proportionnalite\_pas\_proportionnalite()
+Exercice sur la notion de proportionnalité (ou pas)
+
+**Kind**: global function  
+**Auteur**: Jean-Claude Lhote  
+<a name="Proportionnalite_par_linearite"></a>
+
+## Proportionnalite\_par\_linearite()
+On donne une relation de proportionnalité du type n objets coûtent x€ et on demande le prix de y objets
+et le nombre d'objets qu'on peut acheter avec z€.
+
+**Kind**: global function  
+**Auteur**: Jean-Claude Lhote  
 <a name="Exercice_fractions_differentes_ecritures"></a>
 
 ## Exercice\_fractions\_differentes\_ecritures()
@@ -746,6 +834,23 @@ Dans la correction, on ne voit qu'une multiplication ou qu'un division pour obte
 
 **Kind**: global function  
 **Auteur**: Rémi Angot  
+<a name="Unites_de_volumes_et_de_capacite"></a>
+
+## Unites\_de\_volumes\_et\_de\_capacite()
+Conversions d'unités de volumes vers les unités de capacité ou inversement.
+
+Dans la correction, on passe systématiquement par l'équivalence dm3 = L 
+
+* 1 : De dam3, m3, dm3, cm3 ou mm3 vers L ou inversement
+* 2 : 
+* 3 : 
+* 4 : 
+* 5 : 
+* 6 : Un mélange de toutes les conversions
+* Paramètre supplémentaire : utiliser des nombres décimaux (par défaut tous les nombres sont entiers)
+
+**Kind**: global function  
+**Auteur**: Rémi Angot  
 <a name="Exercice_perimetres_et_aires"></a>
 
 ## Exercice\_perimetres\_et\_aires()
@@ -801,16 +906,16 @@ aa, bb, cc correspondent à des nombres à 2 chiffres (ces 2 chiffres pouvant ê
 Calculer 10, 20, 30, 40 ou 50% d'un nombre
 
 **Kind**: global function  
-**Auteur**: Rémi Angot  
+**Auteur**: Rémi Angot + Jean-claude Lhote  
 <a name="Fraction_d_un_nombre"></a>
 
 ## Fraction\_d\_un\_nombre()
-Calculer la fracton d'un nombre divisible par le dénominateur
+Calculer la fracton d'un nombre divisible par le dénominateur ... ou pas.
 
 Par défaut la division du nombre par le dénominateur est inférieure à 11
 
 **Kind**: global function  
-**Auteur**: Rémi Angot  
+**Auteur**: Rémi Angot + Jean-Claude Lhote  
 <a name="Probleme_course"></a>
 
 ## Probleme\_course()
@@ -970,6 +1075,20 @@ Multiplication de deux nombres décimaux
 
 **Kind**: global function  
 **Auteur**: Rémi Angot  
+<a name="Multiplier_decimaux_par_10_100_1000"></a>
+
+## Multiplier\_decimaux\_par\_10\_100\_1000()
+Multiplication d'un nombre décimal dans différentes écritures par 10, 100, 1000
+
+ * Type 1 : écriture décimale
+ * Type 2 : écriture fractionnaire
+ * Type 3 : écritures fractionnaires et décimales
+
+
+ * Sup2 : avec ou sans calculs à trous
+
+**Kind**: global function  
+**Auteur**: Rémi Angot  
 <a name="Priorites"></a>
 
 ## Priorites()
@@ -1015,6 +1134,20 @@ Avec parenthèses :
 ## HTML\_personnalise()
 **Kind**: global function  
 **Auteur**: Rémi Angot  
+<a name="Calcul_de_volumes"></a>
+
+## Calcul\_de\_volumes()
+Calcul de volumes (cube et pavé droit).
+
+**Kind**: global function  
+**Auteur**: Jean-Claude Lhote  
+<a name="reperage_point_du_quart_de_plan"></a>
+
+## reperage\_point\_du\_quart\_de\_plan()
+Lire les coordonnées d'un point du quart de plan positif avec une précision allant de l'unité à 0,25.
+
+**Kind**: global function  
+**Auteur**: Jean-Claude Lhote  
 <a name="LaTeX_static"></a>
 
 ## LaTeX\_static()

@@ -9,6 +9,11 @@
 <dd><p>Utilise this.liste_questions et this.liste_corrections pour remplir this.contenu et this.contenu_correction</p>
 <p>La liste des questions devient une liste HTML ou LaTeX avec html_ligne() ou tex_paragraphe()</p>
 </dd>
+<dt><a href="#liste_de_question_to_contenu_sans_numero_et_sans_consigne">liste_de_question_to_contenu_sans_numero_et_sans_consigne(argument)</a></dt>
+<dd><p>Utilise this.liste_questions et this.liste_corrections pour remplir this.contenu et this.contenu_correction</p>
+<p>Uniquement en version LaTeX
+La liste des questions devient une liste HTML ou LaTeX avec html_ligne() ou tex_paragraphe()</p>
+</dd>
 <dt><a href="#creer_couples">creer_couples(E1, E2, nombre_de_couples_min)</a></dt>
 <dd><p>Créé tous les couples possibles avec un élément de E1 et un élément de E2.
 L&#39;ordre est pris en compte, donc on pourra avoir (3,4) et (4,3).
@@ -17,6 +22,16 @@ Si le nombre de couples possibles est inférieur à nombre_de_couples_min alors
 </dd>
 <dt><a href="#randint">randint(min, max, liste)</a></dt>
 <dd><p>Choisit un nombre au hasard entre min et max sans appartenir à liste_a_eviter.</p>
+</dd>
+<dt><a href="#strRandom">strRandom()</a></dt>
+<dd><p>Créé un string aléatoire </p>
+<p>strRandom({
+ includeUpperCase: true,
+ includeNumbers: true,
+ length: 5,
+ startsWithLowerCase: true
+});</p>
+<p>// renvoie par exemple : &quot;iL0v3&quot;</p>
 </dd>
 <dt><a href="#enleve_element">enleve_element(liste, element)</a></dt>
 <dd><p>Enlève toutes les occurences d&#39;un élément d&#39;un tableau donné</p>
@@ -31,17 +46,29 @@ Si le nombre de couples possibles est inférieur à nombre_de_couples_min alors
 <dd><p>Fonction de comparaison à utiliser avec tableau.sort(compare_fractions)</p>
 <p>Le tableau doit être du type <code>[[num,den],[num2,den2]]</code></p>
 </dd>
+<dt><a href="#compare_nombres">compare_nombres()</a></dt>
+<dd><p>Fonction de comparaison à utiliser avec tableau.sort(compare_nombres)</p>
+</dd>
 <dt><a href="#rien_si_1">rien_si_1()</a></dt>
 <dd><p>N&#39;écrit pas un nombre s&#39;il est égal à 1</p>
 </dd>
 <dt><a href="#ecriture_nombre_relatif">ecriture_nombre_relatif()</a></dt>
 <dd><p>Ajoute les parenthèses et le signe</p>
 </dd>
+<dt><a href="#ecriture_nombre_relatifc">ecriture_nombre_relatifc(a)</a></dt>
+<dd><p>Idem ecriture_nombre_relatif avec le code couleur : vert si positif, rouge si négatif, noir si nul</p>
+</dd>
 <dt><a href="#ecriture_algebrique">ecriture_algebrique()</a></dt>
 <dd><p>Ajoute le + devant les nombres positifs</p>
 </dd>
+<dt><a href="#ecriture_algebriquec">ecriture_algebriquec(a)</a></dt>
+<dd><p>Idem ecriture_algebrique mais retourne le nombre en couleur (vert si positif, rouge si négatif et noir si nul)</p>
+</dd>
 <dt><a href="#ecriture_parenthese_si_negatif">ecriture_parenthese_si_negatif()</a></dt>
 <dd><p>Ajoute des parenthèses aux nombres négatifs</p>
+</dd>
+<dt><a href="#ecriture_parenthese_si_moins">ecriture_parenthese_si_moins()</a></dt>
+<dd><p>Ajoute des parenthèses si une expression commence par un moins</p>
 </dd>
 <dt><a href="#signe">signe()</a></dt>
 <dd><p>Retourne le signe d&#39;un nombre</p>
@@ -74,9 +101,16 @@ Si le nombre de couples possibles est inférieur à nombre_de_couples_min alors
 <dd><p>Simplifie une fraction en montrant les étapes
 Le résultat est un string qui doit être entouré de $ pour le mode mathématiques</p>
 </dd>
+<dt><a href="#produits_en_croix">produits_en_croix()</a></dt>
+<dd><p>Retourne l&#39;égalité des produits en croix à partir d&#39;un tableau contenant les deux fractions [[a,b],[c,d]] pour a/b=c/d retourne ad=bc
+Le résultat est un string en mode maths inline</p>
+</dd>
 <dt><a href="#quatrieme_proportionnelle">quatrieme_proportionnelle()</a></dt>
 <dd><p>Retourne la quatrième proportionnelle de 3 nombres en fonction d&#39;une précision demandée
 Le résultat est un string qui doit être entouré de $ pour le mode mathématiques</p>
+</dd>
+<dt><a href="#reduire_ax_plus_b">reduire_ax_plus_b(a, b)</a></dt>
+<dd><p>renvoie une chaine correspondant à l&#39;écriture réduite de ax+b selon les valeurs de a et b</p>
 </dd>
 <dt><a href="#obtenir_liste_facteurs_premiers">obtenir_liste_facteurs_premiers()</a></dt>
 <dd><p>Donne la liste des facteurs premiers d&#39;un nombre</p>
@@ -88,8 +122,14 @@ Le 2e argument facultatif permet de préciser l&#39;arrondi souhaité</p>
 <dt><a href="#tex_nombrec">tex_nombrec()</a></dt>
 <dd><p>Utilise Algebrite pour s&#39;assurer qu&#39;il n&#39;y a pas d&#39;erreur dans les calculs avec des décimaux et retourne un string avec la virgule comme séparateur décimal</p>
 </dd>
+<dt><a href="#tex_nombrecoul">tex_nombrecoul(expression)</a></dt>
+<dd><p>renvoie le résultat de l&#39;expression en couleur (vert=positif, rouge=négatif, noir=nul)</p>
+</dd>
 <dt><a href="#somme_des_termes_par_signe">somme_des_termes_par_signe()</a></dt>
 <dd><p>Renvoit un tableau (somme des termes positifs, somme des termes négatifs)</p>
+</dd>
+<dt><a href="#trie_positifs_negatifs">trie_positifs_negatifs(liste)</a></dt>
+<dd><p>prend une liste de nombres relatifs et la retourne avec les positifs au début et les négatifs à la fin.</p>
 </dd>
 <dt><a href="#polygone">polygone()</a></dt>
 <dd><p>Créé un string de nbsommets caractères dans l&#39;ordre alphabétique et en majuscule qui ne soit pas dans la liste donnée en 2e argument</p>
@@ -154,8 +194,18 @@ Le 2e argument facultatif permet de préciser l&#39;arrondi souhaité</p>
 <li><code>&lt;br&gt;&lt;br&gt;</code> est remplacé par un saut de paragraphe et un medskip</li>
 </ul>
 </dd>
+<dt><a href="#tex_introduction">tex_introduction()</a></dt>
+<dd><ul>
+<li>Recopie le texte.</li>
+<li><code>&lt;br&gt;</code> est remplacé par un saut de paragraphe</li>
+<li><code>&lt;br&gt;&lt;br&gt;</code> est remplacé par un saut de paragraphe et un medskip</li>
+</ul>
+</dd>
 <dt><a href="#html_enumerate">html_enumerate(liste, spacing)</a></dt>
 <dd><p>Renvoit une liste HTML à partir d&#39;une liste</p>
+</dd>
+<dt><a href="#html_paragraphe">html_paragraphe(string)</a></dt>
+<dd><p>Renvoit un paragraphe HTML à partir d&#39;un string</p>
 </dd>
 <dt><a href="#html_ligne">html_ligne(liste, spacing)</a></dt>
 <dd><p>Renvoit un div HTML à partir d&#39;une liste découpée par des sauts de ligne</p>
@@ -172,11 +222,15 @@ Le 2e argument facultatif permet de préciser l&#39;arrondi souhaité</p>
 <dt><a href="#tex_nombre">tex_nombre()</a></dt>
 <dd><p>Renvoit un nombre dans le format français (séparateur de classes)</p>
 </dd>
+<dt><a href="#nombre_avec_espace">nombre_avec_espace()</a></dt>
+<dd><p>Renvoit un nombre dans le format français (séparateur de classes)
+Fonctionne sans le mode maths contrairement à tex_nombre()</p>
+</dd>
 <dt><a href="#string_nombre">string_nombre()</a></dt>
 <dd><p>Renvoit un nombre dans le format français (séparateur de classes) version sans Katex (pour les SVG)</p>
 </dd>
 <dt><a href="#mise_en_evidence">mise_en_evidence()</a></dt>
-<dd><p>Met en couleur verte si sortie HTML et en rouge si sortie PDF</p>
+<dd><p>Met en couleur et en gras</p>
 </dd>
 <dt><a href="#texte_en_couleur">texte_en_couleur(texte, couleur)</a></dt>
 <dd><p>Met en couleur un texte</p>
@@ -234,49 +288,84 @@ Le 2e argument facultatif permet de préciser l&#39;arrondi souhaité</p>
 on lance tout en parallèle, 
 et quand toutes seront résolues on continue</p>
 </dd>
-<dt><a href="#SVG_graduation">SVG_graduation(pas, mon_svg, derniere_graduation, taille, y, color, width)</a></dt>
+<dt><a href="#SVG_Axe_vertical">SVG_Axe_vertical(mon_svg, start, end, absO, DeltaY)</a></dt>
+<dd><p>Trace un axe vertical gradué</p>
+</dd>
+<dt><a href="#SVG_Axe_horizontal">SVG_Axe_horizontal(mon_svg, start, end, absO, DeltaX)</a></dt>
+<dd><p>Trace un axe horizontal gradué</p>
+</dd>
+<dt><a href="#SVG_grille">SVG_grille(mon_svg, absO, ordO, tailleX, tailleY, DeltaX, DeltaY, subX, subY)</a></dt>
+<dd><p>Place une grille de points dans un repère au sein d&#39;un SVG</p>
+</dd>
+<dt><a href="#SVG_graduation">SVG_graduation(mon_svg, origine, pas, derniere_graduation, taille, y, couleur, width)</a></dt>
 <dd><p>Trace une graduation sur le SVG</p>
 </dd>
-<dt><a href="#Latex_graduation">Latex_graduation(pas, taille, y, couleur, width)</a> ⇒ <code>string</code></dt>
-<dd><p>Trace une série de graduations</p>
-</dd>
-<dt><a href="#SVG_label">SVG_label(liste_d_abscisses, couleur)</a></dt>
+<dt><a href="#SVG_label">SVG_label(liste_d_abscisses, y, couleur, opacite)</a></dt>
 <dd><p>Ecris des nombres ou des textes à une position donnée dans un SVG</p>
 </dd>
 <dt><a href="#SVG_fraction">SVG_fraction(mon_svg, num, den, x, y, couleur)</a></dt>
 <dd><p>Ecris une fraction dans un SVG</p>
 </dd>
-<dt><a href="#Latex_label">Latex_label(liste_d_abscisses, couleur)</a> ⇒ <code>string</code></dt>
-<dd><p>Ecris des nombres ou des textes à une position donnée version Latex -&gt; String</p>
-</dd>
-<dt><a href="#SVG_tracer_point">SVG_tracer_point(mon_svg, x, y, nom, couleur)</a></dt>
+<dt><a href="#SVG_tracer_point">SVG_tracer_point(mon_svg, x, y, nom, couleur, shiftxnom, shiftynom, montrer_coord)</a></dt>
 <dd></dd>
-<dt><a href="#Latex_tracer_point">Latex_tracer_point(x, nom, couleur, width)</a></dt>
-<dd></dd>
-<dt><a href="#SVG_tracer_fleche">SVG_tracer_fleche(mon_svg, x, y)</a></dt>
+<dt><a href="#SVG_tracer_flecheH">SVG_tracer_flecheH(mon_svg, x, y)</a></dt>
 <dd><p>Trace une flèche dans le SVG pour une demi-droite graduée</p>
+</dd>
+<dt><a href="#SVG_tracer_flecheV">SVG_tracer_flecheV(mon_svg, x, y)</a></dt>
+<dd></dd>
+<dt><a href="#SVG_tracer_droite_flecheV">SVG_tracer_droite_flecheV(mon_svg, x1, y1, x2, y2, couleur, pointilles)</a></dt>
+<dd></dd>
+<dt><a href="#SVG_tracer_droite_flecheH">SVG_tracer_droite_flecheH(mon_svg, x1, y1, x2, y2, couleur, pointilles)</a></dt>
+<dd></dd>
+<dt><a href="#SVG_Tracer_droite">SVG_Tracer_droite(mon_svg, tailleX, tailleY, Xmin, Xmax, Ymin, Ymax, OrdX0, Pente, couleur, nom)</a></dt>
+<dd></dd>
+<dt><a href="#Latex_Tracer_droite">Latex_Tracer_droite(Xmin, Xmax, Ymin, Ymax, OrdX0, Pente, couleur, nom)</a> ⇒ <code>string</code></dt>
+<dd></dd>
+<dt><a href="#SVG_repere">SVG_repere(mon_svg, Xmin, Xmax, Ymin, Ymax, subX, subY, tailleX, tailleY, grille)</a> ⇒</dt>
+<dd></dd>
+<dt><a href="#Latex_repere">Latex_repere(Xmin, Xmax, Ymin, Ymax, subX, subY, grille)</a> ⇒ <code>string</code></dt>
+<dd><p>Trace un repère en Latex avec une grille</p>
 </dd>
 <dt><a href="#SVG_reperage_sur_un_axe">SVG_reperage_sur_un_axe(origine, longueur, pas1, pas2, points_inconnus, points_connus, fraction)</a></dt>
 <dd><p>Trace une graduation sur le SVG</p>
 </dd>
-<dt><a href="#Latex_reperage_sur_un_axe">Latex_reperage_sur_un_axe(origine, longueur, pas1, pas2, points_inconnus, points_connus, fraction)</a></dt>
-<dd><p>Trace une graduation en Latex</p>
+<dt><a href="#Latex_reperage_sur_un_axe">Latex_reperage_sur_un_axe(origine, pas1, pas2, points_inconnus, points_connus, fraction)</a></dt>
+<dd><p>Trace un axe gradué horizontal avec des points placés dessus en Latex</p>
+</dd>
+<dt><a href="#tex_graphique">tex_graphique(string)</a></dt>
+<dd><p>Utilise pgfplots pour tracer la courbe représentative de f dans le repère avec -10 &lt; x &lt; 10 et -8 &lt; y &lt; 8</p>
+</dd>
+<dt><a href="#resol_sys_lineaire_2x2">resol_sys_lineaire_2x2()</a></dt>
+<dd><p>Fonction qui retourne les coefficients a et b de f(x)=ax²+bx+c à partir des données de x1,x2,f(x1),f(x2) et c.</p>
+</dd>
+<dt><a href="#resol_sys_lineaire_3x3">resol_sys_lineaire_3x3()</a></dt>
+<dd><p>Fonction qui retourne les coefficients a, b et c de f(x)=ax^3 + bx² + cx + d à partir des données de x1,x2,x3,f(x1),f(x2),f(x3) et d.
+sous forme de fraction irréductible. Si pas de solution (déterminant nul) alors retourne [[0,0],[0,0],[0,0]]</p>
+</dd>
+<dt><a href="#crible_polynome_entier">crible_polynome_entier()</a></dt>
+<dd><p>Fonction qui cherche une fonction polynomiale de degré 3 dont les coefficients a, b et c de f(x)=ax^3 + bx² + cx + d
+sont des fractions dont le dénominateur est inférieur à 10 et pour laquelle l&#39;image de 3 entiers compris entre -10 et 10 
+sont des entiers compris eux aussi entre -10 et 10</p>
+</dd>
+<dt><a href="#cherche_min_max_f">cherche_min_max_f()</a></dt>
+<dd><p>Fonction qui cherche les minimas et maximas d&#39;une fonction polynomiale f(x)=ax^3 + bx² + cx + d
+retourne [] si il n&#39;y en a pas, sinon retourne [[x1,f(x1)],[x2,f(x2)] ne précise pas si il s&#39;agit d&#39;un minima ou d&#39;un maxima.</p>
 </dd>
 <dt><a href="#simpExp">simpExp(b, e)</a></dt>
-<dd><p>fonction pour simplifier l&#39;ecriture lorsque l&#39;exposant vaut 0 ou 1
+<dd><p>Fonction pour simplifier l&#39;ecriture lorsque l&#39;exposant vaut 0 ou 1
 retourne 1, la base ou rien</p>
 </dd>
 <dt><a href="#simpNotPuissance">simpNotPuissance(b, e)</a></dt>
-<dd><p>fonction pour simplifier les notations puissance dans certains cas
+<dd><p>Fonction pour simplifier les notations puissance dans certains cas
 si la base vaut 1 ou -1 quelque soit l&#39;exposant, retourne 1 ou -1,
 si la base est négative on teste la parité de l&#39;exposant pour alléger la notation sans le signe
 si l&#39;exposant vaut 0 ou 1 retourne 1, la base ou rien</p>
 </dd>
 <dt><a href="#eclatePuissance">eclatePuissance(b, e, couleur)</a></dt>
-<dd><p>fonction pour écrire en couleur la forme éclatée d&#39;une puissance</p>
+<dd><p>Fonction pour écrire en couleur la forme éclatée d&#39;une puissance</p>
 </dd>
 <dt><a href="#reorganiseProduitPuissance">reorganiseProduitPuissance(b1, b2, e, couleur1, couleur2)</a></dt>
-<dd><p>fonction pour écrire avec deux couleurs la forme éclatée d&#39;un produit de puissances de même exposant</p>
+<dd><p>Fonction pour écrire avec deux couleurs la forme éclatée d&#39;un produit de puissances de même exposant</p>
 </dd>
 <dt><a href="#creer_modal">creer_modal(numero_de_l_exercice, contenu, icone)</a></dt>
 <dd><p>Fonction créant le bouton d&#39;aide utilisée par les différentes fonctions modal_ type de contenu</p>
@@ -287,11 +376,100 @@ si l&#39;exposant vaut 0 ou 1 retourne 1, la base ou rien</p>
 <dt><a href="#modal_youtube">modal_youtube(numero_de_l_exercice, id_youtube, texte, label_bouton, icone)</a></dt>
 <dd><p>Créé un bouton pour une aide modale avec un texte et une vidéo YouTube</p>
 </dd>
-<dt><a href="#modal_texte_long">modal_texte_long(numero_de_l_exercice, titre, label_bouton, icone)</a></dt>
+<dt><a href="#modal_texte_long">modal_texte_long(numero_de_l_exercice, titre, texte, label_bouton, icone)</a></dt>
 <dd><p>Créé un bouton pour une aide modale avec un titre et un texte</p>
 </dd>
 <dt><a href="#modal_pdf">modal_pdf(numero_de_l_exercice, url_pdf, texte, label_bouton, icone)</a></dt>
 <dd><p>Créé un bouton pour une aide modale avec un texte et une vidéo YouTube</p>
+</dd>
+<dt><a href="#modal_video">modal_video(id_du_modal, url_video, texte, label_bouton, icone)</a></dt>
+<dd><p>Créé un bouton pour une aide modale avec une vidéo</p>
+</dd>
+<dt><a href="#modal_image">modal_image(numero_de_l_exercice, url_image, texte, label_bouton, icone)</a></dt>
+<dd></dd>
+<dt><a href="#liste_diviseurs">liste_diviseurs(n)</a></dt>
+<dd><p>Renvoie un tableau contenant les diviseurs d&#39;un nombre entier, rangés dans l&#39;ordre croissant</p>
+</dd>
+<dt><a href="#tikz_machine_maths">tikz_machine_maths(nom, etape1, etape2, etape3, x_ligne1, x_ligne2, y_ligne1, y_ligne2)</a></dt>
+<dd><p>Crée une machine mathématique Tikz pour la version LaTeX</p>
+</dd>
+<dt><a href="#tikz_machine_diag">tikz_machine_diag(nom, x_ant, etapes_expressions)</a></dt>
+<dd><p>Crée un diagramme tikz pour une machine maths</p>
+</dd>
+<dt><a href="#katex_Popup">katex_Popup(texte, titrePopup, textePopup)</a></dt>
+<dd><p>Crée un popup html avec un icon info, éventuellement avec du contenu LaTeX</p>
+</dd>
+<dt><a href="#sansAccent">sansAccent(str)</a></dt>
+<dd><p>Ecrit un string sans accents</p>
+</dd>
+<dt><a href="#katex_Popup2">katex_Popup2(numero, type, titrePopup, texte, textePopup)</a></dt>
+<dd><p>Crée un popup html avec une icône info ou un bouton modal suivant le type donné :0=Latex inline compatible, 1=bouton modal texte long, 2=bouton modal image.
+ATTENTION la variable texte doit exactement correspondre au nom de l&#39;image sans l&#39;extension  et etre au format png</p>
+</dd>
+<dt><a href="#num_alpha">num_alpha(k)</a></dt>
+<dd><p>Crée une liste de questions alphabétique</p>
+</dd>
+<dt><a href="#SVG_fleche_machine_maths">SVG_fleche_machine_maths(groupe, chemin, couleur)</a></dt>
+<dd><p>Crée une flèche orange pour la fonction machine</p>
+</dd>
+<dt><a href="#SVG_chemin">SVG_chemin(groupe, chemin, couleur)</a></dt>
+<dd><p>Trace un chemin pour un groupe donné avec une couleur donnée</p>
+</dd>
+<dt><a href="#SVG_machine_diag_3F1_act_mono">SVG_machine_diag_3F1_act_mono(id_du_div, w, h, nom, x_ant, etapes_expressions)</a></dt>
+<dd><p>Crée un diagramme pour une fonction arithmétique à une étape produit</p>
+</dd>
+<dt><a href="#my_svg_font">my_svg_font(font, interligne, ancre, f_style, f_weight)</a></dt>
+<dd><p>Fonction pour particulariser une police svg et ses paramètres</p>
+</dd>
+<dt><a href="#SVG_machine_maths">SVG_machine_maths(id_du_div, w, h, nom, etape1, etape2, etape3, x_ligne1, x_ligne2, y_ligne1, y_ligne2)</a></dt>
+<dd><p>Fonction pour créer une machine mathématique SVG, une fonction!
+gestion du rendu KaTeX temporaire avec insertion manuelle de balises foreignObject pour les textes
+ATTENTION BUG SVG DONC LES ANIMATIONS SONT FILMEES A PARTIR DE CELLES GENEREES PAR LA FONCTION SVG_machine_maths() SOUS FIREFOX
+DE FACON A AVOIR UN RENDU UNIFORME QUEL QUE SOIT LE NAVIGATEUR ON REND LES ANIMATIONS PAR DES VIDEOS
+ON LAISSE LA PIROUETTE DE DETECTION DU USERAGENT EN COMMENTAIRE EN ATTENDANT DE TROUVER UNE SOLUTION DE RENDU LATEX DANS SVG UNIVERSELLE</p>
+</dd>
+<dt><a href="#tex_cadre_par_orange">tex_cadre_par_orange(texte)</a></dt>
+<dd><p>crée un cadre orange autour d&#39;un paragraphe
+utilisé notamment dans 3F12 pour entourer les programmes de calcul</p>
+</dd>
+<dt><a href="#SVG_machine_diag_3F12">SVG_machine_diag_3F12(id_du_div, w, h, nom, x_ant, etapes_expressions)</a></dt>
+<dd><p>Crée un diagramme pour une fonction arithmétique à deux étapes produit puis somme</p>
+</dd>
+<dt><a href="#machine_maths_video">machine_maths_video(url_video)</a></dt>
+<dd><p>affiche une video centrée dans une div
+ATTENTION BUG SVG DONC LES ANIMATIONS SONT FILMEES A PARTIR DE CELLES GENEREES PAR LA FONCTION SVG_machine_maths() SOUS FIREFOX
+DE FACON A AVOIR UN RENDU UNIFORME QUEL QUE SOIT LE NAVIGATEUR ON REND LES ANIMATIONS PAR DES VIDEOS
+ON LAISSE LA PIROUETTE DE DETECTION DU USERAGENT EN COMMENTAIRE EN ATTENDANT DE TROUVER UNE SOLUTION DE RENDU LATEX DANS SVG UNIVERSELLE</p>
+</dd>
+<dt><a href="#detect_safari_chrome_browser">detect_safari_chrome_browser()</a></dt>
+<dd><p>détecte si le navigateur et safari ou chrome et renvoie un booléen</p>
+</dd>
+<dt><a href="#liste_nb_premiers_strict_jusqua">liste_nb_premiers_strict_jusqua(borneSup)</a></dt>
+<dd><p>Retourne la liste des nombres premiers inférieurs à N N&lt;300 N exclu</p>
+</dd>
+<dt><a href="#crible_eratosthene_n">crible_eratosthene_n(n)</a></dt>
+<dd><p>Liste les nombres premiers jusque n avec la méthode du crible d&#39;Eratosthene optimisée</p>
+</dd>
+<dt><a href="#premiers_entre_bornes">premiers_entre_bornes(min, max)</a></dt>
+<dd><p>Liste les premiers compris entre min et max au sens large,
+min est inclu
+max est inclu.</p>
+</dd>
+<dt><a href="#texte_ou_pas">texte_ou_pas(texte)</a></dt>
+<dd><p>tire à pile ou face pour écrire ou non un texte</p>
+</dd>
+<dt><a href="#tab_C_L">tab_C_L(tab_entetes_colonnes, tab_entetes_lignes, tab_lignes)</a></dt>
+<dd><p>Crée un tableau avec un nombre de lignes et de colonnes déterminées par la longueur des tableaux des entetes passés en paramètre
+Les contenus sont en mode maths par défaut, il faut donc penser à remplir les tableaux en utilisant éventuellement la commande \text{}</p>
+</dd>
+<dt><a href="#d3jsTests">d3jsTests(id_du_div)</a></dt>
+<dd><p>Pour les tests de la bibliothèque d3.js</p>
+</dd>
+<dt><a href="#warn_message">warn_message(texte)</a></dt>
+<dd><p>Renvoie un encart sur fond d&#39;alert semantic ui en HTML ou dans un cadre orange coopmaths en LaTeX avec le texte</p>
+</dd>
+<dt><a href="#decomp_fact_prem_array">decomp_fact_prem_array(n)</a></dt>
+<dd><p>renvoie un tableau avec la decomposition en facteurs premiers sous forme développée</p>
 </dd>
 </dl>
 
@@ -314,6 +492,21 @@ La liste des questions devient une liste HTML ou LaTeX avec html\_enumerate() ou
 ## liste\_de\_question\_to\_contenu\_sans\_numero(argument)
 Utilise this.liste\_questions et this.liste\_corrections pour remplir this.contenu et this.contenu_correction
 
+La liste des questions devient une liste HTML ou LaTeX avec html\_ligne() ou tex\_paragraphe()
+
+**Kind**: global function  
+**Author**: Rémi Angot  
+
+| Param | Type |
+| --- | --- |
+| argument | <code>exercice</code> | 
+
+<a name="liste_de_question_to_contenu_sans_numero_et_sans_consigne"></a>
+
+## liste\_de\_question\_to\_contenu\_sans\_numero\_et\_sans\_consigne(argument)
+Utilise this.liste\_questions et this.liste\_corrections pour remplir this.contenu et this.contenu_correction
+
+Uniquement en version LaTeX
 La liste des questions devient une liste HTML ou LaTeX avec html\_ligne() ou tex\_paragraphe()
 
 **Kind**: global function  
@@ -365,6 +558,22 @@ randint(1,3)
 // Renvoit -1 ou 1
 randint(-1,1,[0])
 ```
+<a name="strRandom"></a>
+
+## strRandom()
+Créé un string aléatoire 
+
+strRandom({
+ includeUpperCase: true,
+ includeNumbers: true,
+ length: 5,
+ startsWithLowerCase: true
+});
+
+// renvoie par exemple : "iL0v3"
+
+**Kind**: global function  
+**Source**: https://www.equinode.com/blog/article/generer-une-chaine-de-caracteres-aleatoire-avec-javascript  
 <a name="enleve_element"></a>
 
 ## enleve\_element(liste, element)
@@ -423,6 +632,13 @@ Le tableau doit être du type `[[num,den],[num2,den2]]`
 
 **Kind**: global function  
 **Author**: Rémi Angot  
+<a name="compare_nombres"></a>
+
+## compare\_nombres()
+Fonction de comparaison à utiliser avec tableau.sort(compare_nombres)
+
+**Kind**: global function  
+**Author**: Rémi Angot  
 <a name="rien_si_1"></a>
 
 ## rien\_si\_1()
@@ -446,6 +662,17 @@ Ajoute les parenthèses et le signe
 ```js
 //(+3) ou (-3)
 ```
+<a name="ecriture_nombre_relatifc"></a>
+
+## ecriture\_nombre\_relatifc(a)
+Idem ecriture_nombre_relatif avec le code couleur : vert si positif, rouge si négatif, noir si nul
+
+**Kind**: global function  
+
+| Param | Type |
+| --- | --- |
+| a | <code>number</code> | 
+
 <a name="ecriture_algebrique"></a>
 
 ## ecriture\_algebrique()
@@ -457,6 +684,17 @@ Ajoute le + devant les nombres positifs
 ```js
 //+3 ou -3
 ```
+<a name="ecriture_algebriquec"></a>
+
+## ecriture\_algebriquec(a)
+Idem ecriture_algebrique mais retourne le nombre en couleur (vert si positif, rouge si négatif et noir si nul)
+
+**Kind**: global function  
+
+| Param | Type |
+| --- | --- |
+| a | <code>number</code> | 
+
 <a name="ecriture_parenthese_si_negatif"></a>
 
 ## ecriture\_parenthese\_si\_negatif()
@@ -467,6 +705,17 @@ Ajoute des parenthèses aux nombres négatifs
 **Example**  
 ```js
 // 3 ou (-3)
+```
+<a name="ecriture_parenthese_si_moins"></a>
+
+## ecriture\_parenthese\_si\_moins()
+Ajoute des parenthèses si une expression commence par un moins
+
+**Kind**: global function  
+**Auteur**: Rémi Angot  
+**Example**  
+```js
+// (-3x)
 ```
 <a name="signe"></a>
 
@@ -548,6 +797,14 @@ Le résultat est un string qui doit être entouré de $ pour le mode mathématiq
 
 **Kind**: global function  
 **Auteur**: Rémi Angot  
+<a name="produits_en_croix"></a>
+
+## produits\_en\_croix()
+Retourne l'égalité des produits en croix à partir d'un tableau contenant les deux fractions [[a,b],[c,d]] pour a/b=c/d retourne ad=bc
+Le résultat est un string en mode maths inline
+
+**Kind**: global function  
+**Auteur**: Jean-Claude Lhote  
 <a name="quatrieme_proportionnelle"></a>
 
 ## quatrieme\_proportionnelle()
@@ -556,6 +813,18 @@ Le résultat est un string qui doit être entouré de $ pour le mode mathématiq
 
 **Kind**: global function  
 **Auteur**: Jean-Claude Lhote  
+<a name="reduire_ax_plus_b"></a>
+
+## reduire\_ax\_plus\_b(a, b)
+renvoie une chaine correspondant à l'écriture réduite de ax+b selon les valeurs de a et b
+
+**Kind**: global function  
+
+| Param | Type |
+| --- | --- |
+| a | <code>number</code> | 
+| b | <code>number</code> | 
+
 <a name="obtenir_liste_facteurs_premiers"></a>
 
 ## obtenir\_liste\_facteurs\_premiers()
@@ -578,6 +847,17 @@ Utilise Algebrite pour s'assurer qu'il n'y a pas d'erreur dans les calculs avec 
 
 **Kind**: global function  
 **Auteur**: Rémi Angot  
+<a name="tex_nombrecoul"></a>
+
+## tex\_nombrecoul(expression)
+renvoie le résultat de l'expression en couleur (vert=positif, rouge=négatif, noir=nul)
+
+**Kind**: global function  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| expression | <code>string</code> | l'expression à calculer |
+
 <a name="somme_des_termes_par_signe"></a>
 
 ## somme\_des\_termes\_par\_signe()
@@ -585,6 +865,17 @@ Renvoit un tableau (somme des termes positifs, somme des termes négatifs)
 
 **Kind**: global function  
 **Auteur**: Rémi Angot  
+<a name="trie_positifs_negatifs"></a>
+
+## trie\_positifs\_negatifs(liste)
+prend une liste de nombres relatifs et la retourne avec les positifs au début et les négatifs à la fin.
+
+**Kind**: global function  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| liste | <code>array</code> | la liste de nombres à trier |
+
 <a name="polygone"></a>
 
 ## polygone()
@@ -757,6 +1048,15 @@ Renvoit le nom du mois
 
 **Kind**: global function  
 **Auteur**: Rémi Angot  
+<a name="tex_introduction"></a>
+
+## tex\_introduction()
+* Recopie le texte.
+* `<br>` est remplacé par un saut de paragraphe
+* `<br><br>` est remplacé par un saut de paragraphe et un medskip
+
+**Kind**: global function  
+**Auteur**: Rémi Angot  
 <a name="html_enumerate"></a>
 
 ## html\_enumerate(liste, spacing)
@@ -769,6 +1069,18 @@ Renvoit une liste HTML à partir d'une liste
 | --- | --- |
 | liste | une liste de questions |
 | spacing | interligne (line-height en css) |
+
+<a name="html_paragraphe"></a>
+
+## html\_paragraphe(string)
+Renvoit un paragraphe HTML à partir d'un string
+
+**Kind**: global function  
+**Auteur**: Rémi Angot  
+
+| Param |
+| --- |
+| string | 
 
 <a name="html_ligne"></a>
 
@@ -811,6 +1123,14 @@ Renvoit un nombre dans le format français (séparateur de classes)
 
 **Kind**: global function  
 **Auteur**: Rémi Angot  
+<a name="nombre_avec_espace"></a>
+
+## nombre\_avec\_espace()
+Renvoit un nombre dans le format français (séparateur de classes)
+Fonctionne sans le mode maths contrairement à tex_nombre()
+
+**Kind**: global function  
+**Auteur**: Rémi Angot  
 <a name="string_nombre"></a>
 
 ## string\_nombre()
@@ -821,7 +1141,7 @@ Renvoit un nombre dans le format français (séparateur de classes) version sans
 <a name="mise_en_evidence"></a>
 
 ## mise\_en\_evidence()
-Met en couleur verte si sortie HTML et en rouge si sortie PDF
+Met en couleur et en gras
 
 **Kind**: global function  
 **Auteur**: Rémi Angot  
@@ -971,44 +1291,80 @@ et quand toutes seront résolues on continue
 
 **Kind**: global function  
 **Auteur**: Rémi Angot  
+<a name="SVG_Axe_vertical"></a>
+
+## SVG\_Axe\_vertical(mon_svg, start, end, absO, DeltaY)
+Trace un axe vertical gradué
+
+**Kind**: global function  
+**Auteur**: Jean-Claude Lhote  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| mon_svg | <code>string</code> | l'id du svg |
+| start | <code>number</code> | ordonnée du début de l'axe en pixels (end-start=longueur del'axe) |
+| end | <code>number</code> | ordonnée de fin del'axe en pixels |
+| absO | <code>number</code> | position en abscisse de l'axe en pixels |
+| DeltaY | <code>number</code> | Nombre entier de graduations à faire sur la longueur de l'axe. |
+
+<a name="SVG_Axe_horizontal"></a>
+
+## SVG\_Axe\_horizontal(mon_svg, start, end, absO, DeltaX)
+Trace un axe horizontal gradué
+
+**Kind**: global function  
+**Auteur**: Jean-Claude Lhote  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| mon_svg | <code>string</code> | l'id du svg |
+| start | <code>number</code> | abscisse du début de l'axe en pixels (end-start=longueur del'axe) |
+| end | <code>number</code> | abscisse de fin del'axe en pixels |
+| absO | <code>number</code> | position en ordonnée de l'axe en pixels |
+| DeltaX | <code>number</code> | Nombre entier de graduations à faire sur la longueur de l'axe. |
+
+<a name="SVG_grille"></a>
+
+## SVG\_grille(mon_svg, absO, ordO, tailleX, tailleY, DeltaX, DeltaY, subX, subY)
+Place une grille de points dans un repère au sein d'un SVG
+
+**Kind**: global function  
+**Auteur**: Jean-Claude Lhote  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| mon_svg | <code>string</code> | l'id du svg |
+| absO | <code>number</code> | abscisse du point de départ de la grille (normalement 0) |
+| ordO | <code>number</code> | ordonnée du point de départ de la grille (normalement 0) |
+| tailleX | <code>number</code> | largeur totale de la grille en pixels |
+| tailleY | <code>number</code> | hauteur totale de la grille en pixels |
+| DeltaX | <code>number</code> | nombre de graduations horizontales |
+| DeltaY | <code>number</code> | nombre de graduations verticales |
+| subX | <code>number</code> | coefficient de fractionnement de la grille en abscisse |
+| subY | <code>number</code> | coefficient de fractionnement de la grille en ordonéée |
+
 <a name="SVG_graduation"></a>
 
-## SVG\_graduation(pas, mon_svg, derniere_graduation, taille, y, color, width)
+## SVG\_graduation(mon_svg, origine, pas, derniere_graduation, taille, y, couleur, width)
 Trace une graduation sur le SVG
 
 **Kind**: global function  
 **Auteur**: Rémi Angot  
 
-| Param | Description |
-| --- | --- |
-| pas |  |
-| mon_svg | Objet SVG |
-| derniere_graduation |  |
-| taille | taille verticale |
-| y | ordonnée de la droite |
-| color |  |
-| width |  |
-
-<a name="Latex_graduation"></a>
-
-## Latex\_graduation(pas, taille, y, couleur, width) ⇒ <code>string</code>
-Trace une série de graduations
-
-**Kind**: global function  
-**Returns**: <code>string</code> - La série de commandes Latex Tikz.  
-**Auteur**: Jean-Claude Lhote  
-
-| Param | Type | Default | Description |
-| --- | --- | --- | --- |
-| pas | <code>number</code> |  | intervalle entre deux graduations |
-| taille | <code>number</code> | <code>1</code> | hauteur des graduations |
-| y | <code>number</code> | <code>0</code> | ordonnée de la graduation (centre) |
-| couleur | <code>string</code> |  | couleur de la graduation |
-| width | <code>number</code> |  | épaisseur de la graduation |
+| Param | Default | Description |
+| --- | --- | --- |
+| mon_svg |  | Objet SVG |
+| origine |  | abscisse en pixel de la première graduation |
+| pas |  | distance en pixels entre deux graduations |
+| derniere_graduation |  | abscisse limite en pixel |
+| taille | <code>10</code> | taille verticale |
+| y | <code>50</code> | ordonnée de la droite |
+| couleur | <code>black</code> | couleur de la graduation |
+| width | <code>5</code> | largeur de la graduation |
 
 <a name="SVG_label"></a>
 
-## SVG\_label(liste_d_abscisses, couleur)
+## SVG\_label(liste_d_abscisses, y, couleur, opacite)
 Ecris des nombres ou des textes à une position donnée dans un SVG
 
 **Kind**: global function  
@@ -1017,7 +1373,9 @@ Ecris des nombres ou des textes à une position donnée dans un SVG
 | Param | Type | Description |
 | --- | --- | --- |
 | liste_d_abscisses | <code>array</code> | [[nombre à écrire,abscisse,ordonnée]] |
+| y | <code>number</code> | leading pour position du texte sur la ligne |
 | couleur | <code>string</code> | couleur du nombre |
+| opacite | <code>number</code> | valeur d'opacité entre 0 et 1 |
 
 <a name="SVG_fraction"></a>
 
@@ -1036,24 +1394,11 @@ Ecris une fraction dans un SVG
 | y | <code>number</code> | l'ordonnée de sa position |
 | couleur | <code>string</code> | la couleur de la fraction |
 
-<a name="Latex_label"></a>
-
-## Latex\_label(liste_d_abscisses, couleur) ⇒ <code>string</code>
-Ecris des nombres ou des textes à une position donnée version Latex -> String
-
-**Kind**: global function  
-**Auteur**: Jean-Claude Lhote  
-
-| Param | Type | Description |
-| --- | --- | --- |
-| liste_d_abscisses | <code>array</code> | [[nombre à écrire,abscisse,ordonnée]] |
-| couleur | <code>string</code> | couleur du nombre |
-
 <a name="SVG_tracer_point"></a>
 
-## SVG\_tracer\_point(mon_svg, x, y, nom, couleur)
+## SVG\_tracer\_point(mon_svg, x, y, nom, couleur, shiftxnom, shiftynom, montrer_coord)
 **Kind**: global function  
-**Auteur**: Rémi Angot  
+**Auteur**: Rémi Angot et Jean-Claude Lhote  
 
 | Param | Type | Description |
 | --- | --- | --- |
@@ -1062,32 +1407,144 @@ Ecris des nombres ou des textes à une position donnée version Latex -> String
 | y | <code>number</code> | l'ordonnée du point |
 | nom | <code>string</code> | le nom du point |
 | couleur | <code>string</code> | la couleur du point |
+| shiftxnom | <code>number</code> | décallage en abscisse pour le nom du point |
+| shiftynom | <code>number</code> | décallage en ordonnée pour le nom du point |
+| montrer_coord | <code>array</code> | cas 1 : [false] rien n'est ajouté, cas 2 : [true, absAxeX, ordAxeY] trace des flèches jusqu'aux axes |
 
-<a name="Latex_tracer_point"></a>
+<a name="SVG_tracer_flecheH"></a>
 
-## Latex\_tracer\_point(x, nom, couleur, width)
-**Kind**: global function  
-**Auteur**: Jean-Claude Lhote  
-
-| Param | Type |
-| --- | --- |
-| x | <code>number</code> | 
-| nom | <code>string</code> | 
-| couleur | <code>string</code> | 
-| width | <code>number</code> | 
-
-<a name="SVG_tracer_fleche"></a>
-
-## SVG\_tracer\_fleche(mon_svg, x, y)
+## SVG\_tracer\_flecheH(mon_svg, x, y)
 Trace une flèche dans le SVG pour une demi-droite graduée
 
 **Kind**: global function  
+**Auteur**: Rémi Angot  
 
 | Param | Type | Description |
 | --- | --- | --- |
 | mon_svg | <code>any</code> | l'identifiant du SVG |
 | x | <code>number</code> | l'abscisse de la pointe |
 | y | <code>number</code> | l'ordonnée de la pointe |
+
+<a name="SVG_tracer_flecheV"></a>
+
+## SVG\_tracer\_flecheV(mon_svg, x, y)
+**Kind**: global function  
+**Auteur**: Jean-Claude Lhote  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| mon_svg | <code>string</code> | l'identifiant du SVG |
+| x | <code>number</code> | l'abscisse de la pointe de la flèche |
+| y | <code>number</code> | l'ordonnée de la pointe de la flèche |
+
+<a name="SVG_tracer_droite_flecheV"></a>
+
+## SVG\_tracer\_droite\_flecheV(mon_svg, x1, y1, x2, y2, couleur, pointilles)
+**Kind**: global function  
+**Auteur**: Jean-Claude Lhote  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| mon_svg | <code>string</code> | l'identifiant du SVG |
+| x1 | <code>number</code> | (x1,y1)=point de départ de la flèche verticale (x1=x2 en général) |
+| y1 | <code>number</code> |  |
+| x2 | <code>number</code> | (x2,y2)=point d'arrivée de la flèche |
+| y2 | <code>number</code> |  |
+| couleur | <code>string</code> | couleur de la flèche |
+| pointilles | <code>number</code> | longueur des pointillés et des espaces entre les pointillés |
+
+<a name="SVG_tracer_droite_flecheH"></a>
+
+## SVG\_tracer\_droite\_flecheH(mon_svg, x1, y1, x2, y2, couleur, pointilles)
+**Kind**: global function  
+**Auteur**: Jean-Claude Lhote  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| mon_svg | <code>string</code> | l'identifiant du SVG |
+| x1 | <code>number</code> | (x1,y1)=point de départ de la flèche horizontale (y1=y2 en général) |
+| y1 | <code>number</code> |  |
+| x2 | <code>number</code> | (x2,y2)=point d'arrivée de la flèche |
+| y2 | <code>number</code> |  |
+| couleur | <code>string</code> | couleur de la flèche |
+| pointilles | <code>number</code> | longueur des pointillés et des espaces entre les pointillés |
+
+<a name="SVG_Tracer_droite"></a>
+
+## SVG\_Tracer\_droite(mon_svg, tailleX, tailleY, Xmin, Xmax, Ymin, Ymax, OrdX0, Pente, couleur, nom)
+**Kind**: global function  
+**Auteur**: Jean-Claude Lhote  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| mon_svg | <code>string</code> | l'identifiant du SVG |
+| tailleX | <code>number</code> | largeur en pixels du SVG |
+| tailleY | <code>number</code> | hauteur en pixels du SVG |
+| Xmin | <code>number</code> | l'abscisse minimale du repère |
+| Xmax | <code>number</code> | l'abscisse maximale du repère |
+| Ymin | <code>number</code> | l'ordonnée minimale du repère |
+| Ymax | <code>number</code> | l'ordonnée maximale du repère |
+| OrdX0 | <code>number</code> | l'ordonnée à l'origine de la droite à tracer |
+| Pente | <code>number</code> | la Pente de la droite à tracer. |
+| couleur | <code>string</code> | la couleur de la droite à tracer |
+| nom | <code>string</code> | le nom de la droite à tracer |
+
+<a name="Latex_Tracer_droite"></a>
+
+## Latex\_Tracer\_droite(Xmin, Xmax, Ymin, Ymax, OrdX0, Pente, couleur, nom) ⇒ <code>string</code>
+**Kind**: global function  
+**Returns**: <code>string</code> - Le code Latex à intégrer dans un environnement {tikzpicture}  
+**Auteur**: Jean-Claude Lhote et Rémi Angot  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| Xmin | <code>number</code> | l'abscisse minimum du repère |
+| Xmax | <code>number</code> | l'abscisse maximum du repère |
+| Ymin | <code>number</code> | l'ordonnée minimum du repère |
+| Ymax | <code>number</code> | l'ordonnée maximum du repère |
+| OrdX0 | <code>number</code> | l'ordonnée à l'origine de la droite à tracer |
+| Pente | <code>number</code> | le coefficient directeur de la droite à tracer |
+| couleur | <code>string</code> | la couleur de la droite à tracer |
+| nom | <code>string</code> | le nom de la droite |
+
+<a name="SVG_repere"></a>
+
+## SVG\_repere(mon_svg, Xmin, Xmax, Ymin, Ymax, subX, subY, tailleX, tailleY, grille) ⇒
+**Kind**: global function  
+**Returns**: Les coordonnées des axes dans le SVG  
+**Auteur**: Jean-Claude Lhote  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| mon_svg | <code>string</code> | l'Identifiant du SVG |
+| Xmin | <code>number</code> | l'abscisse minimum (doit être entier. Si positif, on prendra 0 comme minimum) |
+| Xmax | <code>number</code> | l'abscisse maximum (doit être entier > Xmin) |
+| Ymin | <code>number</code> | l'ordonnée minimum (doit être entier. Si positif, on prendra 0 comme minimum) |
+| Ymax | <code>number</code> | l'ordonnée maximum (doit être entier > Ymin) |
+| subX | <code>number</code> | coefficient de fractionnement de l'unité en X |
+| subY | <code>number</code> | coefficient de fractionnement de l'unité en Y |
+| tailleX | <code>number</code> | Nombre de pixels de largeur pour le SVG (>100 !) |
+| tailleY | <code>number</code> | Nombre de pixels de hauteur pour le SVG  (>100 !) |
+| grille | <code>boolean</code> | Faut-il dessiner une grille ? true si Oui false si Non. |
+
+<a name="Latex_repere"></a>
+
+## Latex\_repere(Xmin, Xmax, Ymin, Ymax, subX, subY, grille) ⇒ <code>string</code>
+Trace un repère en Latex avec une grille
+
+**Kind**: global function  
+**Returns**: <code>string</code> - Renvoie le code Latex correspondant  
+**Auteur**: Jean-Claude Lhote  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| Xmin | <code>number</code> | l'abscisse minimum (doit être entier. Si positif, on prendra 0 comme minimum) |
+| Xmax | <code>number</code> | l'abscisse maximum (doit être entier > Xmin) |
+| Ymin | <code>number</code> | l'ordonnée minimum (doit être entier. Si positif, on prendra 0 comme minimum) |
+| Ymax | <code>number</code> | l'ordonnée maximum (doit être entier > Ymin) |
+| subX | <code>number</code> | coefficient de fractionnement de l'unité en X |
+| subY | <code>number</code> | coefficient de fractionnement de l'unité en Y |
+| grille | <code>boolean</code> | Faut-il dessiner une grille ? true si Oui false si Non. |
 
 <a name="SVG_reperage_sur_un_axe"></a>
 
@@ -1109,8 +1566,8 @@ Trace une graduation sur le SVG
 
 <a name="Latex_reperage_sur_un_axe"></a>
 
-## Latex\_reperage\_sur\_un\_axe(origine, longueur, pas1, pas2, points_inconnus, points_connus, fraction)
-Trace une graduation en Latex
+## Latex\_reperage\_sur\_un\_axe(origine, pas1, pas2, points_inconnus, points_connus, fraction)
+Trace un axe gradué horizontal avec des points placés dessus en Latex
 
 **Kind**: global function  
 **Auteur**: Jean-Claude Lhote  
@@ -1118,21 +1575,64 @@ Trace une graduation en Latex
 | Param | Description |
 | --- | --- |
 | origine | la première abscisse de la droite ou demi-droite |
-| longueur | le nombre d'intervalles entre l'origine et la dernière graduation |
 | pas1 | le fractionnement de l'unité utilisé : 10 pour 0,1 ; 2 pour 0,5 ... |
 | pas2 | Idem pas1 pour la petite graduation |
 | points_inconnus | tableau tableau [Nom,nb_pas1,nb_pas2,affiche_ou_pas] |
 | points_connus | tableau [valeur,nb_pas1,nb_pas2] |
 | fraction | booléen : true pour fraction, false pour décimaux |
 
+<a name="tex_graphique"></a>
+
+## tex\_graphique(string)
+Utilise pgfplots pour tracer la courbe représentative de f dans le repère avec -10 < x < 10 et -8 < y < 8
+
+**Kind**: global function  
+**Author**: Rémi Angot  
+
+| Param | Description |
+| --- | --- |
+| string | expression de fonction |
+
+<a name="resol_sys_lineaire_2x2"></a>
+
+## resol\_sys\_lineaire\_2x2()
+Fonction qui retourne les coefficients a et b de f(x)=ax²+bx+c à partir des données de x1,x2,f(x1),f(x2) et c.
+
+**Kind**: global function  
+**Auteur**: Jean-Claude Lhote  
+<a name="resol_sys_lineaire_3x3"></a>
+
+## resol\_sys\_lineaire\_3x3()
+Fonction qui retourne les coefficients a, b et c de f(x)=ax^3 + bx² + cx + d à partir des données de x1,x2,x3,f(x1),f(x2),f(x3) et d.
+sous forme de fraction irréductible. Si pas de solution (déterminant nul) alors retourne [[0,0],[0,0],[0,0]]
+
+**Kind**: global function  
+**Auteur**: Jean-Claude Lhote  
+<a name="crible_polynome_entier"></a>
+
+## crible\_polynome\_entier()
+Fonction qui cherche une fonction polynomiale de degré 3 dont les coefficients a, b et c de f(x)=ax^3 + bx² + cx + d
+sont des fractions dont le dénominateur est inférieur à 10 et pour laquelle l'image de 3 entiers compris entre -10 et 10 
+sont des entiers compris eux aussi entre -10 et 10
+
+**Kind**: global function  
+**Auteur**: Jean-Claude Lhote  
+<a name="cherche_min_max_f"></a>
+
+## cherche\_min\_max\_f()
+Fonction qui cherche les minimas et maximas d'une fonction polynomiale f(x)=ax^3 + bx² + cx + d
+retourne [] si il n'y en a pas, sinon retourne [[x1,f(x1)],[x2,f(x2)] ne précise pas si il s'agit d'un minima ou d'un maxima.
+
+**Kind**: global function  
+**Auteur**: Jean-Claude Lhote  
 <a name="simpExp"></a>
 
 ## simpExp(b, e)
-fonction pour simplifier l'ecriture lorsque l'exposant vaut 0 ou 1
+Fonction pour simplifier l'ecriture lorsque l'exposant vaut 0 ou 1
 retourne 1, la base ou rien
 
 **Kind**: global function  
-**Auteur**: Sébastien Lozano  
+**Author**: Sébastien Lozano  
 
 | Param | Description |
 | --- | --- |
@@ -1142,13 +1642,13 @@ retourne 1, la base ou rien
 <a name="simpNotPuissance"></a>
 
 ## simpNotPuissance(b, e)
-fonction pour simplifier les notations puissance dans certains cas
+Fonction pour simplifier les notations puissance dans certains cas
 si la base vaut 1 ou -1 quelque soit l'exposant, retourne 1 ou -1,
 si la base est négative on teste la parité de l'exposant pour alléger la notation sans le signe
 si l'exposant vaut 0 ou 1 retourne 1, la base ou rien
 
 **Kind**: global function  
-**Auteur**: Sébastien Lozano  
+**Author**: Sébastien Lozano  
 
 | Param | Description |
 | --- | --- |
@@ -1158,10 +1658,10 @@ si l'exposant vaut 0 ou 1 retourne 1, la base ou rien
 <a name="eclatePuissance"></a>
 
 ## eclatePuissance(b, e, couleur)
-fonction pour écrire en couleur la forme éclatée d'une puissance
+Fonction pour écrire en couleur la forme éclatée d'une puissance
 
 **Kind**: global function  
-**Auteur**: Sébastien Lozano  
+**Author**: Sébastien Lozano  
 
 | Param | Description |
 | --- | --- |
@@ -1172,7 +1672,7 @@ fonction pour écrire en couleur la forme éclatée d'une puissance
 <a name="reorganiseProduitPuissance"></a>
 
 ## reorganiseProduitPuissance(b1, b2, e, couleur1, couleur2)
-fonction pour écrire avec deux couleurs la forme éclatée d'un produit de puissances de même exposant
+Fonction pour écrire avec deux couleurs la forme éclatée d'un produit de puissances de même exposant
 
 **Kind**: global function  
 **Auteur**: Sébastien Lozano  
@@ -1232,17 +1732,17 @@ Créé un bouton pour une aide modale avec un texte et une vidéo YouTube
 
 <a name="modal_texte_long"></a>
 
-## modal\_texte\_long(numero_de_l_exercice, titre, label_bouton, icone)
+## modal\_texte\_long(numero_de_l_exercice, titre, texte, label_bouton, icone)
 Créé un bouton pour une aide modale avec un titre et un texte
 
 **Kind**: global function  
-**Parma**: texte  
 **Auteur**: Rémi Angot  
 
 | Param | Default | Description |
 | --- | --- | --- |
 | numero_de_l_exercice |  |  |
 | titre |  |  |
+| texte |  |  |
 | label_bouton | <code>Aide</code> | Titre du bouton (par défaut Aide) |
 | icone | <code>info circle</code> | Nom de l'icone (par défaut c'est info circle icon), liste complète sur https://semantic-ui.com/elements/icon.html |
 
@@ -1261,4 +1761,374 @@ Créé un bouton pour une aide modale avec un texte et une vidéo YouTube
 | texte | <code>Aide</code> | Texte court qui sera affiché comme un titre |
 | label_bouton | <code>Aide - PDF</code> | Titre du bouton (par défaut Aide) |
 | icone | <code>file pdf</code> | Nom de l'icone (par défaut c'est file pdf icon), liste complète sur https://semantic-ui.com/elements/icon.html |
+
+<a name="modal_video"></a>
+
+## modal\_video(id_du_modal, url_video, texte, label_bouton, icone)
+Créé un bouton pour une aide modale avec une vidéo
+
+**Kind**: global function  
+**Auteur**: Sébastien Lozano  
+
+| Param | Default | Description |
+| --- | --- | --- |
+| id_du_modal |  | désigne l'id du modal qui doit être unique |
+| url_video |  |  |
+| texte |  | Texte court qui sera affiché comme un titre |
+| label_bouton | <code>Vidéo</code> | Titre du bouton (par défaut Vidéo) |
+| icone | <code>file video outline</code> | Nom de l'icone (par défaut c'est file video outline icon), liste complète sur https://semantic-ui.com/elements/icon.html |
+
+<a name="modal_image"></a>
+
+## modal\_image(numero_de_l_exercice, url_image, texte, label_bouton, icone)
+**Kind**: global function  
+
+| Param | Type | Default | Description |
+| --- | --- | --- | --- |
+| numero_de_l_exercice | <code>number</code> |  |  |
+| url_image | <code>string</code> |  |  |
+| texte | <code>string</code> |  | = ce qui est écrit sur le bouton à côté de l'icône d'image. |
+| label_bouton | <code>string</code> | <code>&quot;Illustration&quot;</code> | = ce qui est écrit en titre de l'image |
+| icone | <code>string</code> | <code>&quot;image&quot;</code> |  |
+
+<a name="liste_diviseurs"></a>
+
+## liste\_diviseurs(n)
+Renvoie un tableau contenant les diviseurs d'un nombre entier, rangés dans l'ordre croissant
+
+**Kind**: global function  
+**Auteur**: Sébastien Lozano  
+
+| Param | Type |
+| --- | --- |
+| n | <code>integer</code> | 
+
+<a name="tikz_machine_maths"></a>
+
+## tikz\_machine\_maths(nom, etape1, etape2, etape3, x_ligne1, x_ligne2, y_ligne1, y_ligne2)
+Crée une machine mathématique Tikz pour la version LaTeX
+
+**Kind**: global function  
+**Author**: Sébastien Lozano  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| nom | <code>string</code> | nom de la machine en mode maths! |
+| etape1 | <code>string</code> | chaine en mode maths attention aux espaces et accents |
+| etape2 | <code>string</code> | chaine en mode maths attention aux espaces et accents |
+| etape3 | <code>string</code> | chaine en mode maths attention aux espaces et accents |
+| x_ligne1 | <code>string</code> | chaine en mode maths attention aux espaces et accents |
+| x_ligne2 | <code>string</code> | chaine en mode maths attention aux espaces et accents |
+| y_ligne1 | <code>string</code> | chaine en mode maths attention aux espaces et accents |
+| y_ligne2 | <code>string</code> | chaine en mode maths attention aux espaces et accents |
+
+<a name="tikz_machine_diag"></a>
+
+## tikz\_machine\_diag(nom, x_ant, etapes_expressions)
+Crée un diagramme tikz pour une machine maths
+
+**Kind**: global function  
+**Author**: Sébastien Lozano  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| nom | <code>string</code> | nom de la fonction |
+| x_ant | <code>string</code> | nom du nombre de départ |
+| etapes_expressions | <code>array</code> | tableau contenant les etapes et le expressions algébriques attention mode maths pour les chaines |
+
+<a name="katex_Popup"></a>
+
+## katex\_Popup(texte, titrePopup, textePopup)
+Crée un popup html avec un icon info, éventuellement avec du contenu LaTeX
+
+**Kind**: global function  
+**Auteur**: Sébastien Lozano  
+
+| Param | Type |
+| --- | --- |
+| texte | <code>string</code> | 
+| titrePopup | <code>string</code> | 
+| textePopup | <code>string</code> | 
+
+<a name="sansAccent"></a>
+
+## sansAccent(str)
+Ecrit un string sans accents
+
+**Kind**: global function  
+**Author**: Sébastien Lozano 
+source --> http://www.finalclap.com/faq/257-javascript-supprimer-remplacer-accent  
+
+| Param | Type |
+| --- | --- |
+| str | <code>string</code> | 
+
+<a name="katex_Popup2"></a>
+
+## katex\_Popup2(numero, type, titrePopup, texte, textePopup)
+Crée un popup html avec une icône info ou un bouton modal suivant le type donné :0=Latex inline compatible, 1=bouton modal texte long, 2=bouton modal image.
+ATTENTION la variable texte doit exactement correspondre au nom de l'image sans l'extension  et etre au format png
+
+**Kind**: global function  
+**Auteur**: Jean-claude Lhote & Rémi Angot & Sebastien Lozano  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| numero | <code>number</code> |  |
+| type | <code>number</code> |  |
+| titrePopup | <code>string</code> | = Le titre du texte dévoilé par le bouton |
+| texte | <code>string</code> | = Ce qu'il y a sur le bouton qui doit exactement etre le nom de l'image sans l'extension |
+| textePopup | <code>string</code> | = Le texte dévoilé par le bouton ou l'url de l'image. |
+
+<a name="num_alpha"></a>
+
+## num\_alpha(k)
+Crée une liste de questions alphabétique
+
+**Kind**: global function  
+**Auteur**: Sébastien Lozano  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| k | <code>number</code> | valeur numérique |
+
+<a name="SVG_fleche_machine_maths"></a>
+
+## SVG\_fleche\_machine\_maths(groupe, chemin, couleur)
+Crée une flèche orange pour la fonction machine
+
+**Kind**: global function  
+**Auteur**: Sébastien Lozano  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| groupe | <code>object</code> | groupe svg |
+| chemin | <code>string</code> | path pour la ligne |
+| couleur | <code>string</code> | couleur |
+
+<a name="SVG_chemin"></a>
+
+## SVG\_chemin(groupe, chemin, couleur)
+Trace un chemin pour un groupe donné avec une couleur donnée
+
+**Kind**: global function  
+**Auteur**: Sébastien Lozano  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| groupe | <code>object</code> | groupe |
+| chemin | <code>string</code> | path |
+| couleur | <code>string</code> | couleur |
+
+<a name="SVG_machine_diag_3F1_act_mono"></a>
+
+## SVG\_machine\_diag\_3F1\_act\_mono(id_du_div, w, h, nom, x_ant, etapes_expressions)
+Crée un diagramme pour une fonction arithmétique à une étape produit
+
+**Kind**: global function  
+**Auteur**: Sébastien Lozano  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| id_du_div | <code>string</code> | id du div contenant le SVG |
+| w | <code>number</code> | largeur du div du svg |
+| h | <code>numer</code> | hauteur du div du svg |
+| nom | <code>string</code> | nom de la fonction |
+| x_ant | <code>string</code> | antécédent de départ |
+| etapes_expressions | <code>array</code> | tableau contenant les opérations et les expressions algébriques des étapes |
+
+<a name="my_svg_font"></a>
+
+## my\_svg\_font(font, interligne, ancre, f_style, f_weight)
+Fonction pour particulariser une police svg et ses paramètres
+
+**Kind**: global function  
+**Author**: Sébastien Lozano  
+
+| Param | Type |
+| --- | --- |
+| font | <code>string</code> | 
+| interligne | <code>string</code> | 
+| ancre | <code>string</code> | 
+| f_style | <code>string</code> | 
+| f_weight | <code>string</code> | 
+
+<a name="SVG_machine_maths"></a>
+
+## SVG\_machine\_maths(id_du_div, w, h, nom, etape1, etape2, etape3, x_ligne1, x_ligne2, y_ligne1, y_ligne2)
+Fonction pour créer une machine mathématique SVG, une fonction!
+gestion du rendu KaTeX temporaire avec insertion manuelle de balises foreignObject pour les textes
+ATTENTION BUG SVG DONC LES ANIMATIONS SONT FILMEES A PARTIR DE CELLES GENEREES PAR LA FONCTION SVG_machine_maths() SOUS FIREFOX
+DE FACON A AVOIR UN RENDU UNIFORME QUEL QUE SOIT LE NAVIGATEUR ON REND LES ANIMATIONS PAR DES VIDEOS
+ON LAISSE LA PIROUETTE DE DETECTION DU USERAGENT EN COMMENTAIRE EN ATTENDANT DE TROUVER UNE SOLUTION DE RENDU LATEX DANS SVG UNIVERSELLE
+
+**Kind**: global function  
+**Author**: Sébastien Lozano  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| id_du_div | <code>string</code> | id_du_div |
+| w | <code>number</code> | width du svg |
+| h | <code>number</code> | height du svg |
+| nom | <code>string</code> | nom de la fonction |
+| etape1 | <code>string</code> | etape 1 du procédé de calcul |
+| etape2 | <code>string</code> | etape 2 du procédé de calcul |
+| etape3 | <code>string</code> | etape 3 du procédé de calcul |
+| x_ligne1 | <code>string</code> | antécédent ligne1 |
+| x_ligne2 | <code>string</code> | antécédent ligne2 |
+| y_ligne1 | <code>string</code> | image ligne1 |
+| y_ligne2 | <code>string</code> | image ligne2 |
+
+<a name="tex_cadre_par_orange"></a>
+
+## tex\_cadre\_par\_orange(texte)
+crée un cadre orange autour d'un paragraphe
+utilisé notamment dans 3F12 pour entourer les programmes de calcul
+
+**Kind**: global function  
+**Author**: Sébastien Lozano  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| texte | <code>string</code> | paragraphe entouré par le cadre orange rectangulaire |
+
+<a name="SVG_machine_diag_3F12"></a>
+
+## SVG\_machine\_diag\_3F12(id_du_div, w, h, nom, x_ant, etapes_expressions)
+Crée un diagramme pour une fonction arithmétique à deux étapes produit puis somme
+
+**Kind**: global function  
+**Author**: Sébastien Lozano  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| id_du_div | <code>string</code> | id du div contenant le SVG |
+| w | <code>number</code> | largeur du div du svg |
+| h | <code>numer</code> | hauteur du div du svg |
+| nom | <code>string</code> | nom de la fonction |
+| x_ant | <code>string</code> | antécédent de départ |
+| etapes_expressions | <code>array</code> | tableau contenant les opérations et les expressions algébriques des étapes |
+
+<a name="machine_maths_video"></a>
+
+## machine\_maths\_video(url_video)
+affiche une video centrée dans une div
+ATTENTION BUG SVG DONC LES ANIMATIONS SONT FILMEES A PARTIR DE CELLES GENEREES PAR LA FONCTION SVG_machine_maths() SOUS FIREFOX
+DE FACON A AVOIR UN RENDU UNIFORME QUEL QUE SOIT LE NAVIGATEUR ON REND LES ANIMATIONS PAR DES VIDEOS
+ON LAISSE LA PIROUETTE DE DETECTION DU USERAGENT EN COMMENTAIRE EN ATTENDANT DE TROUVER UNE SOLUTION DE RENDU LATEX DANS SVG UNIVERSELLE
+
+**Kind**: global function  
+**Author**: Sébastien Lozano  
+
+| Param | Type |
+| --- | --- |
+| url_video | <code>string</code> | 
+
+<a name="detect_safari_chrome_browser"></a>
+
+## detect\_safari\_chrome\_browser()
+détecte si le navigateur et safari ou chrome et renvoie un booléen
+
+**Kind**: global function  
+**Author**: Sébastien Lozano  
+<a name="liste_nb_premiers_strict_jusqua"></a>
+
+## liste\_nb\_premiers\_strict\_jusqua(borneSup)
+Retourne la liste des nombres premiers inférieurs à N N<300 N exclu
+
+**Kind**: global function  
+**Author**: Sébastien Lozano  
+
+| Param | Type |
+| --- | --- |
+| borneSup | <code>number</code> | 
+
+<a name="crible_eratosthene_n"></a>
+
+## crible\_eratosthene\_n(n)
+Liste les nombres premiers jusque n avec la méthode du crible d'Eratosthene optimisée
+
+**Kind**: global function  
+**Author**: Sébastien Lozano  
+
+| Param | Type |
+| --- | --- |
+| n | <code>number</code> | 
+
+<a name="premiers_entre_bornes"></a>
+
+## premiers\_entre\_bornes(min, max)
+Liste les premiers compris entre min et max au sens large,
+min est inclu
+max est inclu.
+
+**Kind**: global function  
+**Author**: Sébastien Lozano  
+
+| Param | Type |
+| --- | --- |
+| min | <code>number</code> | 
+| max | <code>number</code> | 
+
+<a name="texte_ou_pas"></a>
+
+## texte\_ou\_pas(texte)
+tire à pile ou face pour écrire ou non un texte
+
+**Kind**: global function  
+**Author**: Sébastien Lozano  
+
+| Param | Type |
+| --- | --- |
+| texte | <code>string</code> | 
+
+<a name="tab_C_L"></a>
+
+## tab\_C\_L(tab_entetes_colonnes, tab_entetes_lignes, tab_lignes)
+Crée un tableau avec un nombre de lignes et de colonnes déterminées par la longueur des tableaux des entetes passés en paramètre
+Les contenus sont en mode maths par défaut, il faut donc penser à remplir les tableaux en utilisant éventuellement la commande \\text{}
+
+**Kind**: global function  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| tab_entetes_colonnes | <code>array</code> | contient les entetes des colonnes |
+| tab_entetes_lignes | <code>array</code> | contient les entetes des lignes |
+| tab_lignes | <code>array</code> | contient les elements de chaque ligne |
+
+<a name="d3jsTests"></a>
+
+## d3jsTests(id_du_div)
+Pour les tests de la bibliothèque d3.js
+
+**Kind**: global function  
+**Author**: Sébastien Lozano  
+
+| Param | Type |
+| --- | --- |
+| id_du_div | <code>string</code> | 
+
+<a name="warn_message"></a>
+
+## warn\_message(texte)
+Renvoie un encart sur fond d'alert semantic ui en HTML ou dans un cadre orange coopmaths en LaTeX avec le texte
+
+**Kind**: global function  
+**Author**: Sébastien Lozano  
+
+| Param | Type |
+| --- | --- |
+| texte | <code>string</code> | 
+
+<a name="decomp_fact_prem_array"></a>
+
+## decomp\_fact\_prem\_array(n)
+renvoie un tableau avec la decomposition en facteurs premiers sous forme développée
+
+**Kind**: global function  
+**Author**: Sébastien Lozano  
+
+| Param | Type |
+| --- | --- |
+| n | <code>number</code> | 
 

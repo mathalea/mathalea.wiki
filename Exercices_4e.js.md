@@ -104,6 +104,9 @@
 <li>mais aussi d&#39;utiliser les propriétés du produit de puissance, du quotient de puissances et des puissances de puissances</li>
 </ul>
 </dd>
+<dt><a href="#problemes_grandeurs_composees">problemes_grandeurs_composees()</a></dt>
+<dd><p>problèmes de grandeurs composées</p>
+</dd>
 </dl>
 
 <a name="Exercice_trouver_l_inverse"></a>
@@ -246,3 +249,10 @@ Puissances d'un relatif (2)
 
 **Kind**: global function  
 **Auteur**: Sébastien Lozano  
+<a name="problemes_grandeurs_composees"></a>
+
+## problemes\_grandeurs\_composees()
+problèmes de grandeurs composées
+
+**Kind**: global function  
+**Auteur**: Jean-Claude Lhote  

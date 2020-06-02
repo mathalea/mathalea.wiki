@@ -67,7 +67,7 @@
 <dd><p>Simplifier l&#39;écriture d&#39;une somme de 2 relatifs et calculer</p>
 <p>On peut paramétrer les distances à zéro qui sont par défaut inférieures à 20</p>
 </dd>
-<dt><a href="#Exercice_additions_et_soustraction_de_relatifs">Exercice_additions_et_soustraction_de_relatifs()</a></dt>
+<dt><a href="#Exercice_additions_et_soustraction_de_relatifsV2">Exercice_additions_et_soustraction_de_relatifsV2()</a></dt>
 <dd><p>Effectuer la somme ou la différence de deux nombres relatifs</p>
 <ul>
 <li>On peut paramétrer les distances à zéro qui sont par défaut inférieures à 20</li>
@@ -176,6 +176,26 @@
 </dd>
 <dt><a href="#Placer_points_sur_axe_relatifs">Placer_points_sur_axe_relatifs()</a></dt>
 <dd><p>Placer un point d&#39;abscisse un nombre relatif</p>
+</dd>
+<dt><a href="#reperage_point_du_plan">reperage_point_du_plan()</a></dt>
+<dd><p>Lire les coordonnées d&#39;un point du plan avec une précision allant de l&#39;unité à 0,25.</p>
+</dd>
+<dt><a href="#fonctions_probabilite1">fonctions_probabilite1()</a></dt>
+<dd><p>Calculs de probabilités sur une expérience aléatoire à une épreuve.</p>
+</dd>
+<dt><a href="#Aire_du_parallelogramme">Aire_du_parallelogramme()</a></dt>
+<dd><p>Deux parallélogrammes sont tracés, on connait les 2 côté et une hauteur.</p>
+<p>Il faut calculer leurs aires.</p>
+<p>Pas de version LaTeX</p>
+</dd>
+<dt><a href="#Liste_des_diviseurs_5e">Liste_des_diviseurs_5e()</a></dt>
+<dd><p>5A10 - Division Euclidienne; diviseurs, multiples, critères de divisibilité
+Exercice bilan</p>
+</dd>
+<dt><a href="#Premier_ou_pas_5e">Premier_ou_pas_5e()</a></dt>
+<dd><p>5A11 justifier la non primalité réinvestissement des critères de divisibilité
+Nombres à 3 ou 4 chiffres, un multiple de 2, de 3, de 5, de 7, de 10, sous forme d&#39;un produit de deux nombres premiers inférieurs à 30
+et un nombre premier inferieur à 529</p>
 </dd>
 </dl>
 
@@ -295,16 +315,16 @@ On peut paramétrer les distances à zéro qui sont par défaut inférieures à 
 
 **Kind**: global function  
 **Auteur**: Rémi Angot  
-<a name="Exercice_additions_et_soustraction_de_relatifs"></a>
+<a name="Exercice_additions_et_soustraction_de_relatifsV2"></a>
 
-## Exercice\_additions\_et\_soustraction\_de\_relatifs()
+## Exercice\_additions\_et\_soustraction\_de\_relatifsV2()
 Effectuer la somme ou la différence de deux nombres relatifs
 
 * On peut paramétrer les distances à zéro qui sont par défaut inférieures à 20
 * On peut utiliser des écritures simplifiées (ce qui n'est pas le cas par défaut)
 
 **Kind**: global function  
-**Auteur**: Rémi Angot  
+**Auteur**: Rémi Angot modifications par Jean-Claude Lhote  
 <a name="Exercice_additions_de_5_relatifs"></a>
 
 ## Exercice\_additions\_de\_5\_relatifs()
@@ -453,3 +473,45 @@ Placer un point d'abscisse un nombre relatif
 
 **Kind**: global function  
 **Auteur**: Jean-Claude Lhote et Rémi Angot  
+<a name="reperage_point_du_plan"></a>
+
+## reperage\_point\_du\_plan()
+Lire les coordonnées d'un point du plan avec une précision allant de l'unité à 0,25.
+
+**Kind**: global function  
+**Auteur**: Jean-Claude Lhote  
+<a name="fonctions_probabilite1"></a>
+
+## fonctions\_probabilite1()
+Calculs de probabilités sur une expérience aléatoire à une épreuve.
+
+**Kind**: global function  
+**Auteur**: Jean-Claude Lhote  
+<a name="Aire_du_parallelogramme"></a>
+
+## Aire\_du\_parallelogramme()
+Deux parallélogrammes sont tracés, on connait les 2 côté et une hauteur.
+
+Il faut calculer leurs aires.
+
+Pas de version LaTeX
+
+**Kind**: global function  
+**Auteur**: Rémi Angot  
+<a name="Liste_des_diviseurs_5e"></a>
+
+## Liste\_des\_diviseurs\_5e()
+5A10 - Division Euclidienne; diviseurs, multiples, critères de divisibilité
+Exercice bilan
+
+**Kind**: global function  
+**Author**: Sébastien Lozano  
+<a name="Premier_ou_pas_5e"></a>
+
+## Premier\_ou\_pas\_5e()
+5A11 justifier la non primalité réinvestissement des critères de divisibilité
+Nombres à 3 ou 4 chiffres, un multiple de 2, de 3, de 5, de 7, de 10, sous forme d'un produit de deux nombres premiers inférieurs à 30
+et un nombre premier inferieur à 529
+
+**Kind**: global function  
+**Author**: Sébastien Lozano  
