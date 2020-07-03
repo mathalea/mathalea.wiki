@@ -38,6 +38,12 @@
 <li>3 : Calcul avec nombres relatifs</li>
 </ul>
 </dd>
+<dt><a href="#Oppose_expression">Oppose_expression()</a></dt>
+<dd><p>Donner l&#39;opposé d&#39;une expression.</p>
+</dd>
+<dt><a href="#Parentheses_precedes_de_moins_ou_plus">Parentheses_precedes_de_moins_ou_plus()</a></dt>
+<dd><p>Développer et réduire des expressions avec des parenthèses précédées d&#39;un signe + ou -</p>
+</dd>
 <dt><a href="#Exercice_developper">Exercice_developper()</a></dt>
 <dd><p>Développer en utilisant la distributivité simple</p>
 <ul>
@@ -154,6 +160,20 @@ Calcul du quotient de deux fractions. Paramétrages possibles :
 
 **Kind**: global function  
 **Auteur**: Jean-Claude Lhote  
+<a name="Oppose_expression"></a>
+
+## Oppose\_expression()
+Donner l'opposé d'une expression.
+
+**Kind**: global function  
+**Auteur**: Rémi Angot  
+<a name="Parentheses_precedes_de_moins_ou_plus"></a>
+
+## Parentheses\_precedes\_de\_moins\_ou\_plus()
+Développer et réduire des expressions avec des parenthèses précédées d'un signe + ou -
+
+**Kind**: global function  
+**Auteur**: Rémi Angot  
 <a name="Exercice_developper"></a>
 
 ## Exercice\_developper()

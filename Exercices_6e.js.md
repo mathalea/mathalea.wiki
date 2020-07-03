@@ -58,6 +58,10 @@ Paramétrage possible : </p>
 <li>4 : mélange des 3 types précédents</li>
 </ul>
 </dd>
+<dt><a href="#Tables_additions_soustractions">Tables_additions_soustractions()</a></dt>
+<dd><p>Additions et/ou soustractions classique et/ou à trou.</p>
+<p>Par défaut c&#39;est un mélange d&#39;additions, soustractions avec et sans trou avec des nombres jusqu&#39;à 20.</p>
+</dd>
 <dt><a href="#Tables_de_multiplications">Tables_de_multiplications()</a></dt>
 <dd><p>Tables de multiplications classiques, à trou ou un mélange des deux.</p>
 <p>Par défaut ce sont les tables de 2 à 9 mais on peut choisir les tables que l&#39;on veut</p>
@@ -531,6 +535,15 @@ Paramétrage possible :
 * 2 : calculer l'heure de début
 * 3 : calculer l'heure de fin
 * 4 : mélange des 3 types précédents
+
+**Kind**: global function  
+**Auteur**: Rémi Angot  
+<a name="Tables_additions_soustractions"></a>
+
+## Tables\_additions\_soustractions()
+Additions et/ou soustractions classique et/ou à trou.
+
+Par défaut c'est un mélange d'additions, soustractions avec et sans trou avec des nombres jusqu'à 20.
 
 **Kind**: global function  
 **Auteur**: Rémi Angot  

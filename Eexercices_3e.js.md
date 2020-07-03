@@ -4,7 +4,7 @@
 <dt><a href="#fonctions_probabilite2">fonctions_probabilite2()</a></dt>
 <dd><p>Calculs de probabilités sur une expérience aléatoire à deux épreuves</p>
 </dd>
-<dt><a href="#fonctions_affines">fonctions_affines()</a></dt>
+<dt><a href="#Lecture_expression_fonctions_affines">Lecture_expression_fonctions_affines()</a></dt>
 <dd><p>Trace 5 droites et demande l&#39;expression de la fonction affine ou linéaire correspondante</p>
 </dd>
 <dt><a href="#Image_fonction_algebrique">Image_fonction_algebrique()</a></dt>
@@ -16,6 +16,15 @@
 <li>Niveau 4 : (ax+b)(cx+d)</li>
 <li>Niveau 5 : Mélange</li>
 </ul>
+</dd>
+<dt><a href="#Reduction_si_possible">Reduction_si_possible()</a></dt>
+<dd><p>Réduire des expressions lorsque c&#39;est possible</p>
+</dd>
+<dt><a href="#Distributivite_simple_double_reduction">Distributivite_simple_double_reduction()</a></dt>
+<dd><p>Utiliser la simple ou la double distributivité et réduire l&#39;expression</p>
+</dd>
+<dt><a href="#Factoriser_par_nombre_ou_x">Factoriser_par_nombre_ou_x()</a></dt>
+<dd><p>Utiliser la simple ou la double distributivité et réduire l&#39;expression</p>
 </dd>
 <dt><a href="#Tableau_de_valeurs">Tableau_de_valeurs()</a></dt>
 <dd><p>Déterminer l&#39;image d&#39;un nombre par une fonction d&#39;après sa forme algébrique</p>
@@ -37,7 +46,18 @@
 <dd></dd>
 <dt><a href="#Factoriser_Identites_remarquables2">Factoriser_Identites_remarquables2()</a></dt>
 <dd></dd>
+<dt><a href="#Exercice_equation1_2">Exercice_equation1_2()</a></dt>
+<dd><p>Équation du premier degré</p>
+<ul>
+<li>Type 1 : ax+b=cx+d</li>
+<li>Type 2 : k(ax+b)=cx+d</li>
+<li>Type 3 : k-(ax+b)=cx+d</li>
+<li>Tous les types</li>
+</ul>
+</dd>
 <dt><a href="#Resoudre_une_equation_produit_nul">Resoudre_une_equation_produit_nul()</a></dt>
+<dd></dd>
+<dt><a href="#Resoudre_une_equation_x2_egal_A">Resoudre_une_equation_x2_egal_A()</a></dt>
 <dd></dd>
 <dt><a href="#fonction_notion_vocabulaire">fonction_notion_vocabulaire()</a></dt>
 <dd><p>3F1-act - Notion de fonction - vocabulaire
@@ -87,12 +107,37 @@ type 3 : un gros premiers au delà de 1000 et inférieur à 2 000</p>
 <dt><a href="#Fractions_irreductibles">Fractions_irreductibles()</a></dt>
 <dd><p>3A12 - Fractions irreductibles</p>
 </dd>
-<dt><a href="#PGCD_PPCM_Engrenages">PGCD_PPCM_Engrenages()</a></dt>
-<dd><p>3A13 - PGCD_PPCM_Engrenages</p>
+<dt><a href="#PPCM_Engrenages">PPCM_Engrenages()</a></dt>
+<dd><p>3A13 - PPCM_Engrenages
+les deux on besoin de la def partielle serie : stlX
+pb dans la sortie LaTeX, revoir comment user de la fonction katex_Popup2() pour affichage d&#39;une note hors texte!</p>
 </dd>
-<dt><a href="#Image_antecedent_graphique">Image_antecedent_graphique()</a></dt>
-<dd><p>Un graphique étant tracé, déterminer l&#39;image ou l&#39;antécédents de nombres donnés.</p>
-<p>Pas de version LaTeX</p>
+<dt><a href="#Image_graphique">Image_graphique()</a></dt>
+<dd><p>Un graphique étant tracé, déterminer l&#39;image de nombres donnés.
+La fonction est un polynome de degré 1, 2 ou 3 et les nombres des questions ne sont que des entiers.</p>
+</dd>
+<dt><a href="#Antecedent_graphique">Antecedent_graphique()</a></dt>
+<dd><p>Un graphique étant tracé, déterminer les antécédents de nombres donnés.
+La fonction est un polynome de degré 1, 2 ou 3 et les nombres des questions ne sont que des entiers.</p>
+</dd>
+<dt><a href="#Agrandissement_reduction">Agrandissement_reduction()</a></dt>
+<dd><p>Problèmes calculs d&#39;aire et de volumes utilisant l&#39;effet d&#39;une réduction sur les aires et les volumes</p>
+</dd>
+<dt><a href="#Passer_d_une_base_a_l_autre">Passer_d_une_base_a_l_autre()</a></dt>
+<dd><p>Passer d&#39;une écriture en base 10 à l&#39;écriture dans une autre base ou inversement</p>
+<ul>
+<li>Convertir en base 10</li>
+<li>Convertir vers une base entre 2 et 7</li>
+<li>Trouver le plus grand nombre à 3 ou 4 chiffres d&#39;une base ainsi que son successeur et le convertir en base 10 ou le plus petit et son prédecesseur</li>
+</ul>
+</dd>
+<dt><a href="#Passer_de_la_base_12_ou_16_a_la_10">Passer_de_la_base_12_ou_16_a_la_10()</a></dt>
+<dd><p>Passer d&#39;une écriture en base 10 à l&#39;écriture dans une autre base ou inversement</p>
+<ul>
+<li>Convertir en base 10</li>
+<li>Convertir vers une base entre 2 et 7</li>
+<li>Trouver le plus grand nombre à 3 ou 4 chiffres d&#39;une base ainsi que son successeur et le convertir en base 10 ou le plus petit et son prédecesseur</li>
+</ul>
 </dd>
 </dl>
 
@@ -103,9 +148,9 @@ Calculs de probabilités sur une expérience aléatoire à deux épreuves
 
 **Kind**: global function  
 **Auteur**: Jean-Claude Lhote  
-<a name="fonctions_affines"></a>
+<a name="Lecture_expression_fonctions_affines"></a>
 
-## fonctions\_affines()
+## Lecture\_expression\_fonctions\_affines()
 Trace 5 droites et demande l'expression de la fonction affine ou linéaire correspondante
 
 **Kind**: global function  
@@ -114,6 +159,27 @@ Trace 5 droites et demande l'expression de la fonction affine ou linéaire corre
 
 ## Image\_fonction\_algebrique()
 Déterminer l'image d'un nombre par une fonction d'après sa forme algébrique* Niveau 1 : Fonctions affines* Niveau 2 : Polynôme du second degré* Niveau 3 : Quotients de fonctions affines* Niveau 4 : (ax+b)(cx+d)* Niveau 5 : Mélange
+
+**Kind**: global function  
+**Auteur**: Rémi Angot  
+<a name="Reduction_si_possible"></a>
+
+## Reduction\_si\_possible()
+Réduire des expressions lorsque c'est possible
+
+**Kind**: global function  
+**Auteur**: Rémi Angot  
+<a name="Distributivite_simple_double_reduction"></a>
+
+## Distributivite\_simple\_double\_reduction()
+Utiliser la simple ou la double distributivité et réduire l'expression
+
+**Kind**: global function  
+**Auteur**: Rémi Angot  
+<a name="Factoriser_par_nombre_ou_x"></a>
+
+## Factoriser\_par\_nombre\_ou\_x()
+Utiliser la simple ou la double distributivité et réduire l'expression
 
 **Kind**: global function  
 **Auteur**: Rémi Angot  
@@ -149,9 +215,21 @@ Déterminer l'image d'un nombre par une fonction d'après sa forme algébrique
 ## Factoriser\_Identites\_remarquables2()
 **Kind**: global function  
 **Auteur**: Jean-Claude Lhote  
+<a name="Exercice_equation1_2"></a>
+
+## Exercice\_equation1\_2()
+Équation du premier degré* Type 1 : ax+b=cx+d* Type 2 : k(ax+b)=cx+d* Type 3 : k-(ax+b)=cx+d* Tous les types
+
+**Kind**: global function  
+**Auteur**: Rémi Angot  
 <a name="Resoudre_une_equation_produit_nul"></a>
 
 ## Resoudre\_une\_equation\_produit\_nul()
+**Kind**: global function  
+**Auteur**: Jean-Claude LhoteTout est dans le nom de la fonction.  
+<a name="Resoudre_une_equation_x2_egal_A"></a>
+
+## Resoudre\_une\_equation\_x2\_egal\_A()
 **Kind**: global function  
 **Auteur**: Jean-Claude Lhote  
 <a name="fonction_notion_vocabulaire"></a>
@@ -222,17 +300,45 @@ Déterminer l'image d'un nombre par une fonction d'après sa forme algébrique
 
 **Kind**: global function  
 **Author**: Sébastien Lozano  
-<a name="PGCD_PPCM_Engrenages"></a>
+<a name="PPCM_Engrenages"></a>
 
-## PGCD\_PPCM\_Engrenages()
-3A13 - PGCD_PPCM_Engrenages
+## PPCM\_Engrenages()
+3A13 - PPCM_Engrenagesles deux on besoin de la def partielle serie : stlXpb dans la sortie LaTeX, revoir comment user de la fonction katex_Popup2() pour affichage d'une note hors texte!
 
 **Kind**: global function  
 **Author**: Sébastien Lozano  
-<a name="Image_antecedent_graphique"></a>
+<a name="Image_graphique"></a>
 
-## Image\_antecedent\_graphique()
-Un graphique étant tracé, déterminer l'image ou l'antécédents de nombres donnés.Pas de version LaTeX
+## Image\_graphique()
+Un graphique étant tracé, déterminer l'image de nombres donnés.La fonction est un polynome de degré 1, 2 ou 3 et les nombres des questions ne sont que des entiers.
+
+**Kind**: global function  
+**Auteur**: Rémi Angot  
+<a name="Antecedent_graphique"></a>
+
+## Antecedent\_graphique()
+Un graphique étant tracé, déterminer les antécédents de nombres donnés.La fonction est un polynome de degré 1, 2 ou 3 et les nombres des questions ne sont que des entiers.
+
+**Kind**: global function  
+**Auteur**: Rémi Angot  
+<a name="Agrandissement_reduction"></a>
+
+## Agrandissement\_reduction()
+Problèmes calculs d'aire et de volumes utilisant l'effet d'une réduction sur les aires et les volumes
+
+**Kind**: global function  
+**Auteur**: Jean-Claude Lhote  
+<a name="Passer_d_une_base_a_l_autre"></a>
+
+## Passer\_d\_une\_base\_a\_l\_autre()
+Passer d'une écriture en base 10 à l'écriture dans une autre base ou inversement* Convertir en base 10* Convertir vers une base entre 2 et 7* Trouver le plus grand nombre à 3 ou 4 chiffres d'une base ainsi que son successeur et le convertir en base 10 ou le plus petit et son prédecesseur
+
+**Kind**: global function  
+**Auteur**: Rémi Angot  
+<a name="Passer_de_la_base_12_ou_16_a_la_10"></a>
+
+## Passer\_de\_la\_base\_12\_ou\_16\_a\_la\_10()
+Passer d'une écriture en base 10 à l'écriture dans une autre base ou inversement* Convertir en base 10* Convertir vers une base entre 2 et 7* Trouver le plus grand nombre à 3 ou 4 chiffres d'une base ainsi que son successeur et le convertir en base 10 ou le plus petit et son prédecesseur
 
 **Kind**: global function  
 **Auteur**: Rémi Angot  

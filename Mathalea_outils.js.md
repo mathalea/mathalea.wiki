@@ -52,6 +52,9 @@ Si le nombre de couples possibles est inférieur à nombre_de_couples_min alors
 <dt><a href="#rien_si_1">rien_si_1()</a></dt>
 <dd><p>N&#39;écrit pas un nombre s&#39;il est égal à 1</p>
 </dd>
+<dt><a href="#exposant">exposant()</a></dt>
+<dd><p>Gère l&#39;écriture de l&#39;exposant en mode text</p>
+</dd>
 <dt><a href="#ecriture_nombre_relatif">ecriture_nombre_relatif()</a></dt>
 <dd><p>Ajoute les parenthèses et le signe</p>
 </dd>
@@ -70,6 +73,11 @@ Si le nombre de couples possibles est inférieur à nombre_de_couples_min alors
 <dt><a href="#ecriture_parenthese_si_moins">ecriture_parenthese_si_moins()</a></dt>
 <dd><p>Ajoute des parenthèses si une expression commence par un moins</p>
 </dd>
+<dt><a href="#valeur_base">valeur_base()</a></dt>
+<dd><p>Renvoie la valeur du chiffre (8-&gt;8, A-&gt;10, B-&gt;11...)</p>
+</dd>
+<dt><a href="#produit_matrice_vecteur_3x3">produit_matrice_vecteur_3x3(matrice, vecteur)</a></dt>
+<dd></dd>
 <dt><a href="#signe">signe()</a></dt>
 <dd><p>Retourne le signe d&#39;un nombre</p>
 </dd>
@@ -222,6 +230,9 @@ Le 2e argument facultatif permet de préciser l&#39;arrondi souhaité</p>
 <dt><a href="#tex_nombre">tex_nombre()</a></dt>
 <dd><p>Renvoit un nombre dans le format français (séparateur de classes)</p>
 </dd>
+<dt><a href="#sp">sp()</a></dt>
+<dd><p>Renvoie un espace insécable pour le mode texte suivant la sorite html ou Latex.</p>
+</dd>
 <dt><a href="#nombre_avec_espace">nombre_avec_espace()</a></dt>
 <dd><p>Renvoit un nombre dans le format français (séparateur de classes)
 Fonctionne sans le mode maths contrairement à tex_nombre()</p>
@@ -267,6 +278,9 @@ Fonctionne sans le mode maths contrairement à tex_nombre()</p>
 </dd>
 <dt><a href="#tex_fraction">tex_fraction()</a></dt>
 <dd><p>Retourne le code LaTeX d&#39;une fraction a/b</p>
+</dd>
+<dt><a href="#printlatex">printlatex()</a></dt>
+<dd><p>Utilise printlatex et quote de Algebrite</p>
 </dd>
 <dt><a href="#tex_texte">tex_texte()</a></dt>
 <dd><p>Écrit du texte en mode mathématiques</p>
@@ -466,10 +480,22 @@ Les contenus sont en mode maths par défaut, il faut donc penser à remplir les 
 <dd><p>Pour les tests de la bibliothèque d3.js</p>
 </dd>
 <dt><a href="#warn_message">warn_message(texte)</a></dt>
-<dd><p>Renvoie un encart sur fond d&#39;alert semantic ui en HTML ou dans un cadre orange coopmaths en LaTeX avec le texte</p>
+<dd><p>Renvoie un encart sur fond d&#39;alert semantic ui en HTML ou dans un cadre bclogo en LaTeX avec le texte</p>
+</dd>
+<dt><a href="#lampe_message">lampe_message(texte)</a></dt>
+<dd><p>Renvoie un encart sur fond d&#39;alert semantic ui en HTML ou dans un cadre bclogo en LaTeX avec le texte + icone lampe</p>
+</dd>
+<dt><a href="#SVG_engrenages">SVG_engrenages(id_du_div, w, h)</a></dt>
+<dd><p>Renvoie deux engrenages en HTML pour le moment</p>
 </dd>
 <dt><a href="#decomp_fact_prem_array">decomp_fact_prem_array(n)</a></dt>
 <dd><p>renvoie un tableau avec la decomposition en facteurs premiers sous forme développée</p>
+</dd>
+<dt><a href="#intro_LaTeX">intro_LaTeX(Le)</a></dt>
+<dd><p>Renvoie un texte avec le préambule d&#39;un fichier LaTeX</p>
+</dd>
+<dt><a href="#intro_LaTeX_coop">intro_LaTeX_coop()</a></dt>
+<dd><p>Renvoie un texte avec le préambule d&#39;un fichier LaTeX avec le style CoopMaths</p>
 </dd>
 </dl>
 
@@ -651,6 +677,17 @@ N'écrit pas un nombre s'il est égal à 1
 //rien_si_1(1)+'x' -> x
 //rien_si_1(-1)+'x' -> -x
 ```
+<a name="exposant"></a>
+
+## exposant()
+Gère l'écriture de l'exposant en mode text
+
+**Kind**: global function  
+**Auteur**: Rémi Angot  
+**Example**  
+```js
+// 'dm'+exposant(3)
+```
 <a name="ecriture_nombre_relatif"></a>
 
 ## ecriture\_nombre\_relatif()
@@ -717,6 +754,23 @@ Ajoute des parenthèses si une expression commence par un moins
 ```js
 // (-3x)
 ```
+<a name="valeur_base"></a>
+
+## valeur\_base()
+Renvoie la valeur du chiffre (8->8, A->10, B->11...)
+
+**Kind**: global function  
+**Auteur**: Rémi Angot  
+<a name="produit_matrice_vecteur_3x3"></a>
+
+## produit\_matrice\_vecteur\_3x3(matrice, vecteur)
+**Kind**: global function  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| matrice | <code>array</code> | M tableau 3x3 nombres |
+| vecteur | <code>array</code> | A tableau 3 nombres Fonction pouvant être utilisée en 2d avec des coordonnées homogènes elle retourne le vecteur [x,y,z] résultat de M.A |
+
 <a name="signe"></a>
 
 ## signe()
@@ -1123,6 +1177,13 @@ Renvoit un nombre dans le format français (séparateur de classes)
 
 **Kind**: global function  
 **Auteur**: Rémi Angot  
+<a name="sp"></a>
+
+## sp()
+Renvoie un espace insécable pour le mode texte suivant la sorite html ou Latex.
+
+**Kind**: global function  
+**Auteur**: Jean-Claude Lhote  
 <a name="nombre_avec_espace"></a>
 
 ## nombre\_avec\_espace()
@@ -1244,6 +1305,13 @@ Retourne la liste des diviseurs d'un entier
 
 ## tex\_fraction()
 Retourne le code LaTeX d'une fraction a/b
+
+**Kind**: global function  
+**Auteur**: Rémi Angot  
+<a name="printlatex"></a>
+
+## printlatex()
+Utilise printlatex et quote de Algebrite
 
 **Kind**: global function  
 **Auteur**: Rémi Angot  
@@ -2111,7 +2179,7 @@ Pour les tests de la bibliothèque d3.js
 <a name="warn_message"></a>
 
 ## warn\_message(texte)
-Renvoie un encart sur fond d'alert semantic ui en HTML ou dans un cadre orange coopmaths en LaTeX avec le texte
+Renvoie un encart sur fond d'alert semantic ui en HTML ou dans un cadre bclogo en LaTeX avec le texte
 
 **Kind**: global function  
 **Author**: Sébastien Lozano  
@@ -2119,6 +2187,32 @@ Renvoie un encart sur fond d'alert semantic ui en HTML ou dans un cadre orange c
 | Param | Type |
 | --- | --- |
 | texte | <code>string</code> | 
+
+<a name="lampe_message"></a>
+
+## lampe\_message(texte)
+Renvoie un encart sur fond d'alert semantic ui en HTML ou dans un cadre bclogo en LaTeX avec le texte + icone lampe
+
+**Kind**: global function  
+**Author**: Sébastien Lozano  
+
+| Param | Type |
+| --- | --- |
+| texte | <code>string</code> | 
+
+<a name="SVG_engrenages"></a>
+
+## SVG\_engrenages(id_du_div, w, h)
+Renvoie deux engrenages en HTML pour le moment
+
+**Kind**: global function  
+**Author**: Sébastien Lozano  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| id_du_div | <code>string</code> | id unique pour éviter les doublons, généré dans l'exo; à revoir? |
+| w | <code>number</code> | largeur du conteneur |
+| h | <code>number</code> | hauteur du conteneur |
 
 <a name="decomp_fact_prem_array"></a>
 
@@ -2132,3 +2226,22 @@ renvoie un tableau avec la decomposition en facteurs premiers sous forme dévelo
 | --- | --- |
 | n | <code>number</code> | 
 
+<a name="intro_LaTeX"></a>
+
+## intro\_LaTeX(Le)
+Renvoie un texte avec le préambule d'un fichier LaTeX
+
+**Kind**: global function  
+**Author**: Rémi Angot  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| Le | <code>string</code> | titre de l'entête |
+
+<a name="intro_LaTeX_coop"></a>
+
+## intro\_LaTeX\_coop()
+Renvoie un texte avec le préambule d'un fichier LaTeX avec le style CoopMaths
+
+**Kind**: global function  
+**Author**: Rémi Angot  
