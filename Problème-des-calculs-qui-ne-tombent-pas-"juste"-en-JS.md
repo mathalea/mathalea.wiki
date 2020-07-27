@@ -15,7 +15,7 @@ c'est embêtant... encore plus embêtant si le résultat sert dans un test :
 Le premier est l'utilisation d''algebrite.org' et son API algebrite pour les calculs (il fait moins d'erreurs et en général arrondi correctement les entiers).
 
 Au lieu de saisir resultat= expression on va saisir resultat=calcul(expression) et confier ainsi le calcul de l'expression à algebrite.
-exemple : resultat=calcul(1/(a^2+b^2)*a^2) si le résultat doit être entier (il y a peu de chance pour cela ici) alors il le sera !
+exemple : resultat=calcul(1/(a*a+b*b)*a*a) si le résultat doit être entier (il y a peu de chance pour cela ici) alors il le sera !
 
 Le deuxième est d'utiliser des fonctions maisons :
 
