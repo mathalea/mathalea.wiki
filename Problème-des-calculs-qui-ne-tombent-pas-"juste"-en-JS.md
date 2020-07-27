@@ -6,7 +6,9 @@ Dans des séquences de calcul sur des entiers, javascript (comme à peu près to
 
 Cela n'a pas grande importance dans les calculs, mais à l'affichage, on a souvent des surprises comme :
 3 x ( 1/3) = 0.999999999987 ou encore 8/4=2.00000000001 !
+
 c'est embêtant... encore plus embêtant si le résultat sert dans un test :
+
 (monresultat==1) donnera false avec monresultat=3 x (1/3) !
 
 # Pour contourner le problème nous avons mis en place des paliatifs :
