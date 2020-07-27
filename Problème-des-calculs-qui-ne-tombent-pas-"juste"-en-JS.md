@@ -11,10 +11,14 @@ c'est embêtant... encore plus embêtant si le résultat sert dans un test :
 
 # Pour contourner le problème nous avons mis en place des paliatifs :
 Le premier est l'utilisation d''algebrite.org' et son API algebrite pour les calculs (il fait moins d'erreurs et en général arrondi correctement les entiers).
+
 Au lieu de saisir resultat= expression on va saisir resultat=calcul(expression) et confier ainsi le calcul de l'expression à algebrite.
 exemple : resultat=calcul(1/(a**2+b**2)*a**2) si le résultat doit être entier (il y a peu de chance pour cela ici) alors il le sera !
 
 Le deuxième est d'utiliser des fonctions maisons :
+
 egal(a,b,tolerance) ou egal(a,b) retournera true si a=b (à plus ou moins la valeur de tolérance qui par défaut est 0.000001).
+
 superieur(a,b) inferieur(a,b) superieurouegal(a,b) inferieurouegal(a,b) estentier(a) fonctionnent sur le même principe et accepte un paramètre supplémentaire de tolérance (par défaut 0.000001).
+
 exemple : on n'utilise pas if (a/b<1) ... mais if(inferieur(a/b,1)) ... ça évite qu'avec un a/b=0.99999999999987 qui en fait devrait être 1 on ait une réponse affirmative.
