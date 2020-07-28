@@ -27,3 +27,10 @@ superieur(a,b) inferieur(a,b) superieurouegal(a,b) inferieurouegal(a,b) estentie
 
 exemple : on n'utilise pas if (a/b<1) ... mais if(inferieur(a/b,1)) ... ça évite qu'avec un a/b=0.99999999999987 qui en fait devrait être 1 on ait une réponse affirmative.
 
+***
+Problème de typage des paramètres
+Dans certains exercices MathAlea, il est possible de modifier certains paramètres comme le niveau de difficulté, le maximum du choix d'un nombre ...
+
+Dans le script, cela passe par des fonctions besoin_formulaire_numerique() qui renseigne la variable sup de l'exercice.
+Même si le paramètre initial this.sup est une valeur numérique (en général un entier), celui qui est retourné par la fonction besoin_formulaire_numerique() est de type String.
+Dans une instruction comme if (this.sup==2) ... il n'y a pas de problème car l'égalité est élargie du point de vue du type : "2" ou 2 seront acceptés.
