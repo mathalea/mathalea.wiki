@@ -34,3 +34,14 @@ Dans certains exercices MathAlea, il est possible de modifier certains paramètr
 Dans le script, cela passe par des fonctions besoin_formulaire_numerique() qui renseigne la variable sup de l'exercice.
 Même si le paramètre initial this.sup est une valeur numérique (en général un entier), celui qui est retourné par la fonction besoin_formulaire_numerique() est de type String.
 Dans une instruction comme if (this.sup==2) ... il n'y a pas de problème car l'égalité est élargie du point de vue du type : "2" ou 2 seront acceptés.
+Par contre dans le cas suivant :
+'switch (this.sup) {
+case 1 : ...
+case 2 : ...
+}'
+Cela ne fonctionnera pas avec la valeur "2" retournée par le formulaire.!
+Pour éviter ceci, on utilisera :
+'switch (parseInt(this.sup)) {
+case 1 : ...
+case 2 : ...
+}'
