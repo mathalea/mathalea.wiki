@@ -33,7 +33,7 @@ Pour l'affichage (html et Latex) nous utilisons les fonctions maison : `tex_nomb
 
 La première affiche un nombre avec la virgule comme séparateur décimal et regroupe les chiffres de la partie entière par tranche de trois chiffres.
 
-LA deuxième fait exactement la même chose mais fait appel à calcul() pour évaluer l'espression.
+La deuxième fait exactement la même chose mais fait appel à calcul() pour évaluer l'espression.
 
 ***
 ### Problème de typage des paramètres
