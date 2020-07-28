@@ -22,11 +22,12 @@ exemple : `resultat=calcul(1/( a**2 + b**2 )*a**2)` si le résultat doit être e
 
 Le deuxième est d'utiliser des fonctions maisons :
 
-egal(a,b,tolerance) ou egal(a,b) retournera true si a=b (à plus ou moins la valeur de tolérance qui par défaut est 0.000001).
+`egal(a,b,tolerance)` ou `egal(a,b)` retournera true si a=b (à plus ou moins la valeur de tolérance qui par défaut est 0.000001).
 
-superieur(a,b) inferieur(a,b) superieurouegal(a,b) inferieurouegal(a,b) estentier(a) fonctionnent sur le même principe et accepte un paramètre supplémentaire de tolérance (par défaut 0.000001).
+`superieur(a,b) inferieur(a,b) superieurouegal(a,b) inferieurouegal(a,b) estentier(a)`
+fonctionnent sur le même principe et accepte un paramètre supplémentaire de tolérance (par défaut 0.000001).
 
-exemple : on n'utilise pas if (a/b<1) ... mais if(inferieur(a/b,1)) ... ça évite qu'avec un a/b=0.99999999999987 qui en fait devrait être 1 on ait une réponse affirmative.
+exemple : on n'utilise pas `if (a/b<1) `... mais `if(inferieur(a/b,1))` ... ça évite qu'avec un `a/b=0.99999999999987` qui en fait devrait être 1 on ait une réponse affirmative.
 
 ***
 ### Problème de typage des paramètres
