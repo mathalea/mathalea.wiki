@@ -115,11 +115,14 @@
 </ul>
 </dd>
 <dt><a href="#Calculer_des_frequences">Calculer_des_frequences()</a></dt>
-<dd></dd>
+<dd><p>Calculs de fréquences dans des séries statistiques</p>
+</dd>
 <dt><a href="#Calculer_des_moyennes">Calculer_des_moyennes()</a></dt>
-<dd></dd>
+<dd><p>Calcul de moyennes de série statistiques</p>
+</dd>
 <dt><a href="#Calculer_des_etendues">Calculer_des_etendues()</a></dt>
-<dd></dd>
+<dd><p>Calculer des étendues de séries statistiques</p>
+</dd>
 <dt><a href="#Variation_en_pourcentages">Variation_en_pourcentages()</a></dt>
 <dd><p>Calculer +/- 20, 30, 40 ou 60 %</p>
 </dd>
@@ -194,8 +197,52 @@ Exercice bilan</p>
 </dd>
 <dt><a href="#Premier_ou_pas_5e">Premier_ou_pas_5e()</a></dt>
 <dd><p>5A11 justifier la non primalité réinvestissement des critères de divisibilité
-Nombres à 3 ou 4 chiffres, un multiple de 2, de 3, de 5, de 7, de 10, sous forme d&#39;un produit de deux nombres premiers inférieurs à 30
+Nombres à 3 ou 4 chiffres, un multiple de 2, de 3, de 5, de 7, de 9, de 10, sous forme d&#39;un produit de deux nombres premiers inférieurs à 30
 et un nombre premier inferieur à 529</p>
+</dd>
+<dt><a href="#Pavages_et_transformations">Pavages_et_transformations()</a></dt>
+<dd><p>Trouver l&#39;image d&#39;une figure par une symétrie centrale dans un pavage (7 motifs différents)</p>
+</dd>
+<dt><a href="#Ecrire_une_expression_mathador">Ecrire_une_expression_mathador()</a></dt>
+<dd><p>Transformer un programme de calcul avec les 4 opérations dans un ordre aléatoire en un seul calcul.</p>
+</dd>
+<dt><a href="#Traduire_une_phrase_par_une_expression">Traduire_une_phrase_par_une_expression()</a></dt>
+<dd></dd>
+<dt><a href="#Traduire_une_phrase_par_une_expression_litterale">Traduire_une_phrase_par_une_expression_litterale()</a></dt>
+<dd></dd>
+<dt><a href="#Traduire_une_expression_par_une_phrase">Traduire_une_expression_par_une_phrase()</a></dt>
+<dd></dd>
+<dt><a href="#Traduire_une_expression_litterale_par_une_phrase">Traduire_une_expression_litterale_par_une_phrase()</a></dt>
+<dd></dd>
+<dt><a href="#Traduire_une_phrase_par_une_expression_et_calculer">Traduire_une_phrase_par_une_expression_et_calculer()</a></dt>
+<dd></dd>
+<dt><a href="#Traduire_une_phrase_par_une_expression_litterale_et_calculer">Traduire_une_phrase_par_une_expression_litterale_et_calculer()</a></dt>
+<dd></dd>
+<dt><a href="#Calculer_une_expression_numerique">Calculer_une_expression_numerique()</a></dt>
+<dd></dd>
+<dt><a href="#Calculer_une_expression_litterale">Calculer_une_expression_litterale()</a></dt>
+<dd></dd>
+<dt><a href="#Ecrire_une_expression_numerique">Ecrire_une_expression_numerique()</a></dt>
+<dd><p>Fonction noyau pour les 7 fonctions précédentes qui utilisent les mêmes variables et la fonction Choisir_expression_numerique</p>
+</dd>
+<dt><a href="#Choisir_expression_numerique">Choisir_expression_numerique(nb_operations, decimal)</a></dt>
+<dd><p>Chosis aléatoirement une expressions numérique parmi de nombreuses variantes.</p>
+</dd>
+<dt><a href="#Constructibilite_des_triangles">Constructibilite_des_triangles()</a></dt>
+<dd><p>Constructibilité des triangles
+Préciser ici les numéros des exos 
+5G2 exercice parent il faudra supprimmer la version beta5G2 de la liste des choix du fichier mathalea_exercices.js
+5G21-1
+5G31-1
+beta5G2,beta5G21-1,beta5G31-1</p>
+</dd>
+<dt><a href="#Constructibilite_des_triangles_longueurs">Constructibilite_des_triangles_longueurs()</a></dt>
+<dd><p>Vocabulaire des triangles 
+beta5G21-1</p>
+</dd>
+<dt><a href="#Constructibilite_des_triangles_angles">Constructibilite_des_triangles_angles()</a></dt>
+<dd><p>Vocabulaire des triangles 
+beta5G31-1</p>
 </dd>
 </dl>
 
@@ -377,16 +424,22 @@ Correction avec détails ou pas. 9 cas différents
 <a name="Calculer_des_frequences"></a>
 
 ## Calculer\_des\_frequences()
+Calculs de fréquences dans des séries statistiques
+
 **Kind**: global function  
 **Auteur**: Jean-Claude Lhote  
 <a name="Calculer_des_moyennes"></a>
 
 ## Calculer\_des\_moyennes()
+Calcul de moyennes de série statistiques
+
 **Kind**: global function  
 **Auteur**: Jean-Claude Lhote  
 <a name="Calculer_des_etendues"></a>
 
 ## Calculer\_des\_etendues()
+Calculer des étendues de séries statistiques
+
 **Kind**: global function  
 **Auteur**: Jean-Claude Lhote  
 <a name="Variation_en_pourcentages"></a>
@@ -510,8 +563,110 @@ Exercice bilan
 
 ## Premier\_ou\_pas\_5e()
 5A11 justifier la non primalité réinvestissement des critères de divisibilité
-Nombres à 3 ou 4 chiffres, un multiple de 2, de 3, de 5, de 7, de 10, sous forme d'un produit de deux nombres premiers inférieurs à 30
+Nombres à 3 ou 4 chiffres, un multiple de 2, de 3, de 5, de 7, de 9, de 10, sous forme d'un produit de deux nombres premiers inférieurs à 30
 et un nombre premier inferieur à 529
+
+**Kind**: global function  
+**Author**: Sébastien Lozano  
+<a name="Pavages_et_transformations"></a>
+
+## Pavages\_et\_transformations()
+Trouver l'image d'une figure par une symétrie centrale dans un pavage (7 motifs différents)
+
+**Kind**: global function  
+**Auteur**: Jean-Claude Lhote  
+<a name="Ecrire_une_expression_mathador"></a>
+
+## Ecrire\_une\_expression\_mathador()
+Transformer un programme de calcul avec les 4 opérations dans un ordre aléatoire en un seul calcul.
+
+**Kind**: global function  
+**Auteur**: Jean-Claude Lhote  
+<a name="Traduire_une_phrase_par_une_expression"></a>
+
+## Traduire\_une\_phrase\_par\_une\_expression()
+**Kind**: global function  
+**Auteur**: Jean-Claude Lhote  
+<a name="Traduire_une_phrase_par_une_expression_litterale"></a>
+
+## Traduire\_une\_phrase\_par\_une\_expression\_litterale()
+**Kind**: global function  
+**Auteur**: Jean-Claude Lhote  
+<a name="Traduire_une_expression_par_une_phrase"></a>
+
+## Traduire\_une\_expression\_par\_une\_phrase()
+**Kind**: global function  
+**Auteur**: Jean-Claude Lhote  
+<a name="Traduire_une_expression_litterale_par_une_phrase"></a>
+
+## Traduire\_une\_expression\_litterale\_par\_une\_phrase()
+**Kind**: global function  
+**Auteur**: Jean-Claude Lhote  
+<a name="Traduire_une_phrase_par_une_expression_et_calculer"></a>
+
+## Traduire\_une\_phrase\_par\_une\_expression\_et\_calculer()
+**Kind**: global function  
+**Auteur**: Jean-Claude Lhote  
+<a name="Traduire_une_phrase_par_une_expression_litterale_et_calculer"></a>
+
+## Traduire\_une\_phrase\_par\_une\_expression\_litterale\_et\_calculer()
+**Kind**: global function  
+**Auteur**: Jean-Claude Lhote  
+<a name="Calculer_une_expression_numerique"></a>
+
+## Calculer\_une\_expression\_numerique()
+**Kind**: global function  
+**Auteur**: Jean-Claude Lhote  
+<a name="Calculer_une_expression_litterale"></a>
+
+## Calculer\_une\_expression\_litterale()
+**Kind**: global function  
+**Auteur**: Jean-Claude Lhote  
+<a name="Ecrire_une_expression_numerique"></a>
+
+## Ecrire\_une\_expression\_numerique()
+Fonction noyau pour les 7 fonctions précédentes qui utilisent les mêmes variables et la fonction Choisir_expression_numerique
+
+**Kind**: global function  
+**Auteur**: Jean-Claude Lhote  
+<a name="Choisir_expression_numerique"></a>
+
+## Choisir\_expression\_numerique(nb_operations, decimal)
+Chosis aléatoirement une expressions numérique parmi de nombreuses variantes.
+
+**Kind**: global function  
+**Auteur**: Jean-Claude Lhote  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| nb_operations | <code>number</code> | fixe la complexité de l'expression à retourner |
+| decimal | <code>number</code> | 1 si on veut des entiers, 10, 100, 1000 selon le nombre de chiffres après la virgule qu'on veut retourne * l'expression en français commençant par une majuscule sans point final * l'expression en mode maths LaTex * Le détaillé du calcul en mode maths LaTex |
+
+<a name="Constructibilite_des_triangles"></a>
+
+## Constructibilite\_des\_triangles()
+Constructibilité des triangles
+Préciser ici les numéros des exos 
+5G2 exercice parent il faudra supprimmer la version beta5G2 de la liste des choix du fichier mathalea_exercices.js
+5G21-1
+5G31-1
+beta5G2,beta5G21-1,beta5G31-1
+
+**Kind**: global function  
+**Author**: Sébastien Lozano  
+<a name="Constructibilite_des_triangles_longueurs"></a>
+
+## Constructibilite\_des\_triangles\_longueurs()
+Vocabulaire des triangles 
+beta5G21-1
+
+**Kind**: global function  
+**Author**: Sébastien Lozano  
+<a name="Constructibilite_des_triangles_angles"></a>
+
+## Constructibilite\_des\_triangles\_angles()
+Vocabulaire des triangles 
+beta5G31-1
 
 **Kind**: global function  
 **Author**: Sébastien Lozano  

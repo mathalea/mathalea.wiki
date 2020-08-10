@@ -37,15 +37,14 @@
 </ul>
 </dd>
 <dt><a href="#Double_distributivite">Double_distributivite()</a></dt>
-<dd></dd>
-<dt><a href="#Developper_Identites_remarquables2">Developper_Identites_remarquables2()</a></dt>
-<dd></dd>
+<dd><p>Développer des expressions de la forme(ax+ou-b)(cx+ou-d)</p>
+</dd>
 <dt><a href="#Developper_Identites_remarquables3">Developper_Identites_remarquables3()</a></dt>
-<dd></dd>
+<dd><p>Développer (ax-b)(ax+b)</p>
+</dd>
 <dt><a href="#Factoriser_Identites_remarquables3">Factoriser_Identites_remarquables3()</a></dt>
-<dd></dd>
-<dt><a href="#Factoriser_Identites_remarquables2">Factoriser_Identites_remarquables2()</a></dt>
-<dd></dd>
+<dd><p>Factoriser a²-b²</p>
+</dd>
 <dt><a href="#Exercice_equation1_2">Exercice_equation1_2()</a></dt>
 <dd><p>Équation du premier degré</p>
 <ul>
@@ -56,9 +55,11 @@
 </ul>
 </dd>
 <dt><a href="#Resoudre_une_equation_produit_nul">Resoudre_une_equation_produit_nul()</a></dt>
-<dd></dd>
+<dd><p>Résolution d&#39;équations de type (ax+b)(cx+d)=0</p>
+</dd>
 <dt><a href="#Resoudre_une_equation_x2_egal_A">Resoudre_une_equation_x2_egal_A()</a></dt>
-<dd></dd>
+<dd><p>Résoudre une équation de type x²=a</p>
+</dd>
 <dt><a href="#fonction_notion_vocabulaire">fonction_notion_vocabulaire()</a></dt>
 <dd><p>3F1-act - Notion de fonction - vocabulaire
 L’objectif de revenir sur l&#39;introduction de la notion de fonction et son vocabulaire
@@ -123,6 +124,9 @@ La fonction est un polynome de degré 1, 2 ou 3 et les nombres des questions ne 
 <dt><a href="#Agrandissement_reduction">Agrandissement_reduction()</a></dt>
 <dd><p>Problèmes calculs d&#39;aire et de volumes utilisant l&#39;effet d&#39;une réduction sur les aires et les volumes</p>
 </dd>
+<dt><a href="#Transformations_du_plan_et_coordonnees">Transformations_du_plan_et_coordonnees()</a></dt>
+<dd><p>Trouver les coordonnées d&#39;un point transformé d&#39;un autre par une des transformations du plan</p>
+</dd>
 <dt><a href="#Passer_d_une_base_a_l_autre">Passer_d_une_base_a_l_autre()</a></dt>
 <dd><p>Passer d&#39;une écriture en base 10 à l&#39;écriture dans une autre base ou inversement</p>
 <ul>
@@ -138,6 +142,27 @@ La fonction est un polynome de degré 1, 2 ou 3 et les nombres des questions ne 
 <li>Convertir vers une base entre 2 et 7</li>
 <li>Trouver le plus grand nombre à 3 ou 4 chiffres d&#39;une base ainsi que son successeur et le convertir en base 10 ou le plus petit et son prédecesseur</li>
 </ul>
+</dd>
+<dt><a href="#Evolutions_en_pourcentage">Evolutions_en_pourcentage()</a></dt>
+<dd><p>Problèmes de variations en pourcentage</p>
+<ul>
+<li><p>Situations variées : prix soldé ou augmenté, effectif d&#39;un collège ou lycée, facture, population d&#39;une ville</p>
+</li>
+<li><p>Calculer le résultat d&#39;une évolution </p>
+</li>
+<li><p>Exprimer l&#39;évolution en pourcentage</p>
+</li>
+<li><p>Retrouver la situation initiale</p>
+</li>
+<li><p>Mélange des 3 types de problèmes</p>
+</li>
+</ul>
+</dd>
+<dt><a href="#Coefficient_evolution">Coefficient_evolution()</a></dt>
+<dd><p>Déterminer le coefficient de proportionnalité associé à une évolution en pourcentage ou l&#39;inverse</p>
+</dd>
+<dt><a href="#Problemes_Thales">Problemes_Thales()</a></dt>
+<dd><p>Banque de problèmes utilisant le théorème de Thalès et différentes propriétés de géométrie</p>
 </dd>
 </dl>
 
@@ -193,26 +218,22 @@ Déterminer l'image d'un nombre par une fonction d'après sa forme algébrique
 <a name="Double_distributivite"></a>
 
 ## Double\_distributivite()
-**Kind**: global function  
-**Auteur**: Jean-Claude Lhote  
-<a name="Developper_Identites_remarquables2"></a>
+Développer des expressions de la forme(ax+ou-b)(cx+ou-d)
 
-## Developper\_Identites\_remarquables2()
 **Kind**: global function  
 **Auteur**: Jean-Claude Lhote  
 <a name="Developper_Identites_remarquables3"></a>
 
 ## Developper\_Identites\_remarquables3()
+Développer (ax-b)(ax+b)
+
 **Kind**: global function  
 **Auteur**: Jean-Claude Lhote  
 <a name="Factoriser_Identites_remarquables3"></a>
 
 ## Factoriser\_Identites\_remarquables3()
-**Kind**: global function  
-**Auteur**: Jean-Claude Lhote  
-<a name="Factoriser_Identites_remarquables2"></a>
+Factoriser a²-b²
 
-## Factoriser\_Identites\_remarquables2()
 **Kind**: global function  
 **Auteur**: Jean-Claude Lhote  
 <a name="Exercice_equation1_2"></a>
@@ -225,11 +246,15 @@ Déterminer l'image d'un nombre par une fonction d'après sa forme algébrique
 <a name="Resoudre_une_equation_produit_nul"></a>
 
 ## Resoudre\_une\_equation\_produit\_nul()
+Résolution d'équations de type (ax+b)(cx+d)=0
+
 **Kind**: global function  
 **Auteur**: Jean-Claude LhoteTout est dans le nom de la fonction.  
 <a name="Resoudre_une_equation_x2_egal_A"></a>
 
 ## Resoudre\_une\_equation\_x2\_egal\_A()
+Résoudre une équation de type x²=a
+
 **Kind**: global function  
 **Auteur**: Jean-Claude Lhote  
 <a name="fonction_notion_vocabulaire"></a>
@@ -328,6 +353,13 @@ Problèmes calculs d'aire et de volumes utilisant l'effet d'une réduction sur l
 
 **Kind**: global function  
 **Auteur**: Jean-Claude Lhote  
+<a name="Transformations_du_plan_et_coordonnees"></a>
+
+## Transformations\_du\_plan\_et\_coordonnees()
+Trouver les coordonnées d'un point transformé d'un autre par une des transformations du plan
+
+**Kind**: global function  
+**Auteur**: Jean-Claude Lhote  
 <a name="Passer_d_une_base_a_l_autre"></a>
 
 ## Passer\_d\_une\_base\_a\_l\_autre()
@@ -339,6 +371,27 @@ Passer d'une écriture en base 10 à l'écriture dans une autre base ou inversem
 
 ## Passer\_de\_la\_base\_12\_ou\_16\_a\_la\_10()
 Passer d'une écriture en base 10 à l'écriture dans une autre base ou inversement* Convertir en base 10* Convertir vers une base entre 2 et 7* Trouver le plus grand nombre à 3 ou 4 chiffres d'une base ainsi que son successeur et le convertir en base 10 ou le plus petit et son prédecesseur
+
+**Kind**: global function  
+**Auteur**: Rémi Angot  
+<a name="Evolutions_en_pourcentage"></a>
+
+## Evolutions\_en\_pourcentage()
+Problèmes de variations en pourcentage* Situations variées : prix soldé ou augmenté, effectif d'un collège ou lycée, facture, population d'une ville* Calculer le résultat d'une évolution * Exprimer l'évolution en pourcentage* Retrouver la situation initiale* Mélange des 3 types de problèmes
+
+**Kind**: global function  
+**Auteur**: Rémi Angot  
+<a name="Coefficient_evolution"></a>
+
+## Coefficient\_evolution()
+Déterminer le coefficient de proportionnalité associé à une évolution en pourcentage ou l'inverse
+
+**Kind**: global function  
+**Auteur**: Rémi Angot  
+<a name="Problemes_Thales"></a>
+
+## Problemes\_Thales()
+Banque de problèmes utilisant le théorème de Thalès et différentes propriétés de géométrie
 
 **Kind**: global function  
 **Auteur**: Rémi Angot  

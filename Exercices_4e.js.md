@@ -70,12 +70,18 @@
 </dd>
 <dt><a href="#Exercice_Thales">Exercice_Thales()</a></dt>
 <dd></dd>
+<dt><a href="#Reciproque_Thales">Reciproque_Thales()</a></dt>
+<dd><p>Reciproque_Thales</p>
+</dd>
 <dt><a href="#Exercice_Pythagore">Exercice_Pythagore()</a></dt>
 <dd></dd>
 <dt><a href="#Exercice_Trigo_longueurs">Exercice_Trigo_longueurs()</a></dt>
 <dd></dd>
 <dt><a href="#Exercice_Trigo_angles">Exercice_Trigo_angles()</a></dt>
 <dd></dd>
+<dt><a href="#Racine_caree_de_carres_parfaits">Racine_caree_de_carres_parfaits()</a></dt>
+<dd><p>Déterminer la racine carrée d&#39;un carré parfait compris entre 4 et 256</p>
+</dd>
 <dt><a href="#Reciproque_Pythagore">Reciproque_Pythagore()</a></dt>
 <dd><p>À partir de la donnée des 3 longueurs d&#39;un triangle, déterminer si il est rectangle ou pas.</p>
 </dd>
@@ -110,8 +116,38 @@
 <li>mais aussi d&#39;utiliser les propriétés du produit de puissance, du quotient de puissances et des puissances de puissances</li>
 </ul>
 </dd>
-<dt><a href="#problemes_grandeurs_composees">problemes_grandeurs_composees()</a></dt>
+<dt><a href="#Puissances_de_dix">Puissances_de_dix()</a></dt>
+<dd><p>4N21-2 -- Puissances de 10</p>
+<ul>
+<li>Travailler des résultats automatisés</li>
+</ul>
+</dd>
+<dt><a href="#Problemes_grandeurs_composees">Problemes_grandeurs_composees()</a></dt>
 <dd><p>problèmes de grandeurs composées</p>
+</dd>
+<dt><a href="#Egalite_Pythagore">Egalite_Pythagore()</a></dt>
+<dd><p>À partir d&#39;un triangle rectangle, il faut donner l&#39;égalité de Pythagore ou compléter une égalité.</p>
+</dd>
+<dt><a href="#Signe_produit_quotient_relatifs">Signe_produit_quotient_relatifs()</a></dt>
+<dd><p>Signe d&#39;un produit ou d&#39;on quotient de relatifs
+Plusieurs niveaux 2, 3 ou 4 factieurs, un quotient de 2 nombres, 1  nombre sur un produit de deux nombres, un prooduit de 2 nombres sur un nombre, un quotient de produit de 2 nombres
+4C10-0 exercice parent  ?</p>
+</dd>
+<dt><a href="#Signe_produit_relatifs">Signe_produit_relatifs()</a></dt>
+<dd><p>Signe du produit de relatifs
+4C10-1</p>
+</dd>
+<dt><a href="#Signe_quotient_relatifs">Signe_quotient_relatifs()</a></dt>
+<dd><p>Signe du produit de relatifs
+4C10-2</p>
+</dd>
+<dt><a href="#Puissances_encadrement">Puissances_encadrement()</a></dt>
+<dd><p>Encadrer par des puissances de 10
+4C30-1</p>
+</dd>
+<dt><a href="#Problemes_additifs_fractions">Problemes_additifs_fractions()</a></dt>
+<dd><p>Problèmes additifs et de comparaion sur les rationnels
+4C25-0</p>
 </dd>
 </dl>
 
@@ -207,6 +243,13 @@ Niveau de difficulté :
 ## Exercice\_Thales()
 **Kind**: global function  
 **Auteur**: Jean-Claude Lhote  
+<a name="Reciproque_Thales"></a>
+
+## Reciproque\_Thales()
+Reciproque_Thales
+
+**Kind**: global function  
+**Auteur**: Jean-Claude Lhote  
 <a name="Exercice_Pythagore"></a>
 
 ## Exercice\_Pythagore()
@@ -225,6 +268,13 @@ Niveau de difficulté :
 Calcul d'angle dans le triangle rectangle
 Le niveau 1 se limite à l'utilisation de Arccos
 Le niveau 2 utilise la fonction trigo la plus pertinente pour un calcul direct  
+<a name="Racine_caree_de_carres_parfaits"></a>
+
+## Racine\_caree\_de\_carres\_parfaits()
+Déterminer la racine carrée d'un carré parfait compris entre 4 et 256
+
+**Kind**: global function  
+**Auteur**: Stéphane Guyon  
 <a name="Reciproque_Pythagore"></a>
 
 ## Reciproque\_Pythagore()
@@ -269,10 +319,67 @@ Puissances d'un relatif (2)
 
 **Kind**: global function  
 **Auteur**: Sébastien Lozano  
-<a name="problemes_grandeurs_composees"></a>
+<a name="Puissances_de_dix"></a>
 
-## problemes\_grandeurs\_composees()
+## Puissances\_de\_dix()
+4N21-2 -- Puissances de 10
+* Travailler des résultats automatisés
+
+**Kind**: global function  
+**Author**: Sébastien Lozano  
+<a name="Problemes_grandeurs_composees"></a>
+
+## Problemes\_grandeurs\_composees()
 problèmes de grandeurs composées
 
 **Kind**: global function  
 **Auteur**: Jean-Claude Lhote  
+<a name="Egalite_Pythagore"></a>
+
+## Egalite\_Pythagore()
+À partir d'un triangle rectangle, il faut donner l'égalité de Pythagore ou compléter une égalité.
+
+**Kind**: global function  
+**Auteur**: Rémi Angot
+SVG Benjamin Angot  
+<a name="Signe_produit_quotient_relatifs"></a>
+
+## Signe\_produit\_quotient\_relatifs()
+Signe d'un produit ou d'on quotient de relatifs
+Plusieurs niveaux 2, 3 ou 4 factieurs, un quotient de 2 nombres, 1  nombre sur un produit de deux nombres, un prooduit de 2 nombres sur un nombre, un quotient de produit de 2 nombres
+4C10-0 exercice parent  ?
+
+**Kind**: global function  
+**Author**: Sébastien Lozano  
+<a name="Signe_produit_relatifs"></a>
+
+## Signe\_produit\_relatifs()
+Signe du produit de relatifs
+4C10-1
+
+**Kind**: global function  
+**Author**: Sébastien Lozano  
+<a name="Signe_quotient_relatifs"></a>
+
+## Signe\_quotient\_relatifs()
+Signe du produit de relatifs
+4C10-2
+
+**Kind**: global function  
+**Author**: Sébastien Lozano  
+<a name="Puissances_encadrement"></a>
+
+## Puissances\_encadrement()
+Encadrer par des puissances de 10
+4C30-1
+
+**Kind**: global function  
+**Author**: Sébastien Lozano  
+<a name="Problemes_additifs_fractions"></a>
+
+## Problemes\_additifs\_fractions()
+Problèmes additifs et de comparaion sur les rationnels
+4C25-0
+
+**Kind**: global function  
+**Author**: Sébastien Lozano  

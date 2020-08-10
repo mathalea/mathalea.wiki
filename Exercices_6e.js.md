@@ -100,9 +100,13 @@ Paramétrage possible : </p>
 <dt><a href="#Somme_de_deux_nombres_maries_et_un_entier">Somme_de_deux_nombres_maries_et_un_entier()</a></dt>
 <dd><p>Somme de 3 nombres dont 2 ont des chiffres des unités compléments à 10</p>
 </dd>
-<dt><a href="#Le_compte_est_bonV2">Le_compte_est_bonV2()</a></dt>
+<dt><a href="#Le_compte_est_bonV3">Le_compte_est_bonV3()</a></dt>
 <dd><p>Générateur de tirages pour un compte est bon avec en correction la solution mathador (4 opérations différentes).</p>
 </dd>
+<dt><a href="#Le_compte_est_bonV4">Le_compte_est_bonV4()</a></dt>
+<dd></dd>
+<dt><a href="#Trouver_solution_mathador">Trouver_solution_mathador(min, max)</a> ⇒ <code>array</code></dt>
+<dd></dd>
 <dt><a href="#Exercice_numeration_entier">Exercice_numeration_entier()</a></dt>
 <dd><p>Le nombre de dizaines, centaines et milliers étant donné, il faut écrire le nombre.</p>
 <p>2 fois sur 5 il y a chevauchement entre les classes</p>
@@ -430,11 +434,47 @@ Pas de version LaTeX</li>
 <dd></dd>
 <dt><a href="#HTML_personnalise">HTML_personnalise()</a></dt>
 <dd></dd>
+<dt><a href="#Pavages_et_reflexion">Pavages_et_reflexion()</a></dt>
+<dd><p>Pavages et symétrie axiale.</p>
+</dd>
 <dt><a href="#Calcul_de_volumes">Calcul_de_volumes()</a></dt>
 <dd><p>Calcul de volumes (cube et pavé droit).</p>
 </dd>
+<dt><a href="#Transformations">Transformations()</a></dt>
+<dd><p>Transformations : trouvers un point numéroté par une des transformations du plan.</p>
+</dd>
+<dt><a href="#Pavages_et_demi_tour">Pavages_et_demi_tour()</a></dt>
+<dd><p>Exercice en html seulement. Symétrie centrale dans un pavage.</p>
+</dd>
+<dt><a href="#Pavages_et_symetries">Pavages_et_symetries()</a></dt>
+<dd><p>Exercice en html seulement. Symétrie axiale dans un pavage.</p>
+</dd>
+<dt><a href="#Pavages_et_translation">Pavages_et_translation()</a></dt>
+<dd><p>Exercice en html seulement. Translations dans un pavage.</p>
+</dd>
+<dt><a href="#Pavages_et_rotation">Pavages_et_rotation()</a></dt>
+<dd><p>Exercice en html seulement. Rotationss dans un pavage.</p>
+</dd>
 <dt><a href="#reperage_point_du_quart_de_plan">reperage_point_du_quart_de_plan()</a></dt>
 <dd><p>Lire les coordonnées d&#39;un point du quart de plan positif avec une précision allant de l&#39;unité à 0,25.</p>
+</dd>
+<dt><a href="#Vocabulaire_des_triangles">Vocabulaire_des_triangles()</a></dt>
+<dd><p>Vocabulaire des triangles
+6G20 ; 5G20-1</p>
+</dd>
+<dt><a href="#Notation_segment_droite_demi_droite">Notation_segment_droite_demi_droite()</a></dt>
+<dd><p>Décrire segment, droite et demi-droite</p>
+</dd>
+<dt><a href="#Exercice_intervalle">Exercice_intervalle()</a></dt>
+<dd><p>EXERCICE A EFFACER UNE FOIS UTILISE PAR STEPHANE</p>
+</dd>
+<dt><a href="#Vocabulaire_des_triangles_6e">Vocabulaire_des_triangles_6e()</a></dt>
+<dd><p>Vocabulaire des triangles 
+6G20</p>
+</dd>
+<dt><a href="#Vocabulaire_des_triangles_5e">Vocabulaire_des_triangles_5e()</a></dt>
+<dd><p>Vocabulaire des triangles 
+5G20-1</p>
 </dd>
 <dt><a href="#LaTeX_static">LaTeX_static()</a></dt>
 <dd></dd>
@@ -627,13 +667,33 @@ Somme de 3 nombres dont 2 ont des chiffres des unités compléments à 10
 
 **Kind**: global function  
 **Auteur**: Rémi Angot  
-<a name="Le_compte_est_bonV2"></a>
+<a name="Le_compte_est_bonV3"></a>
 
-## Le\_compte\_est\_bonV2()
+## Le\_compte\_est\_bonV3()
 Générateur de tirages pour un compte est bon avec en correction la solution mathador (4 opérations différentes).
 
 **Kind**: global function  
 **Auteur**: Jean-Claude Lhote  
+<a name="Le_compte_est_bonV4"></a>
+
+## Le\_compte\_est\_bonV4()
+**Kind**: global function  
+**Auteur**: Jean-Claude Lhote
+
+Dans cette version, il est possible de choisir 1,2,3,4 ou 5 nombres du tirage et de contraindre la cible entre deux valeurs  
+<a name="Trouver_solution_mathador"></a>
+
+## Trouver\_solution\_mathador(min, max) ⇒ <code>array</code>
+**Kind**: global function  
+**Returns**: <code>array</code> - [tirage=[a,b,c,d,e],solution (compris entre min et max),operations_successives=[string1,string2,string3,string4,string5],expression]
+les string1 à 5 ainsi que l'expresion sont ) mettre en mode maths.  
+**Auteur**: Jean-Claude Lhote  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| min | <code>number</code> | Valeur minimum pour la solution |
+| max | <code>number</code> | Valeur maximum pour la solution Cette fonction produit aléatoirement un tirage de 5 nombres, une solution, un tableau contenant les calculs successifs, une chaine contenant l'expression mathador correspondante |
+
 <a name="Exercice_numeration_entier"></a>
 
 ## Exercice\_numeration\_entier()
@@ -1147,10 +1207,54 @@ Avec parenthèses :
 ## HTML\_personnalise()
 **Kind**: global function  
 **Auteur**: Rémi Angot  
+<a name="Pavages_et_reflexion"></a>
+
+## Pavages\_et\_reflexion()
+Pavages et symétrie axiale.
+
+**Kind**: global function  
+**Auteur**: Jean-Claude Lhote
+Pas de version LaTeX  
 <a name="Calcul_de_volumes"></a>
 
 ## Calcul\_de\_volumes()
 Calcul de volumes (cube et pavé droit).
+
+**Kind**: global function  
+**Auteur**: Jean-Claude Lhote  
+<a name="Transformations"></a>
+
+## Transformations()
+Transformations : trouvers un point numéroté par une des transformations du plan.
+
+**Kind**: global function  
+**Auteur**: Jean-Claude Lhote
+Pas de version LaTeX  
+<a name="Pavages_et_demi_tour"></a>
+
+## Pavages\_et\_demi\_tour()
+Exercice en html seulement. Symétrie centrale dans un pavage.
+
+**Kind**: global function  
+**Auteur**: Jean-Claude Lhote  
+<a name="Pavages_et_symetries"></a>
+
+## Pavages\_et\_symetries()
+Exercice en html seulement. Symétrie axiale dans un pavage.
+
+**Kind**: global function  
+**Auteur**: Jean-Claude Lhote  
+<a name="Pavages_et_translation"></a>
+
+## Pavages\_et\_translation()
+Exercice en html seulement. Translations dans un pavage.
+
+**Kind**: global function  
+**Auteur**: Jean-Claude Lhote  
+<a name="Pavages_et_rotation"></a>
+
+## Pavages\_et\_rotation()
+Exercice en html seulement. Rotationss dans un pavage.
 
 **Kind**: global function  
 **Auteur**: Jean-Claude Lhote  
@@ -1161,6 +1265,44 @@ Lire les coordonnées d'un point du quart de plan positif avec une précision al
 
 **Kind**: global function  
 **Auteur**: Jean-Claude Lhote  
+<a name="Vocabulaire_des_triangles"></a>
+
+## Vocabulaire\_des\_triangles()
+Vocabulaire des triangles
+6G20 ; 5G20-1
+
+**Kind**: global function  
+**Author**: Sébastien Lozano  
+<a name="Notation_segment_droite_demi_droite"></a>
+
+## Notation\_segment\_droite\_demi\_droite()
+Décrire segment, droite et demi-droite
+
+**Kind**: global function  
+**Auteur**: Rémi Angot  
+<a name="Exercice_intervalle"></a>
+
+## Exercice\_intervalle()
+EXERCICE A EFFACER UNE FOIS UTILISE PAR STEPHANE
+
+**Kind**: global function  
+**Auteur**: Rémi Angot  
+<a name="Vocabulaire_des_triangles_6e"></a>
+
+## Vocabulaire\_des\_triangles\_6e()
+Vocabulaire des triangles 
+6G20
+
+**Kind**: global function  
+**Author**: Sébastien Lozano  
+<a name="Vocabulaire_des_triangles_5e"></a>
+
+## Vocabulaire\_des\_triangles\_5e()
+Vocabulaire des triangles 
+5G20-1
+
+**Kind**: global function  
+**Author**: Sébastien Lozano  
 <a name="LaTeX_static"></a>
 
 ## LaTeX\_static()
