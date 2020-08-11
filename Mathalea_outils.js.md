@@ -2,22 +2,24 @@
 
 <dl>
 <dt><a href="#Triangles">Triangles</a></dt>
-<dd><p>Classe Triangles - Méthodes utiles pour les triangles *  
-Choisi un nom au hasard dans un tableau statique
-La méthode getNom() permet de récupérer ce nom et fournit un string en mode maths. Si le triangle se nomme AGE, alors getNom() renvoit un tableau de 5 éléments $ ; A ; G ; E et $, les $ traduisent le mode maths
-Pour l&#39;exemple le triangle se nomme AGE
-La méthode getCotes() renvoie un tableau contenant les noms des segments des côtés du triangle en mode maths. [AG], [GE] et [EA] dans cet ordre.
-La méthode getLongueurs() renvoie un tableau contenant les noms des longueurs des côtés du triangle en mode maths. AG, GE et EA dans cet ordre.
-La méthode getLongueursValeurs() renvoie un tableau contenant les valeurs des longueurs des côtés du triangle.
-La méthode getAngles() renvoie un tableau contenant les noms des angles du triangle en mode maths. AGE, GEA et EAG dans cet ordre.
-La méthode getAnglesValeurs() renvoie un tableau contenant les valeurs des angles du triangle.
-La méthode getSommets() renvoie un tableau contenant les noms des sommets du triangle en mode maths. A, G et E dans cet ordre.
-La méthode getPerimetre() renvoie le périmètre du triangle
-La méthode isTrueTriangleLongueurs() renvoie un booléen si le triangle définit à partir des longueurs est un vrai triangle non plat.
-La méthode isPlatTriangleLongueurs() renvoie un booléen si le triangle définit à partir des longueurs est un triangle plat.
-La méthode isTrueTriangleAngles() renvoie un booléen si le triangle définit à partir des angles existe et n&#39;est pas un triangle plat.
-La méthode isPlatTriangleAngles() renvoie un booléen si le triangle définit à partir des angles existe et est un triangle plat.
-La méthode isQuelconque() renvoie  un booléen si le triangle définit à partir des angles ou des longueurs existe et est quelconque. Non Finalisée</p>
+<dd><p>Classe Triangles - Méthodes utiles pour les triangles *  </p>
+<ul>
+<li>Choisi un nom au hasard dans un tableau statique</li>
+<li>La méthode getNom() permet de récupérer ce nom et fournit un string en mode maths. Si le triangle se nomme AGE, alors getNom() renvoit un tableau de 5 éléments $ ; A ; G ; E et $, les $ traduisent le mode maths</li>
+<li>Pour l&#39;exemple le triangle se nomme AGE</li>
+<li>La méthode getCotes() renvoie un tableau contenant les noms des segments des côtés du triangle en mode maths. [AG], [GE] et [EA] dans cet ordre.</li>
+<li>La méthode getLongueurs() renvoie un tableau contenant les noms des longueurs des côtés du triangle en mode maths. AG, GE et EA dans cet ordre.</li>
+<li>La méthode getLongueursValeurs() renvoie un tableau contenant les valeurs des longueurs des côtés du triangle.</li>
+<li>La méthode getAngles() renvoie un tableau contenant les noms des angles du triangle en mode maths. AGE, GEA et EAG dans cet ordre.</li>
+<li>La méthode getAnglesValeurs() renvoie un tableau contenant les valeurs des angles du triangle.</li>
+<li>La méthode getSommets() renvoie un tableau contenant les noms des sommets du triangle en mode maths. A, G et E dans cet ordre.</li>
+<li>La méthode getPerimetre() renvoie le périmètre du triangle</li>
+<li>La méthode isTrueTriangleLongueurs() renvoie un booléen si le triangle définit à partir des longueurs est un vrai triangle non plat.</li>
+<li>La méthode isPlatTriangleLongueurs() renvoie un booléen si le triangle définit à partir des longueurs est un triangle plat.</li>
+<li>La méthode isTrueTriangleAngles() renvoie un booléen si le triangle définit à partir des angles existe et n&#39;est pas un triangle plat.</li>
+<li>La méthode isPlatTriangleAngles() renvoie un booléen si le triangle définit à partir des angles existe et est un triangle plat.</li>
+<li>La méthode isQuelconque() renvoie  un booléen si le triangle définit à partir des angles ou des longueurs existe et est quelconque. Non Finalisée</li>
+</ul>
 </dd>
 <dt><a href="#Relatif">Relatif</a></dt>
 <dd><p>Classe Relatif - Méthodes utiles sur les relatifs</p>
@@ -572,21 +574,22 @@ Les contenus sont en mode maths par défaut, il faut donc penser à remplir les 
 
 ## Triangles
 Classe Triangles - Méthodes utiles pour les triangles *  
-Choisi un nom au hasard dans un tableau statique
-La méthode getNom() permet de récupérer ce nom et fournit un string en mode maths. Si le triangle se nomme AGE, alors getNom() renvoit un tableau de 5 éléments $ ; A ; G ; E et $, les $ traduisent le mode maths
-Pour l'exemple le triangle se nomme AGE
-La méthode getCotes() renvoie un tableau contenant les noms des segments des côtés du triangle en mode maths. [AG], [GE] et [EA] dans cet ordre.
-La méthode getLongueurs() renvoie un tableau contenant les noms des longueurs des côtés du triangle en mode maths. AG, GE et EA dans cet ordre.
-La méthode getLongueursValeurs() renvoie un tableau contenant les valeurs des longueurs des côtés du triangle.
-La méthode getAngles() renvoie un tableau contenant les noms des angles du triangle en mode maths. AGE, GEA et EAG dans cet ordre.
-La méthode getAnglesValeurs() renvoie un tableau contenant les valeurs des angles du triangle.
-La méthode getSommets() renvoie un tableau contenant les noms des sommets du triangle en mode maths. A, G et E dans cet ordre.
-La méthode getPerimetre() renvoie le périmètre du triangle
-La méthode isTrueTriangleLongueurs() renvoie un booléen si le triangle définit à partir des longueurs est un vrai triangle non plat.
-La méthode isPlatTriangleLongueurs() renvoie un booléen si le triangle définit à partir des longueurs est un triangle plat.
-La méthode isTrueTriangleAngles() renvoie un booléen si le triangle définit à partir des angles existe et n'est pas un triangle plat.
-La méthode isPlatTriangleAngles() renvoie un booléen si le triangle définit à partir des angles existe et est un triangle plat.
-La méthode isQuelconque() renvoie  un booléen si le triangle définit à partir des angles ou des longueurs existe et est quelconque. Non Finalisée
+
+* Choisi un nom au hasard dans un tableau statique
+* La méthode getNom() permet de récupérer ce nom et fournit un string en mode maths. Si le triangle se nomme AGE, alors getNom() renvoit un tableau de 5 éléments $ ; A ; G ; E et $, les $ traduisent le mode maths
+* Pour l'exemple le triangle se nomme AGE
+* La méthode getCotes() renvoie un tableau contenant les noms des segments des côtés du triangle en mode maths. [AG], [GE] et [EA] dans cet ordre.
+* La méthode getLongueurs() renvoie un tableau contenant les noms des longueurs des côtés du triangle en mode maths. AG, GE et EA dans cet ordre.
+* La méthode getLongueursValeurs() renvoie un tableau contenant les valeurs des longueurs des côtés du triangle.
+* La méthode getAngles() renvoie un tableau contenant les noms des angles du triangle en mode maths. AGE, GEA et EAG dans cet ordre.
+* La méthode getAnglesValeurs() renvoie un tableau contenant les valeurs des angles du triangle.
+* La méthode getSommets() renvoie un tableau contenant les noms des sommets du triangle en mode maths. A, G et E dans cet ordre.
+* La méthode getPerimetre() renvoie le périmètre du triangle
+* La méthode isTrueTriangleLongueurs() renvoie un booléen si le triangle définit à partir des longueurs est un vrai triangle non plat.
+* La méthode isPlatTriangleLongueurs() renvoie un booléen si le triangle définit à partir des longueurs est un triangle plat.
+* La méthode isTrueTriangleAngles() renvoie un booléen si le triangle définit à partir des angles existe et n'est pas un triangle plat.
+* La méthode isPlatTriangleAngles() renvoie un booléen si le triangle définit à partir des angles existe et est un triangle plat.
+* La méthode isQuelconque() renvoie  un booléen si le triangle définit à partir des angles ou des longueurs existe et est quelconque. Non Finalisée
 
 **Kind**: global class  
 **Author**: Sébastien Lozano  
