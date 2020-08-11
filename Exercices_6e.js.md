@@ -465,9 +465,6 @@ Pas de version LaTeX</li>
 <dt><a href="#Notation_segment_droite_demi_droite">Notation_segment_droite_demi_droite()</a></dt>
 <dd><p>Décrire segment, droite et demi-droite</p>
 </dd>
-<dt><a href="#Exercice_intervalle">Exercice_intervalle()</a></dt>
-<dd><p>EXERCICE A EFFACER UNE FOIS UTILISE PAR STEPHANE</p>
-</dd>
 <dt><a href="#Vocabulaire_des_triangles_6e">Vocabulaire_des_triangles_6e()</a></dt>
 <dd><p>Vocabulaire des triangles 
 6G20</p>
@@ -1277,13 +1274,6 @@ Vocabulaire des triangles
 
 ## Notation\_segment\_droite\_demi\_droite()
 Décrire segment, droite et demi-droite
-
-**Kind**: global function  
-**Auteur**: Rémi Angot  
-<a name="Exercice_intervalle"></a>
-
-## Exercice\_intervalle()
-EXERCICE A EFFACER UNE FOIS UTILISE PAR STEPHANE
 
 **Kind**: global function  
 **Auteur**: Rémi Angot  
