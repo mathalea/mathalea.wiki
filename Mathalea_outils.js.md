@@ -4,27 +4,18 @@
 <dt><a href="#Triangles">Triangles</a></dt>
 <dd><p>Classe Triangles - Méthodes utiles pour les triangles *  </p>
 <ul>
-<li>Choisi un nom au hasard dans un tableau statique</li>
-<li>La méthode getNom() permet de récupérer ce nom et fournit un string en mode maths. Si le triangle se nomme AGE, alors getNom() renvoit un tableau de 5 éléments $ ; A ; G ; E et $, les $ traduisent le mode maths</li>
-<li>Pour l&#39;exemple le triangle se nomme AGE</li>
-<li>La méthode getCotes() renvoie un tableau contenant les noms des segments des côtés du triangle en mode maths. [AG], [GE] et [EA] dans cet ordre.</li>
-<li>La méthode getLongueurs() renvoie un tableau contenant les noms des longueurs des côtés du triangle en mode maths. AG, GE et EA dans cet ordre.</li>
-<li>La méthode getLongueursValeurs() renvoie un tableau contenant les valeurs des longueurs des côtés du triangle.</li>
-<li>La méthode getAngles() renvoie un tableau contenant les noms des angles du triangle en mode maths. AGE, GEA et EAG dans cet ordre.</li>
-<li>La méthode getAnglesValeurs() renvoie un tableau contenant les valeurs des angles du triangle.</li>
-<li>La méthode getSommets() renvoie un tableau contenant les noms des sommets du triangle en mode maths. A, G et E dans cet ordre.</li>
-<li>La méthode getPerimetre() renvoie le périmètre du triangle</li>
-<li>La méthode isTrueTriangleLongueurs() renvoie un booléen si le triangle définit à partir des longueurs est un vrai triangle non plat.</li>
-<li>La méthode isPlatTriangleLongueurs() renvoie un booléen si le triangle définit à partir des longueurs est un triangle plat.</li>
-<li>La méthode isTrueTriangleAngles() renvoie un booléen si le triangle définit à partir des angles existe et n&#39;est pas un triangle plat.</li>
-<li>La méthode isPlatTriangleAngles() renvoie un booléen si le triangle définit à partir des angles existe et est un triangle plat.</li>
-<li>La méthode isQuelconque() renvoie  un booléen si le triangle définit à partir des angles ou des longueurs existe et est quelconque. Non Finalisée</li>
+<li>@param {number} l1 une des longueurs du triangle </li>
+<li>@param {number} l2 une des longueurs du triangle </li>
+<li>@param {number} l3 une des longueurs du triangle </li>
+<li>@param {number} a1 un des angles du triangle</li>
+<li>@param {number} a2 un des angles du triangle</li>
+<li>@param {number} a3  un des angles du triangle</li>
 </ul>
 </dd>
 <dt><a href="#Relatif">Relatif</a></dt>
 <dd><p>Classe Relatif - Méthodes utiles sur les relatifs</p>
 </dd>
-<dt><a href="#Fraction">Fraction</a></dt>
+<dt><a href="#ListeFraction">ListeFraction</a></dt>
 <dd><p>Classe Fraction - Méthodes utiles sur les fractions</p>
 </dd>
 </dl>
@@ -34,6 +25,12 @@
 <dl>
 <dt><a href="#epsilon">epsilon</a></dt>
 <dd><p>fonctions de comparaison pour les nombres en virgule flottante afin d&#39;éviter les effets de la conversion en virgule flottante.</p>
+</dd>
+<dt><a href="#nomsPossibles">nomsPossibles</a> : <code>array</code></dt>
+<dd><p>liste de noms possibles pour un triangle</p>
+</dd>
+<dt><a href="#denominateurs_amis">denominateurs_amis</a> : <code>array</code></dt>
+<dd><p>tableau de tableaux de dénominateurs qui vont bien ensemble pour les calculs</p>
 </dd>
 </dl>
 
@@ -159,6 +156,9 @@ Si le nombre de couples possibles est inférieur à nombre_de_couples_min alors
 </dd>
 <dt><a href="#fraction_simplifiee">fraction_simplifiee()</a></dt>
 <dd><p>Retourne le numérateur et le dénominateur de la fraction passée en argument sous la forme (numérateur,dénominateur)réduite au maximum dans un tableau [numérateur,dénominateur]</p>
+<ul>
+<li><strong>ATTENTION Fonction clonée dans la classe Fraction()</strong></li>
+</ul>
 </dd>
 <dt><a href="#tex_fraction_reduite">tex_fraction_reduite()</a></dt>
 <dd><p>Retourne le code LaTeX d&#39;une fraction simplifiée ou d&#39;un nombre entier</p>
@@ -197,11 +197,11 @@ Le 2e argument facultatif permet de préciser l&#39;arrondi souhaité</p>
 <dt><a href="#trie_positifs_negatifs">trie_positifs_negatifs(liste)</a></dt>
 <dd><p>prend une liste de nombres relatifs et la retourne avec les positifs au début et les négatifs à la fin.</p>
 </dd>
-<dt><a href="#polygone">polygone()</a></dt>
+<dt><a href="#creerNomDePolygone">creerNomDePolygone()</a></dt>
 <dd><p>Créé un string de nbsommets caractères dans l&#39;ordre alphabétique et en majuscule qui ne soit pas dans la liste donnée en 2e argument</p>
 </dd>
-<dt><a href="#est_deja_donne">est_deja_donne()</a></dt>
-<dd><p>Vérifie dans une liste si un élément commence par premiersommet et renvoit true si c&#39;est le cas</p>
+<dt><a href="#possedeUnCaractereInterdit">possedeUnCaractereInterdit()</a></dt>
+<dd><p>Vérifie dans un texte si un de ses caractères appartient à une liste à éviter</p>
 </dd>
 <dt><a href="#lettre_depuis_chiffre">lettre_depuis_chiffre()</a></dt>
 <dd><p>Renvoit une lettre majuscule depuis un nombre compris entre 1 et 702</p>
@@ -416,11 +416,21 @@ et quand toutes seront résolues on continue</p>
 <dt><a href="#tex_graphique">tex_graphique(string)</a></dt>
 <dd><p>Utilise pgfplots pour tracer la courbe représentative de f dans le repère avec -10 &lt; x &lt; 10 et -8 &lt; y &lt; 8</p>
 </dd>
+<dt><a href="#MatriceCarree">MatriceCarree()</a></dt>
+<dd><p>Classe MatriceCarree</p>
+</dd>
+<dt><a href="#determinant">determinant()</a></dt>
+<dd><p>Méthode : Calcule le déterminant de la matrice carrée</p>
+</dd>
+<dt><a href="#matrice_reduite">matrice_reduite()</a></dt>
+<dd><p>Méthode : m=M.matrice_reduite(l,c) retourne une nouvelle matrice obtenue à partir de la matrice M (carrée) en enlevant la ligne l et la colonne c
+(Utilisée dans le calcul du déterminant d&#39;une matrice carrée.)</p>
+</dd>
 <dt><a href="#resol_sys_lineaire_2x2">resol_sys_lineaire_2x2()</a></dt>
 <dd><p>Fonction qui retourne les coefficients a et b de f(x)=ax²+bx+c à partir des données de x1,x2,f(x1),f(x2) et c.</p>
 </dd>
 <dt><a href="#resol_sys_lineaire_3x3">resol_sys_lineaire_3x3()</a></dt>
-<dd><p>Fonction qui retourne les coefficients a, b et c de f(x)=ax^3 + bx² + cx + d à partir des données de x1,x2,x3,f(x1),f(x2),f(x3) et d.
+<dd><p>Fonction qui retourne les coefficients a, b et c de f(x)=ax^3 + bx² + cx + d à partir des données de x1,x2,x3,f(x1),f(x2),f(x3) et d (entiers !)
 sous forme de fraction irréductible. Si pas de solution (déterminant nul) alors retourne [[0,0],[0,0],[0,0]]</p>
 </dd>
 <dt><a href="#crible_polynome_entier">crible_polynome_entier()</a></dt>
@@ -431,6 +441,9 @@ sont des entiers compris eux aussi entre -10 et 10</p>
 <dt><a href="#cherche_min_max_f">cherche_min_max_f()</a></dt>
 <dd><p>Fonction qui cherche les minimas et maximas d&#39;une fonction polynomiale f(x)=ax^3 + bx² + cx + d
 retourne [] si il n&#39;y en a pas, sinon retourne [[x1,f(x1)],[x2,f(x2)] ne précise pas si il s&#39;agit d&#39;un minima ou d&#39;un maxima.</p>
+</dd>
+<dt><a href="#cherche_polynome_deg3_a_extrema_fixes">cherche_polynome_deg3_a_extrema_fixes()</a></dt>
+<dd><p>retourne les coefficients d&#39;un polynome de degré 3 dont la dérivée s&#39;annule en  x1 et x2 et tel que f(x1)=y1 et f(x2)=y2.</p>
 </dd>
 <dt><a href="#simpExp">simpExp(b, e)</a></dt>
 <dd><p>Fonction pour simplifier l&#39;ecriture lorsque l&#39;exposant vaut 0 ou 1
@@ -528,6 +541,9 @@ ON LAISSE LA PIROUETTE DE DETECTION DU USERAGENT EN COMMENTAIRE EN ATTENDANT DE 
 <dt><a href="#detect_safari_chrome_browser">detect_safari_chrome_browser()</a></dt>
 <dd><p>détecte si le navigateur et safari ou chrome et renvoie un booléen</p>
 </dd>
+<dt><a href="#premierMultipleSuperieur">premierMultipleSuperieur(k, n)</a></dt>
+<dd><p>Retourne la liste des nombres premiers inférieurs à N N&lt;300 N exclu</p>
+</dd>
 <dt><a href="#liste_nb_premiers_strict_jusqua">liste_nb_premiers_strict_jusqua(borneSup)</a></dt>
 <dd><p>Retourne la liste des nombres premiers inférieurs à N N&lt;300 N exclu</p>
 </dd>
@@ -545,9 +561,6 @@ max est inclu.</p>
 <dt><a href="#tab_C_L">tab_C_L(tab_entetes_colonnes, tab_entetes_lignes, tab_lignes)</a></dt>
 <dd><p>Crée un tableau avec un nombre de lignes et de colonnes déterminées par la longueur des tableaux des entetes passés en paramètre
 Les contenus sont en mode maths par défaut, il faut donc penser à remplir les tableaux en utilisant éventuellement la commande \text{}</p>
-</dd>
-<dt><a href="#d3jsTests">d3jsTests(id_du_div)</a></dt>
-<dd><p>Pour les tests de la bibliothèque d3.js</p>
 </dd>
 <dt><a href="#warn_message">warn_message(texte, couleur, titre)</a></dt>
 <dd><p>Renvoie un encart sur fond d&#39;alert semantic ui en HTML ou dans un cadre bclogo en LaTeX avec le texte</p>
@@ -574,25 +587,199 @@ Les contenus sont en mode maths par défaut, il faut donc penser à remplir les 
 
 ## Triangles
 Classe Triangles - Méthodes utiles pour les triangles *  
-
-* Choisi un nom au hasard dans un tableau statique
-* La méthode getNom() permet de récupérer ce nom et fournit un string en mode maths. Si le triangle se nomme AGE, alors getNom() renvoit un tableau de 5 éléments $ ; A ; G ; E et $, les $ traduisent le mode maths
-* Pour l'exemple le triangle se nomme AGE
-* La méthode getCotes() renvoie un tableau contenant les noms des segments des côtés du triangle en mode maths. [AG], [GE] et [EA] dans cet ordre.
-* La méthode getLongueurs() renvoie un tableau contenant les noms des longueurs des côtés du triangle en mode maths. AG, GE et EA dans cet ordre.
-* La méthode getLongueursValeurs() renvoie un tableau contenant les valeurs des longueurs des côtés du triangle.
-* La méthode getAngles() renvoie un tableau contenant les noms des angles du triangle en mode maths. AGE, GEA et EAG dans cet ordre.
-* La méthode getAnglesValeurs() renvoie un tableau contenant les valeurs des angles du triangle.
-* La méthode getSommets() renvoie un tableau contenant les noms des sommets du triangle en mode maths. A, G et E dans cet ordre.
-* La méthode getPerimetre() renvoie le périmètre du triangle
-* La méthode isTrueTriangleLongueurs() renvoie un booléen si le triangle définit à partir des longueurs est un vrai triangle non plat.
-* La méthode isPlatTriangleLongueurs() renvoie un booléen si le triangle définit à partir des longueurs est un triangle plat.
-* La méthode isTrueTriangleAngles() renvoie un booléen si le triangle définit à partir des angles existe et n'est pas un triangle plat.
-* La méthode isPlatTriangleAngles() renvoie un booléen si le triangle définit à partir des angles existe et est un triangle plat.
-* La méthode isQuelconque() renvoie  un booléen si le triangle définit à partir des angles ou des longueurs existe et est quelconque. Non Finalisée
+* @param {number} l1 une des longueurs du triangle 
+* @param {number} l2 une des longueurs du triangle 
+* @param {number} l3 une des longueurs du triangle 
+* @param {number} a1 un des angles du triangle
+* @param {number} a2 un des angles du triangle
+* @param {number} a3  un des angles du triangle
 
 **Kind**: global class  
 **Author**: Sébastien Lozano  
+
+* [Triangles](#Triangles)
+    * _instance_
+        * [.nom](#Triangles+nom)
+    * _inner_
+        * [~getNom()](#Triangles..getNom) ⇒ <code>string</code>
+        * [~getCotes()](#Triangles..getCotes) ⇒ <code>array</code>
+        * [~getLongueurs()](#Triangles..getLongueurs) ⇒ <code>array</code>
+        * [~getLongueursValeurs()](#Triangles..getLongueursValeurs) ⇒ <code>array</code>
+        * [~getAngles()](#Triangles..getAngles) ⇒ <code>array</code>
+        * [~getAnglesValeurs()](#Triangles..getAnglesValeurs) ⇒ <code>array</code>
+        * [~getSommets()](#Triangles..getSommets) ⇒ <code>array</code>
+        * [~getPerimetre()](#Triangles..getPerimetre) ⇒ <code>array</code>
+        * [~isTrueTriangleLongueurs()](#Triangles..isTrueTriangleLongueurs) ⇒ <code>array</code>
+        * [~isPlatTriangleLongueurs()](#Triangles..isPlatTriangleLongueurs) ⇒ <code>array</code>
+        * [~isTrueTriangleAngles()](#Triangles..isTrueTriangleAngles) ⇒ <code>array</code>
+        * [~isPlatTriangleAngles()](#Triangles..isPlatTriangleAngles) ⇒ <code>array</code>
+        * [~isQuelconque()](#Triangles..isQuelconque)
+
+<a name="Triangles+nom"></a>
+
+### triangles.nom
+**Kind**: instance property of [<code>Triangles</code>](#Triangles)  
+**Properties**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| nom | <code>string</code> | nom du triangle, tiré au hasard dans un tableau |
+
+<a name="Triangles..getNom"></a>
+
+### Triangles~getNom() ⇒ <code>string</code>
+**Kind**: inner method of [<code>Triangles</code>](#Triangles)  
+**Returns**: <code>string</code> - Renvoie le nom du triangle tiré au hasard 
+* les strings sont EN MODE MATHS le premier caractère du string est un $  
+**Example**  
+```js
+si triangle est une instance de la classe Triangle() triangle.getNom() renvoie le string '$AMI$' si AMI est le nom tiré au hasard 
+```
+<a name="Triangles..getCotes"></a>
+
+### Triangles~getCotes() ⇒ <code>array</code>
+**Kind**: inner method of [<code>Triangles</code>](#Triangles)  
+**Returns**: <code>array</code> - Renvoie un tableau contenant le nom des côtés, segments, du triangle tiré au hasard
+* les strings sont EN MODE MATHS le premier caractère du string est un $  
+**Example**  
+```js
+si triangle est une instance de la classe Triangle() triangle.getCotes() renvoie le tableau de strings ['$[AM]$','$[MI]$','$[IA]$'] dans cet ordre si AMI est le nom tiré au hasard  
+```
+<a name="Triangles..getLongueurs"></a>
+
+### Triangles~getLongueurs() ⇒ <code>array</code>
+**Kind**: inner method of [<code>Triangles</code>](#Triangles)  
+**Returns**: <code>array</code> - Renvoie un tableau contenant le nom des longueurs des côtés du triangle tiré au hasard
+* les strings sont EN MODE MATHS le premier caractère du string est un $  
+**Example**  
+```js
+si triangle est une instance de la classe Triangle() triangle.getCotes() renvoie le tableau de strings ['$AM$','$MI$','$IA$'] dans cet ordre si AMI est le nom tiré au hasard  
+```
+<a name="Triangles..getLongueursValeurs"></a>
+
+### Triangles~getLongueursValeurs() ⇒ <code>array</code>
+**Kind**: inner method of [<code>Triangles</code>](#Triangles)  
+**Returns**: <code>array</code> - Renvoie un tableau avec les valeurs des longueurs des côtés du triangle passées en paramètre à l'instance de la classe  
+<a name="Triangles..getAngles"></a>
+
+### Triangles~getAngles() ⇒ <code>array</code>
+**Kind**: inner method of [<code>Triangles</code>](#Triangles)  
+**Returns**: <code>array</code> - Renvoie un tableau de strings avec les noms des angles du triangle.
+* les strings sont EN MODE MATHS le premier caractère du string est un $  
+<a name="Triangles..getAnglesValeurs"></a>
+
+### Triangles~getAnglesValeurs() ⇒ <code>array</code>
+**Kind**: inner method of [<code>Triangles</code>](#Triangles)  
+**Returns**: <code>array</code> - Renvoie un tableau avec les valeurs des angles du triangle passées en paramètre à l'instance de la classe  
+<a name="Triangles..getSommets"></a>
+
+### Triangles~getSommets() ⇒ <code>array</code>
+**Kind**: inner method of [<code>Triangles</code>](#Triangles)  
+**Returns**: <code>array</code> - Renvoie un tableau de strings avec les noms des sommets du triangle.
+* les strings sont EN MODE MATHS le premier caractère du string est un $  
+<a name="Triangles..getPerimetre"></a>
+
+### Triangles~getPerimetre() ⇒ <code>array</code>
+**Kind**: inner method of [<code>Triangles</code>](#Triangles)  
+**Returns**: <code>array</code> - Renvoie le périmètre de l'instance de la classe Triangle() avec les valeurs des longueurs des côtés du triangle passées en paramètre à l'instance  
+**Example**  
+```js
+let triangle = new Triangle();
+* triangle.l1 = 2;
+* triangle.l2 = 3;
+* triangle.l3 = 4
+* triangle.getPerimetre() renvoie 9
+```
+<a name="Triangles..isTrueTriangleLongueurs"></a>
+
+### Triangles~isTrueTriangleLongueurs() ⇒ <code>array</code>
+**Kind**: inner method of [<code>Triangles</code>](#Triangles)  
+**Returns**: <code>array</code> - Renvoie un booleen selon que les trois longueurs passées à l'instance de la classe forment un vrai triangle ou non  
+**Example**  
+```js
+let triangle = new Triangle();
+* triangle.l1 = 2;
+* triangle.l2 = 3;
+* triangle.l3 = 7
+* triangle.isTrueTriangleLongueurs() renvoie false
+```
+**Example**  
+```js
+let triangle = new Triangle();
+* triangle.l1 = 2;
+* triangle.l2 = 3;
+* triangle.l3 = 4
+* triangle.isTrueTriangleLongueurs() renvoie true
+```
+<a name="Triangles..isPlatTriangleLongueurs"></a>
+
+### Triangles~isPlatTriangleLongueurs() ⇒ <code>array</code>
+**Kind**: inner method of [<code>Triangles</code>](#Triangles)  
+**Returns**: <code>array</code> - Renvoie un booleen selon que les trois longueurs passées à l'instance de la classe forment un triangle plat ou non  
+**Example**  
+```js
+let triangle = new Triangle();
+* triangle.l1 = 2;
+* triangle.l2 = 3;
+* triangle.l3 = 5
+* triangle.isTrueTriangleLongueurs() renvoie true
+```
+**Example**  
+```js
+let triangle = new Triangle();
+* triangle.l1 = 2;
+* triangle.l2 = 3;
+* triangle.l3 = 4
+* triangle.isTrueTriangleLongueurs() renvoie false
+```
+<a name="Triangles..isTrueTriangleAngles"></a>
+
+### Triangles~isTrueTriangleAngles() ⇒ <code>array</code>
+**Kind**: inner method of [<code>Triangles</code>](#Triangles)  
+**Returns**: <code>array</code> - Renvoie un booleen selon que les trois angles passés à l'instance de la classe forment un vrai triangle ou non  
+**Example**  
+```js
+let triangle = new Triangle();
+* triangle.a1 = 100;
+* triangle.a2 = 40;
+* triangle.a3 = 50
+* triangle.isTrueTriangleAngles() renvoie false
+```
+**Example**  
+```js
+let triangle = new Triangle();
+* triangle.a1 = 80;
+* triangle.a2 = 40;
+* triangle.a3 = 60
+* triangle.isTrueTriangleAngles() renvoie true
+```
+<a name="Triangles..isPlatTriangleAngles"></a>
+
+### Triangles~isPlatTriangleAngles() ⇒ <code>array</code>
+**Kind**: inner method of [<code>Triangles</code>](#Triangles)  
+**Returns**: <code>array</code> - Renvoie un booleen selon que les trois angles passés à l'instance de la classe forment un triangle plat ou non  
+**Example**  
+```js
+let triangle = new Triangle();
+* triangle.a1 = 0;
+* triangle.a2 = 0;
+* triangle.a3 = 180
+* triangle.isTrueTriangleAngles() renvoie true
+```
+**Example**  
+```js
+let triangle = new Triangle();
+* triangle.a1 = 80;
+* triangle.a2 = 40;
+* triangle.a3 = 60
+* triangle.isTrueTriangleAngles() renvoie false
+```
+<a name="Triangles..isQuelconque"></a>
+
+### Triangles~isQuelconque()
+Méthode non finalisée
+
+**Kind**: inner method of [<code>Triangles</code>](#Triangles)  
 <a name="Relatif"></a>
 
 ## Relatif
@@ -606,7 +793,11 @@ Classe Relatif - Méthodes utiles sur les relatifs
     * [~getSigneNumber()](#Relatif..getSigneNumber) ⇒ <code>array</code>
     * [~getSigneString()](#Relatif..getSigneString) ⇒ <code>array</code>
     * [~getSigneProduitNumber(...n)](#Relatif..getSigneProduitNumber) ⇒ <code>number</code>
-    * [~getSigneProduitString(...n)](#Relatif..getSigneProduitString) ⇒ <code>number</code>
+    * [~getSigneProduitString(...n)](#Relatif..getSigneProduitString) ⇒ <code>string</code>
+    * [~getCardNegatifs(...n)](#Relatif..getCardNegatifs) ⇒ <code>string</code>
+    * [~orth_facteurs_négatifs(n)](#Relatif..orth_facteurs_négatifs) ⇒
+    * [~setRegleSigneProduit(...n)](#Relatif..setRegleSigneProduit) ⇒ <code>string</code>
+    * [~setRegleSigneQuotient(...num, ...den)](#Relatif..setRegleSigneQuotient) ⇒ <code>string</code>
 
 <a name="new_Relatif_new"></a>
 
@@ -619,27 +810,35 @@ Classe Relatif - Méthodes utiles sur les relatifs
 <a name="Relatif..getSigneNumber"></a>
 
 ### Relatif~getSigneNumber() ⇒ <code>array</code>
-Récupère le signe de chaque relatif déclaré dans le paramètre du reste relatifs, 
-Si 0 fait partie des relatifs on renvoie une erreur
+* Récupère le signe de chaque relatif déclaré dans le paramètre du reste relatifs, 
+* Si 0 fait partie des relatifs on renvoie une erreur
 
 **Kind**: inner method of [<code>Relatif</code>](#Relatif)  
-**Returns**: <code>array</code> - renvoie un tableau de -1 ou 1  
+**Returns**: <code>array</code> - Renvoie un tableau de -1 ou 1  
+**Example**  
+```js
+getSigneNumber(-1,-2,8,-9,4) renvoie [-1,-1,1,-1,1]
+```
 <a name="Relatif..getSigneString"></a>
 
 ### Relatif~getSigneString() ⇒ <code>array</code>
-Récupère le signe de chaque relatif déclaré dans le paramètre du reste relatifs
+* Récupère le signe de chaque relatif déclaré dans le paramètre du reste relatifs
 
 **Kind**: inner method of [<code>Relatif</code>](#Relatif)  
-**Returns**: <code>array</code> - renvoie un tableau de strings valant 'négatif' ou 'positif'  
+**Returns**: <code>array</code> - Renvoie un tableau de strings valant 'négatif' ou 'positif'  
+**Example**  
+```js
+getSigneNumber(-1,-2,8,-9,4) renvoie le tableau de strings [négatif,négatif,positif,négatif,positif]
+```
 <a name="Relatif..getSigneProduitNumber"></a>
 
 ### Relatif~getSigneProduitNumber(...n) ⇒ <code>number</code>
 **Kind**: inner method of [<code>Relatif</code>](#Relatif)  
-**Returns**: <code>number</code> - le signe du produit 1 ou -1  
+**Returns**: <code>number</code> - Renvoie le signe du produit des nombres de cette liste. 1 ou -1  
 
 | Param | Type | Description |
 | --- | --- | --- |
-| ...n | <code>any</code> | deux ou plus de nombres relatifs |
+| ...n | <code>any</code> | une liste de deux ou plus de nombres relatifs |
 
 **Example**  
 ```js
@@ -647,63 +846,154 @@ getSigneProduitNumber(1,-4,-7) renvoie 1
 ```
 <a name="Relatif..getSigneProduitString"></a>
 
-### Relatif~getSigneProduitString(...n) ⇒ <code>number</code>
+### Relatif~getSigneProduitString(...n) ⇒ <code>string</code>
 **Kind**: inner method of [<code>Relatif</code>](#Relatif)  
-**Returns**: <code>number</code> - le signe du produit 1 ou -1  
+**Returns**: <code>string</code> - Renvoie un string désignant le signe du produit des nombres de cette liste. postif1 ou négatif  
 
 | Param | Type | Description |
 | --- | --- | --- |
-| ...n | <code>any</code> | deux ou plus de nombres relatifs |
+| ...n | <code>any</code> | une liste de deux ou plus de nombres relatifs |
 
 **Example**  
 ```js
-getSigneProduitNumber(1,-4,-7) renvoie 1
+getSigneProduitNumber(1,-4,-7) renvoie le string positif
 ```
-<a name="Fraction"></a>
+<a name="Relatif..getCardNegatifs"></a>
 
-## Fraction
+### Relatif~getCardNegatifs(...n) ⇒ <code>string</code>
+**Kind**: inner method of [<code>Relatif</code>](#Relatif)  
+**Returns**: <code>string</code> - Renvoie le nombre d'éléments négatifs des nombres de cette liste.
+* la liste d'entiers doit être passé dans un tableau  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| ...n | <code>any</code> | une liste de deux ou plus de nombres relatifs |
+
+**Example**  
+```js
+getCardNegatifs([1,-4,-7]) renvoie 2
+```
+**Example**  
+```js
+getCardNegatifs([4,-5,7,7,-8,-9]) renvoie 3
+```
+<a name="Relatif..orth_facteurs_négatifs"></a>
+
+### Relatif~orth\_facteurs\_négatifs(n) ⇒
+Fonction locale
+
+**Kind**: inner method of [<code>Relatif</code>](#Relatif)  
+**Returns**: un string au singulier ou au pluriel  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| n | <code>integer</code> | un entier désignant le cardinal de facteurs négatifs dans un produit |
+
+**Example**  
+```js
+orth_facteurs_negatifs(0) ou orth_facteurs_negatifs(1) renvoie 'facteur negatif'
+```
+**Example**  
+```js
+orth_facteurs_negatifs(7) renvoie 'facteurs negatifs'
+```
+<a name="Relatif..setRegleSigneProduit"></a>
+
+### Relatif~setRegleSigneProduit(...n) ⇒ <code>string</code>
+**Kind**: inner method of [<code>Relatif</code>](#Relatif)  
+**Returns**: <code>string</code> - Renvoie la règle qui permet de justifier le signe d'un produit de relatifs adaptée à la liste passée en paramètre.  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| ...n | <code>any</code> | une liste de deux ou plus de nombres relatifs qui constituent les facteurs du produit |
+
+**Example**  
+```js
+setRegleProduitFacteurs([1,-2,-8,5]) renvoie le string 'Il y a 2 facteurs négatifs, le nombre de facteurs négatifs est pair donc le produit est positif.'
+```
+<a name="Relatif..setRegleSigneQuotient"></a>
+
+### Relatif~setRegleSigneQuotient(...num, ...den) ⇒ <code>string</code>
+**Kind**: inner method of [<code>Relatif</code>](#Relatif)  
+**Returns**: <code>string</code> - Renvoie la règle qui permet de justifier le signe d'un produit de relatifs adaptée à la liste passée en paramètre.  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| ...num | <code>any</code> | une liste de deux ou plus de nombres relatifs qui constituent les facteurs du numérateur |
+| ...den | <code>any</code> | une liste de deux ou plus de nombres relatifs qui constituent les facteurs du dénominateur |
+
+**Example**  
+```js
+setRegleProduitQuotient([1,-2],[-8,5]) renvoie le string 'La somme des facteurs négatifs du numérateur et des facteurs négatifs du dénominateur vaut 2, ce nombre est pair donc le quotient est positif.'
+```
+<a name="ListeFraction"></a>
+
+## ListeFraction
 Classe Fraction - Méthodes utiles sur les fractions
 
 **Kind**: global class  
 **Author**: Sébastien Lozano  
 
-* [Fraction](#Fraction)
-    * [~sortFractions(...fractions)](#Fraction..sortFractions) ⇒ <code>array</code>
-    * [~ppcm(n)](#Fraction..ppcm) ⇒ <code>number</code>
-    * [~reduceSameDenominateur(...fractions)](#Fraction..reduceSameDenominateur) ⇒ <code>array</code>
+* [ListeFraction](#ListeFraction)
+    * [~sortFractions(...fractions)](#ListeFraction..sortFractions) ⇒ <code>array</code>
+    * [~ppcm(n)](#ListeFraction..ppcm) ⇒ <code>number</code>
+    * [~reduceSameDenominateur(...fractions)](#ListeFraction..reduceSameDenominateur) ⇒ <code>array</code>
+    * [~fraction_simplifiee()](#ListeFraction..fraction_simplifiee) ⇒
 
-<a name="Fraction..sortFractions"></a>
+<a name="ListeFraction..sortFractions"></a>
 
-### Fraction~sortFractions(...fractions) ⇒ <code>array</code>
-**Kind**: inner method of [<code>Fraction</code>](#Fraction)  
-**Returns**: <code>array</code> - renvoie un tableau de num et den triés selon la croissance des quotients [[n_frac_min,d_frac_min],...,[n_frac_max,d_frac_max]]  
+### ListeFraction~sortFractions(...fractions) ⇒ <code>array</code>
+**Kind**: inner method of [<code>ListeFraction</code>](#ListeFraction)  
+**Returns**: <code>array</code> - renvoie un tableau avec les numérateurs et les dénominateurs triés selon la croissance des quotients [n_frac_min,d_frac_min,...,n_frac_max,d_frac_max]  
 
 | Param | Type | Description |
 | --- | --- | --- |
-| ...fractions | <code>any</code> | contient la liste des num et den dans l'ordre n1,d1,n2,d2, ... de deux ou plus de fractions |
+| ...fractions | <code>any</code> | contient la liste des numérateurs et denominateurs dans l'ordre n1,d1,n2,d2, ... de deux ou plus de fractions |
 
-<a name="Fraction..ppcm"></a>
+**Example**  
+```js
+sortFraction(1,2,1,5,1,4,1,3) renvoie [1,5,1,4,1,3,1,2] 
+```
+<a name="ListeFraction..ppcm"></a>
 
-### Fraction~ppcm(n) ⇒ <code>number</code>
+### ListeFraction~ppcm(n) ⇒ <code>number</code>
 fonction locale pour trouver le ppcm d'un nombre indeterminé d'entiers
 
-**Kind**: inner method of [<code>Fraction</code>](#Fraction)  
+**Kind**: inner method of [<code>ListeFraction</code>](#ListeFraction)  
 **Returns**: <code>number</code> - renvoie le ppcm des nombres entiers passés dans le paramètre du reste n  
 
 | Param | Type | Description |
 | --- | --- | --- |
-| n | <code>integer</code> | parametre du reste contenant une liste d'entiers |
+| n | <code>integer</code> | parametre du reste contenant une liste d'entiers * la liste d'entiers doit être passé dans un tableau |
 
-<a name="Fraction..reduceSameDenominateur"></a>
+**Example**  
+```js
+ppcm(2,6,4,15) renvoie 60
+```
+<a name="ListeFraction..reduceSameDenominateur"></a>
 
-### Fraction~reduceSameDenominateur(...fractions) ⇒ <code>array</code>
-**Kind**: inner method of [<code>Fraction</code>](#Fraction)  
-**Returns**: <code>array</code> - renvoie un tableau de num et den avec le même denom dans l'ordre initial  
+### ListeFraction~reduceSameDenominateur(...fractions) ⇒ <code>array</code>
+**Kind**: inner method of [<code>ListeFraction</code>](#ListeFraction)  
+**Returns**: <code>array</code> - renvoie un tableau de numérateurs et de dénominateurs avec le même dénominateur dans l'ordre initial.
+* Le dénominateur choisi est toujours le ppcm
+* Les fractions ne sont pas réduites  
 
 | Param | Type | Description |
 | --- | --- | --- |
-| ...fractions | <code>any</code> | contient la liste des num et den dans l'ordre n1,d1,n2,d2, ... de deux ou plus de fractions |
+| ...fractions | <code>any</code> | contient la liste des numérateurs et des dénominateurs dans l'ordre n1,d1,n2,d2, ... de deux ou plus de fractions |
 
+**Example**  
+```js
+reduceSameDenominateur(1,2,1,5,2,3) renvoie [15,30,6,30,20,30]
+```
+<a name="ListeFraction..fraction_simplifiee"></a>
+
+### ListeFraction~fraction\_simplifiee() ⇒
+**ATTENTION Fonction clonée dans la boîte à outils**
+
+**Kind**: inner method of [<code>ListeFraction</code>](#ListeFraction)  
+**Returns**: Retourne le numérateur et le dénominateur de la fraction passée en argument sous la forme (numérateur,dénominateur)réduite au maximum dans un tableau [numérateur,dénominateur]  
+**Author**: Rémi Angot  
 <a name="epsilon"></a>
 
 ## epsilon
@@ -718,6 +1008,18 @@ fonctions de comparaison pour les nombres en virgule flottante afin d'éviter le
 | b | <code>number</code> | deuxième nombre |
 | tolerance | <code>number</code> | seuil positif en dessous duquel une valeur est considérée comme nulle valeur de tolérance par défaut : 0.000001 = constante epsilon définie ci-dessous. |
 
+<a name="nomsPossibles"></a>
+
+## nomsPossibles : <code>array</code>
+liste de noms possibles pour un triangle
+
+**Kind**: global constant  
+<a name="denominateurs_amis"></a>
+
+## denominateurs\_amis : <code>array</code>
+tableau de tableaux de dénominateurs qui vont bien ensemble pour les calculs
+
+**Kind**: global constant  
 <a name="liste_de_question_to_contenu"></a>
 
 ## liste\_de\_question\_to\_contenu(argument)
@@ -1129,6 +1431,7 @@ Renvoit le PPCM de deux nombres
 
 ## fraction\_simplifiee()
 Retourne le numérateur et le dénominateur de la fraction passée en argument sous la forme (numérateur,dénominateur)réduite au maximum dans un tableau [numérateur,dénominateur]
+* **ATTENTION Fonction clonée dans la classe Fraction()**
 
 **Kind**: global function  
 **Auteur**: Rémi Angot  
@@ -1226,17 +1529,17 @@ prend une liste de nombres relatifs et la retourne avec les positifs au début e
 | --- | --- | --- |
 | liste | <code>array</code> | la liste de nombres à trier |
 
-<a name="polygone"></a>
+<a name="creerNomDePolygone"></a>
 
-## polygone()
+## creerNomDePolygone()
 Créé un string de nbsommets caractères dans l'ordre alphabétique et en majuscule qui ne soit pas dans la liste donnée en 2e argument
 
 **Kind**: global function  
 **Auteur**: Rémi Angot  
-<a name="est_deja_donne"></a>
+<a name="possedeUnCaractereInterdit"></a>
 
-## est\_deja\_donne()
-Vérifie dans une liste si un élément commence par premiersommet et renvoit true si c'est le cas
+## possedeUnCaractereInterdit()
+Vérifie dans un texte si un de ses caractères appartient à une liste à éviter
 
 **Kind**: global function  
 **Auteur**: Rémi Angot  
@@ -1989,6 +2292,28 @@ Utilise pgfplots pour tracer la courbe représentative de f dans le repère avec
 | --- | --- |
 | string | expression de fonction |
 
+<a name="MatriceCarree"></a>
+
+## MatriceCarree()
+Classe MatriceCarree
+
+**Kind**: global function  
+**Auteur**: Jean-Claude Lhote  
+<a name="determinant"></a>
+
+## determinant()
+Méthode : Calcule le déterminant de la matrice carrée
+
+**Kind**: global function  
+**Auteur**: Jean-Claude Lhote  
+<a name="matrice_reduite"></a>
+
+## matrice\_reduite()
+Méthode : m=M.matrice_reduite(l,c) retourne une nouvelle matrice obtenue à partir de la matrice M (carrée) en enlevant la ligne l et la colonne c
+(Utilisée dans le calcul du déterminant d'une matrice carrée.)
+
+**Kind**: global function  
+**Auteur**: Jean-Claude Lhote  
 <a name="resol_sys_lineaire_2x2"></a>
 
 ## resol\_sys\_lineaire\_2x2()
@@ -1999,7 +2324,7 @@ Fonction qui retourne les coefficients a et b de f(x)=ax²+bx+c à partir des do
 <a name="resol_sys_lineaire_3x3"></a>
 
 ## resol\_sys\_lineaire\_3x3()
-Fonction qui retourne les coefficients a, b et c de f(x)=ax^3 + bx² + cx + d à partir des données de x1,x2,x3,f(x1),f(x2),f(x3) et d.
+Fonction qui retourne les coefficients a, b et c de f(x)=ax^3 + bx² + cx + d à partir des données de x1,x2,x3,f(x1),f(x2),f(x3) et d (entiers !)
 sous forme de fraction irréductible. Si pas de solution (déterminant nul) alors retourne [[0,0],[0,0],[0,0]]
 
 **Kind**: global function  
@@ -2018,6 +2343,13 @@ sont des entiers compris eux aussi entre -10 et 10
 ## cherche\_min\_max\_f()
 Fonction qui cherche les minimas et maximas d'une fonction polynomiale f(x)=ax^3 + bx² + cx + d
 retourne [] si il n'y en a pas, sinon retourne [[x1,f(x1)],[x2,f(x2)] ne précise pas si il s'agit d'un minima ou d'un maxima.
+
+**Kind**: global function  
+**Auteur**: Jean-Claude Lhote  
+<a name="cherche_polynome_deg3_a_extrema_fixes"></a>
+
+## cherche\_polynome\_deg3\_a\_extrema\_fixes()
+retourne les coefficients d'un polynome de degré 3 dont la dérivée s'annule en  x1 et x2 et tel que f(x1)=y1 et f(x2)=y2.
 
 **Kind**: global function  
 **Auteur**: Jean-Claude Lhote  
@@ -2443,6 +2775,19 @@ détecte si le navigateur et safari ou chrome et renvoie un booléen
 
 **Kind**: global function  
 **Author**: Sébastien Lozano  
+<a name="premierMultipleSuperieur"></a>
+
+## premierMultipleSuperieur(k, n)
+Retourne la liste des nombres premiers inférieurs à N N<300 N exclu
+
+**Kind**: global function  
+**Author**: Rémi Angot  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| k | <code>integer</code> | On cherchera un multiple de k |
+| n | <code>integer</code> | Ce multiple sera supérieur ou égal à n |
+
 <a name="liste_nb_premiers_strict_jusqua"></a>
 
 ## liste\_nb\_premiers\_strict\_jusqua(borneSup)
@@ -2508,18 +2853,6 @@ Les contenus sont en mode maths par défaut, il faut donc penser à remplir les 
 | tab_entetes_colonnes | <code>array</code> | contient les entetes des colonnes |
 | tab_entetes_lignes | <code>array</code> | contient les entetes des lignes |
 | tab_lignes | <code>array</code> | contient les elements de chaque ligne |
-
-<a name="d3jsTests"></a>
-
-## d3jsTests(id_du_div)
-Pour les tests de la bibliothèque d3.js
-
-**Kind**: global function  
-**Author**: Sébastien Lozano  
-
-| Param | Type |
-| --- | --- |
-| id_du_div | <code>string</code> | 
 
 <a name="warn_message"></a>
 

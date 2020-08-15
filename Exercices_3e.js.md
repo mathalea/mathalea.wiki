@@ -72,12 +72,6 @@ ON LAISSE LA PIROUETTE DE DETECTION DU USERAGENT EN COMMENTAIRE EN ATTENDANT DE 
 <dd><p>3F12 Notion de fonction - Vocabulaire
 Déterminer à partir de plusieurs modes de représentation l&#39;image d&#39;un nombre</p>
 </dd>
-<dt><a href="#svglibs">svglibs()</a></dt>
-<dd><p>3F-test test de la bibliotheque d3.js</p>
-</dd>
-<dt><a href="#tester_des_fonctions">tester_des_fonctions()</a></dt>
-<dd><p>3Tests tests de fonctions</p>
-</dd>
 <dt><a href="#DivisionEuclidienne_multiplesDiviseurs_Criteres">DivisionEuclidienne_multiplesDiviseurs_Criteres()</a></dt>
 <dd><p>3A10 - Division Euclidienne; diviseurs, multiples, critères de divisibilité
 Exercice bilan</p>
@@ -164,6 +158,8 @@ La fonction est un polynome de degré 1, 2 ou 3 et les nombres des questions ne 
 <dt><a href="#Problemes_Thales">Problemes_Thales()</a></dt>
 <dd><p>Banque de problèmes utilisant le théorème de Thalès et différentes propriétés de géométrie</p>
 </dd>
+<dt><a href="#TrianglesSemblables">TrianglesSemblables()</a></dt>
+<dd></dd>
 </dl>
 
 <a name="fonctions_probabilite2"></a>
@@ -271,18 +267,6 @@ Résoudre une équation de type x²=a
 
 **Kind**: global function  
 **Author**: Sébastien LOZANO  
-<a name="svglibs"></a>
-
-## svglibs()
-3F-test test de la bibliotheque d3.js
-
-**Kind**: global function  
-<a name="tester_des_fonctions"></a>
-
-## tester\_des\_fonctions()
-3Tests tests de fonctions
-
-**Kind**: global function  
 <a name="DivisionEuclidienne_multiplesDiviseurs_Criteres"></a>
 
 ## DivisionEuclidienne\_multiplesDiviseurs\_Criteres()
@@ -395,3 +379,8 @@ Banque de problèmes utilisant le théorème de Thalès et différentes proprié
 
 **Kind**: global function  
 **Auteur**: Rémi Angot  
+<a name="TrianglesSemblables"></a>
+
+## TrianglesSemblables()
+**Kind**: global function  
+**Auteur**: Jean-Claude Lhote  

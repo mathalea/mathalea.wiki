@@ -149,6 +149,30 @@ Plusieurs niveaux 2, 3 ou 4 factieurs, un quotient de 2 nombres, 1  nombre sur u
 <dd><p>Problèmes additifs et de comparaion sur les rationnels
 4C25-0</p>
 </dd>
+<dt><a href="#Exploiter_representation_graphique">Exploiter_representation_graphique()</a></dt>
+<dd><p>Problème avec lecture de représentation graphique d&#39;une fonction</p>
+</dd>
+<dt><a href="#Tester_si_un_nombre_est_solution_d_une_equation">Tester_si_un_nombre_est_solution_d_une_equation()</a></dt>
+<dd><p>Tester si un nombre est solution d&#39;une équation</p>
+<ul>
+<li>4L14-0</li>
+<li>adaptation de l&#39;exo 5L14 de Rémi Angot</li>
+</ul>
+</dd>
+<dt><a href="#Tester_si_un_nombre_est_solution_d_une_equation_deg1">Tester_si_un_nombre_est_solution_d_une_equation_deg1()</a></dt>
+<dd><p>Tester si un nombre est solution d&#39;une équation degré 1</p>
+<ul>
+<li>4L14-1</li>
+<li>adaptation de l&#39;exo 5L14 de Rémi Angot</li>
+</ul>
+</dd>
+<dt><a href="#Tester_si_un_nombre_est_solution_d_une_equation_deg2">Tester_si_un_nombre_est_solution_d_une_equation_deg2()</a></dt>
+<dd><p>Tester si un nombre est solution d&#39;une équation degré 2</p>
+<ul>
+<li>4L14-1</li>
+<li>adaptation de l&#39;exo 5L14 de Rémi Angot</li>
+</ul>
+</dd>
 </dl>
 
 <a name="Exercice_trouver_l_inverse"></a>
@@ -380,6 +404,40 @@ Encadrer par des puissances de 10
 ## Problemes\_additifs\_fractions()
 Problèmes additifs et de comparaion sur les rationnels
 4C25-0
+
+**Kind**: global function  
+**Author**: Sébastien Lozano  
+<a name="Exploiter_representation_graphique"></a>
+
+## Exploiter\_representation\_graphique()
+Problème avec lecture de représentation graphique d'une fonction
+
+**Kind**: global function  
+**Auteur**: Rémi Angot  
+<a name="Tester_si_un_nombre_est_solution_d_une_equation"></a>
+
+## Tester\_si\_un\_nombre\_est\_solution\_d\_une\_equation()
+Tester si un nombre est solution d'une équation
+* 4L14-0
+* adaptation de l'exo 5L14 de Rémi Angot
+
+**Kind**: global function  
+**Author**: Sébastien Lozano  
+<a name="Tester_si_un_nombre_est_solution_d_une_equation_deg1"></a>
+
+## Tester\_si\_un\_nombre\_est\_solution\_d\_une\_equation\_deg1()
+Tester si un nombre est solution d'une équation degré 1
+* 4L14-1
+* adaptation de l'exo 5L14 de Rémi Angot
+
+**Kind**: global function  
+**Author**: Sébastien Lozano  
+<a name="Tester_si_un_nombre_est_solution_d_une_equation_deg2"></a>
+
+## Tester\_si\_un\_nombre\_est\_solution\_d\_une\_equation\_deg2()
+Tester si un nombre est solution d'une équation degré 2
+* 4L14-1
+* adaptation de l'exo 5L14 de Rémi Angot
 
 **Kind**: global function  
 **Author**: Sébastien Lozano  
