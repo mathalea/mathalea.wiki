@@ -11,7 +11,7 @@
 <dd><p>Placer un point d&#39;abscisse entière</p>
 </dd>
 <dt><a href="#Questions_de_cours">Questions_de_cours()</a></dt>
-<dd><p>Questions statiques issues d&#39;un fichier Markdown </p>
+<dd><p>Questions statiques issues d&#39;un fichier Markdown</p>
 <p>Les thèmes sont des titres de niveaux 2</p>
 <p>suivies d&#39;une liste qui alterne question et réponse</p>
 </dd>
@@ -27,7 +27,7 @@
 <dt><a href="#Conversions_de_durees">Conversions_de_durees()</a></dt>
 <dd><p>Conversions de durées.</p>
 <ul>
-<li>1 : H vers min ou H ou min ou Hmin vers s </li>
+<li>1 : H vers min ou H ou min ou Hmin vers s</li>
 <li>2 : h vers j-h</li>
 <li>3 : s vers HMS</li>
 <li>4 : h vers semaines j h</li>
@@ -39,7 +39,7 @@
 <p>La partie décimale est 25, 75 ou un seul chiffre</p>
 </dd>
 <dt><a href="#Somme_de_durees">Somme_de_durees()</a></dt>
-<dd><p>Additions de durées de différents : </p>
+<dd><p>Additions de durées de différents :</p>
 <ul>
 <li>MS+MS=1hMS sans retenue sur les s</li>
 <li>MS+MS=1hMS avec retenue</li>
@@ -50,9 +50,9 @@
 </dd>
 <dt><a href="#Calculs_de_durees_ou_d_horaires">Calculs_de_durees_ou_d_horaires()</a></dt>
 <dd><p>Problèmes où il faut calculer la durée d&#39;un évèbement ou un horaire.
-Paramétrage possible : </p>
+Paramétrage possible :</p>
 <ul>
-<li>1 : calculs de durées </li>
+<li>1 : calculs de durées</li>
 <li>2 : calculer l&#39;heure de début</li>
 <li>3 : calculer l&#39;heure de fin</li>
 <li>4 : mélange des 3 types précédents</li>
@@ -75,7 +75,7 @@ Paramétrage possible : </p>
 <p>Par défaut ce sont les tables de 2 à 9 mais on peut choisir les tables que l&#39;on veut</p>
 </dd>
 <dt><a href="#Quatre_operations">Quatre_operations()</a></dt>
-<dd><p>Mélange équitable d&#39;additions, de soustractions, de multiplications et de divisions </p>
+<dd><p>Mélange équitable d&#39;additions, de soustractions, de multiplications et de divisions</p>
 <ul>
 <li>Niveau 1 Addition 2 chiffres + 1 chiffre, soustraction 2 chiffres - 1 chiffre, tables de 2 à 5</li>
 <li>Niveau 2 Addition 2 chiffres + 2 chiffres ne dépassant pas 100, soustraction dont le résultat est entre 11 et 19, tables de 6 à 9</li>
@@ -155,11 +155,11 @@ Paramétrage possible : </p>
 <dd><p>Écrire une fraction avec un nouveau dénominateur qui est un multiple de son dénominateur (ce multiple est inférieur à une valeur maximale de 11 par défaut)</p>
 </dd>
 <dt><a href="#Criteres_de_divisibilite">Criteres_de_divisibilite()</a></dt>
-<dd><p>Un nombre est-il divisible par : </p>
+<dd><p>Un nombre est-il divisible par :</p>
 <ul>
 <li>2, 5, 10 ?</li>
 <li>3, 9 ?</li>
-<li>2, 3, 5, 9, 10 ? </li>
+<li>2, 3, 5, 9, 10 ?</li>
 <li>2, 3, 5, 9, 10  et un autre nombre qui peut être 7, 13, 17, ou 19 ?</li>
 </ul>
 </dd>
@@ -225,13 +225,13 @@ et le nombre d&#39;objets qu&#39;on peut acheter avec z€.</p>
 </dd>
 <dt><a href="#Unites_de_volumes_et_de_capacite">Unites_de_volumes_et_de_capacite()</a></dt>
 <dd><p>Conversions d&#39;unités de volumes vers les unités de capacité ou inversement.</p>
-<p>Dans la correction, on passe systématiquement par l&#39;équivalence dm3 = L </p>
+<p>Dans la correction, on passe systématiquement par l&#39;équivalence dm3 = L</p>
 <ul>
 <li>1 : De dam3, m3, dm3, cm3 ou mm3 vers L ou inversement</li>
-<li>2 : </li>
-<li>3 : </li>
-<li>4 : </li>
-<li>5 : </li>
+<li>2 :</li>
+<li>3 :</li>
+<li>4 :</li>
+<li>5 :</li>
 <li>6 : Un mélange de toutes les conversions</li>
 <li>Paramètre supplémentaire : utiliser des nombres décimaux (par défaut tous les nombres sont entiers)</li>
 </ul>
@@ -254,16 +254,16 @@ et le nombre d&#39;objets qu&#39;on peut acheter avec z€.</p>
 </dd>
 <dt><a href="#Comparer_decimaux">Comparer_decimaux()</a></dt>
 <dd><p>Comparer deux nombres décimaux</p>
-<p>Les types de comparaisons sont : </p>
+<p>Les types de comparaisons sont :</p>
 <ul>
 <li>ab ? ba</li>
 <li>aa,bb ? aa,cc</li>
 <li>a,b  a,cc avec b&gt;c</li>
 <li>0,ab 0,ba</li>
 <li>0,a0b 0,b0a</li>
-<li>a,b a,b0    </li>
+<li>a,b a,b0</li>
 <li>0,0ab 0,0a0b</li>
-<li>a,bb  a,ccc avec b&gt;c    </li>
+<li>a,bb  a,ccc avec b&gt;c</li>
 <li>a+1,bb  a,cccc avec cccc&gt;bb</li>
 </ul>
 <p>aa, bb, cc correspondent à des nombres à 2 chiffres (ces 2 chiffres pouvant être distincts)</p>
@@ -295,7 +295,7 @@ et le nombre d&#39;objets qu&#39;on peut acheter avec z€.</p>
 <dt><a href="#Perimetre_aire_et_portions_de_disques">Perimetre_aire_et_portions_de_disques()</a></dt>
 <dd><p>3 figures sont données, 1 quart de disque, un demi-disque et un 3-quarts de disque</p>
 <ul>
-<li>1 : Calculer les périmètres </li>
+<li>1 : Calculer les périmètres</li>
 <li>2 : Calculer les aires</li>
 <li>3 : Calculer les périmètres et aires
 Pas de version LaTeX</li>
@@ -357,7 +357,7 @@ Pas de version LaTeX</li>
 <li>division par 6 à 9</li>
 <li>un 0 dans le quotient</li>
 </ul>
-<p>Niveau de difficulté 2 : </p>
+<p>Niveau de difficulté 2 :</p>
 <ul>
 <li>division par 11, 12, 15, 25</li>
 <li>division par 13,14,21,22,23 ou 24 et un 0 dans le quotient</li>
@@ -366,7 +366,7 @@ Pas de version LaTeX</li>
 </dd>
 <dt><a href="#Division_decimale">Division_decimale()</a></dt>
 <dd><p>Effectuer les divisions décimales suivantes et donner la valeur exacte de leur quotient.</p>
-<p>Niveau de difficulté 1 : </p>
+<p>Niveau de difficulté 1 :</p>
 <ul>
 <li>entier divisé par 4 quotient : xx,25 ou xx,75</li>
 <li>entier divisé par 8 quotient : x,125 ou x,375 ou x,625 ou x,875</li>
@@ -399,7 +399,7 @@ Pas de version LaTeX</li>
 </dd>
 <dt><a href="#Priorites">Priorites()</a></dt>
 <dd><p>Plusieurs type de calcul avec des entiers.</p>
-<p>Sans parenthèses :  </p>
+<p>Sans parenthèses :</p>
 <ul>
 <li>a+b*c</li>
 <li>a+b÷c</li>
@@ -414,7 +414,7 @@ Pas de version LaTeX</li>
 <li>a*b-c÷d</li>
 <li>a*b+c÷d</li>
 </ul>
-<p>Avec parenthèses : </p>
+<p>Avec parenthèses :</p>
 <ul>
 <li>a*(b-c)</li>
 <li>(a-b)*c</li>
@@ -463,14 +463,17 @@ Pas de version LaTeX</li>
 6G20 ; 5G20-1</p>
 </dd>
 <dt><a href="#Notation_segment_droite_demi_droite">Notation_segment_droite_demi_droite()</a></dt>
-<dd><p>Décrire segment, droite et demi-droite</p>
+<dd><p>Utiliser les notations des segments, droites et demi-droites</p>
+</dd>
+<dt><a href="#Description_segment_droite_demi_droite">Description_segment_droite_demi_droite()</a></dt>
+<dd><p>Utiliser les notations des segments, droites et demi-droites</p>
 </dd>
 <dt><a href="#Vocabulaire_des_triangles_6e">Vocabulaire_des_triangles_6e()</a></dt>
-<dd><p>Vocabulaire des triangles 
+<dd><p>Vocabulaire des triangles
 6G20</p>
 </dd>
 <dt><a href="#Vocabulaire_des_triangles_5e">Vocabulaire_des_triangles_5e()</a></dt>
-<dd><p>Vocabulaire des triangles 
+<dd><p>Vocabulaire des triangles
 5G20-1</p>
 </dd>
 <dt><a href="#LaTeX_static">LaTeX_static()</a></dt>
@@ -501,7 +504,7 @@ Placer un point d'abscisse entière
 <a name="Questions_de_cours"></a>
 
 ## Questions\_de\_cours()
-Questions statiques issues d'un fichier Markdown 
+Questions statiques issues d'un fichier Markdown
 
 Les thèmes sont des titres de niveaux 2
 
@@ -534,7 +537,7 @@ Placer un point d'abscisse décimale
 
 ## Conversions\_de\_durees()
 Conversions de durées.
-* 1 : H vers min ou H ou min ou Hmin vers s 
+* 1 : H vers min ou H ou min ou Hmin vers s
 * 2 : h vers j-h
 * 3 : s vers HMS
 * 4 : h vers semaines j h
@@ -554,7 +557,7 @@ La partie décimale est 25, 75 ou un seul chiffre
 <a name="Somme_de_durees"></a>
 
 ## Somme\_de\_durees()
-Additions de durées de différents : 
+Additions de durées de différents :
 * MS+MS=1hMS sans retenue sur les s
 * MS+MS=1hMS avec retenue
 * HM+HM avec retenue
@@ -567,8 +570,8 @@ Additions de durées de différents :
 
 ## Calculs\_de\_durees\_ou\_d\_horaires()
 Problèmes où il faut calculer la durée d'un évèbement ou un horaire.
-Paramétrage possible : 
-* 1 : calculs de durées 
+Paramétrage possible :
+* 1 : calculs de durées
 * 2 : calculer l'heure de début
 * 3 : calculer l'heure de fin
 * 4 : mélange des 3 types précédents
@@ -614,7 +617,7 @@ Par défaut ce sont les tables de 2 à 9 mais on peut choisir les tables que l'o
 <a name="Quatre_operations"></a>
 
 ## Quatre\_operations()
-Mélange équitable d'additions, de soustractions, de multiplications et de divisions 
+Mélange équitable d'additions, de soustractions, de multiplications et de divisions
 
 * Niveau 1 Addition 2 chiffres + 1 chiffre, soustraction 2 chiffres - 1 chiffre, tables de 2 à 5
 * Niveau 2 Addition 2 chiffres + 2 chiffres ne dépassant pas 100, soustraction dont le résultat est entre 11 et 19, tables de 6 à 9
@@ -802,11 +805,11 @@ Simplifier une fraction, le facteur commun est inférieur à une valeur donnée 
 <a name="Criteres_de_divisibilite"></a>
 
 ## Criteres\_de\_divisibilite()
-Un nombre est-il divisible par : 
+Un nombre est-il divisible par :
 
 * 2, 5, 10 ?
 * 3, 9 ?
-* 2, 3, 5, 9, 10 ? 
+* 2, 3, 5, 9, 10 ?
 * 2, 3, 5, 9, 10  et un autre nombre qui peut être 7, 13, 17, ou 19 ?
 
 **Kind**: global function  
@@ -909,13 +912,13 @@ Dans la correction, on ne voit qu'une multiplication ou qu'un division pour obte
 ## Unites\_de\_volumes\_et\_de\_capacite()
 Conversions d'unités de volumes vers les unités de capacité ou inversement.
 
-Dans la correction, on passe systématiquement par l'équivalence dm3 = L 
+Dans la correction, on passe systématiquement par l'équivalence dm3 = L
 
 * 1 : De dam3, m3, dm3, cm3 ou mm3 vers L ou inversement
-* 2 : 
-* 3 : 
-* 4 : 
-* 5 : 
+* 2 :
+* 3 :
+* 4 :
+* 5 :
 * 6 : Un mélange de toutes les conversions
 * Paramètre supplémentaire : utiliser des nombres décimaux (par défaut tous les nombres sont entiers)
 
@@ -955,15 +958,15 @@ Le nombre entier est de la forme X, XX, X0X, X00X ou XXX
 ## Comparer\_decimaux()
 Comparer deux nombres décimaux
 
-Les types de comparaisons sont : 
+Les types de comparaisons sont :
 * ab ? ba
 * aa,bb ? aa,cc
 * a,b  a,cc avec b>c
 * 0,ab 0,ba
 * 0,a0b 0,b0a
-* a,b a,b0	
+* a,b a,b0
 * 0,0ab 0,0a0b
-* a,bb  a,ccc avec b>c	
+* a,bb  a,ccc avec b>c
 * a+1,bb  a,cccc avec cccc>bb
 
 aa, bb, cc correspondent à des nombres à 2 chiffres (ces 2 chiffres pouvant être distincts)
@@ -1020,7 +1023,7 @@ Pas de version LaTeX
 
 ## Perimetre\_aire\_et\_portions\_de\_disques()
 3 figures sont données, 1 quart de disque, un demi-disque et un 3-quarts de disque
-* 1 : Calculer les périmètres 
+* 1 : Calculer les périmètres
 * 2 : Calculer les aires
 * 3 : Calculer les périmètres et aires
 Pas de version LaTeX
@@ -1109,7 +1112,7 @@ Niveau de difficulté 1 :
 * division par 6 à 9
 * un 0 dans le quotient
 
-Niveau de difficulté 2 : 
+Niveau de difficulté 2 :
 * division par 11, 12, 15, 25
 * division par 13,14,21,22,23 ou 24 et un 0 dans le quotient
 * division par un multiple de 10 et un 0 dans le quotient
@@ -1121,7 +1124,7 @@ Niveau de difficulté 2 :
 ## Division\_decimale()
 Effectuer les divisions décimales suivantes et donner la valeur exacte de leur quotient.
 
-Niveau de difficulté 1 : 
+Niveau de difficulté 1 :
 * entier divisé par 4 quotient : xx,25 ou xx,75
 * entier divisé par 8 quotient : x,125 ou x,375 ou x,625 ou x,875
 * entier divisé par 6 quotient : xxx,5
@@ -1164,7 +1167,7 @@ Multiplication d'un nombre décimal dans différentes écritures par 10, 100, 10
 ## Priorites()
 Plusieurs type de calcul avec des entiers.
 
-Sans parenthèses :  
+Sans parenthèses :
 * a+b*c
 * a+b÷c
 * a÷b*c
@@ -1178,7 +1181,7 @@ Sans parenthèses :
 * a*b-c÷d
 * a*b+c÷d
 
-Avec parenthèses : 
+Avec parenthèses :
 * a*(b-c)
 * (a-b)*c
 * (a-b)÷c
@@ -1273,14 +1276,21 @@ Vocabulaire des triangles
 <a name="Notation_segment_droite_demi_droite"></a>
 
 ## Notation\_segment\_droite\_demi\_droite()
-Décrire segment, droite et demi-droite
+Utiliser les notations des segments, droites et demi-droites
+
+**Kind**: global function  
+**Auteur**: Rémi Angot  
+<a name="Description_segment_droite_demi_droite"></a>
+
+## Description\_segment\_droite\_demi\_droite()
+Utiliser les notations des segments, droites et demi-droites
 
 **Kind**: global function  
 **Auteur**: Rémi Angot  
 <a name="Vocabulaire_des_triangles_6e"></a>
 
 ## Vocabulaire\_des\_triangles\_6e()
-Vocabulaire des triangles 
+Vocabulaire des triangles
 6G20
 
 **Kind**: global function  
@@ -1288,7 +1298,7 @@ Vocabulaire des triangles
 <a name="Vocabulaire_des_triangles_5e"></a>
 
 ## Vocabulaire\_des\_triangles\_5e()
-Vocabulaire des triangles 
+Vocabulaire des triangles
 5G20-1
 
 **Kind**: global function  

@@ -222,6 +222,13 @@ et un nombre premier inferieur à 529</p>
 <dd></dd>
 <dt><a href="#Calculer_une_expression_litterale">Calculer_une_expression_litterale()</a></dt>
 <dd></dd>
+<dt><a href="#Calculer_une_expression_litteraleBis">Calculer_une_expression_litteraleBis()</a></dt>
+<dd><p>5L13-4
+Déterminer la dernière opération à effectuer dans une expression littéral</p>
+</dd>
+<dt><a href="#Choisir_expression_litteraleBis">Choisir_expression_litteraleBis(nb_operations, decimal, val1, val2)</a> ⇒</dt>
+<dd><p>Fork de la fonction de JC avec ajout de la dernière opération dans le tableau de sortie</p>
+</dd>
 <dt><a href="#Ecrire_une_expression_numerique">Ecrire_une_expression_numerique()</a></dt>
 <dd><p>Fonction noyau pour les 7 fonctions précédentes qui utilisent les mêmes variables et la fonction Choisir_expression_numerique</p>
 </dd>
@@ -622,6 +629,30 @@ Transformer un programme de calcul avec les 4 opérations dans un ordre aléatoi
 ## Calculer\_une\_expression\_litterale()
 **Kind**: global function  
 **Auteur**: Jean-Claude Lhote  
+<a name="Calculer_une_expression_litteraleBis"></a>
+
+## Calculer\_une\_expression\_litteraleBis()
+5L13-4
+Déterminer la dernière opération à effectuer dans une expression littéral
+
+**Kind**: global function  
+**Author**: Sébastien Lozano fork Jean-Claude Lhote  
+<a name="Choisir_expression_litteraleBis"></a>
+
+## Choisir\_expression\_litteraleBis(nb_operations, decimal, val1, val2) ⇒
+Fork de la fonction de JC avec ajout de la dernière opération dans le tableau de sortie
+
+**Kind**: global function  
+**Returns**: [expf,expl,expc,nbval,last_op]  
+**Author**: Jean Claude Lhote forked by Sébastien LOZANO  
+
+| Param | Type | Default |
+| --- | --- | --- |
+| nb_operations | <code>number</code> |  | 
+| decimal | <code>number</code> |  | 
+| val1 | <code>number</code> | <code>1</code> | 
+| val2 | <code>number</code> | <code>2</code> | 
+
 <a name="Ecrire_une_expression_numerique"></a>
 
 ## Ecrire\_une\_expression\_numerique()
