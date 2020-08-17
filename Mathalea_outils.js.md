@@ -16,7 +16,12 @@
 <dd><p>Classe Relatif - Méthodes utiles sur les relatifs</p>
 </dd>
 <dt><a href="#ListeFraction">ListeFraction</a></dt>
-<dd><p>Classe Fraction - Méthodes utiles sur les fractions</p>
+<dd><p>Classe Fraction - Méthodes utiles sur les collections de fractions</p>
+</dd>
+<dt><a href="#Construit un objet Fraction(a,b)">b)</a></dt>
+<dd></dd>
+<dt><a href="#Fraction">Fraction</a></dt>
+<dd><p>Méthodes utiles sur les fractions</p>
 </dd>
 </dl>
 
@@ -30,7 +35,11 @@
 <dd><p>liste de noms possibles pour un triangle</p>
 </dd>
 <dt><a href="#denominateurs_amis">denominateurs_amis</a> : <code>array</code></dt>
-<dd><p>tableau de tableaux de dénominateurs qui vont bien ensemble pour les calculs</p>
+<dd><p>tableau de tableaux de dénominateurs qui vont bien ensemble pour les calculs
+le tableau [12,2,3,4,6] faisait planter 4C25-0</p>
+</dd>
+<dt><a href="#Frac">Frac</a> : <code>object</code></dt>
+<dd><p>objet générique pour accéder à tout moment aux méthodes et proprétés de la classe Fraction()</p>
 </dd>
 </dl>
 
@@ -182,6 +191,10 @@ Le résultat est un string qui doit être entouré de $ pour le mode mathématiq
 <dd><p>Donne la liste des facteurs premiers d&#39;un nombre</p>
 </dd>
 <dt><a href="#calcul">calcul()</a></dt>
+<dd><p>Utilise Algebrite pour s&#39;assurer qu&#39;il n&#39;y a pas d&#39;erreur dans les calculs avec des décimaux
+Le 2e argument facultatif permet de préciser l&#39;arrondi souhaité</p>
+</dd>
+<dt><a href="#nombreDecimal">nombreDecimal()</a></dt>
 <dd><p>Utilise Algebrite pour s&#39;assurer qu&#39;il n&#39;y a pas d&#39;erreur dans les calculs avec des décimaux
 Le 2e argument facultatif permet de préciser l&#39;arrondi souhaité</p>
 </dd>
@@ -929,7 +942,7 @@ setRegleProduitQuotient([1,-2],[-8,5]) renvoie le string 'La somme des facteurs 
 <a name="ListeFraction"></a>
 
 ## ListeFraction
-Classe Fraction - Méthodes utiles sur les fractions
+Classe Fraction - Méthodes utiles sur les collections de fractions
 
 **Kind**: global class  
 **Author**: Sébastien Lozano  
@@ -994,6 +1007,81 @@ reduceSameDenominateur(1,2,1,5,2,3) renvoie [15,30,6,30,20,30]
 **Kind**: inner method of [<code>ListeFraction</code>](#ListeFraction)  
 **Returns**: Retourne le numérateur et le dénominateur de la fraction passée en argument sous la forme (numérateur,dénominateur)réduite au maximum dans un tableau [numérateur,dénominateur]  
 **Author**: Rémi Angot  
+<a name="Fraction"></a>
+
+## Fraction
+Méthodes utiles sur les fractions
+
+**Kind**: global class  
+**Author**: Jean-Claude Lhote et Sébastien Lozano  
+
+* [Fraction](#Fraction)
+    * [new Fraction(num, den)](#new_Fraction_new)
+    * [.num](#Fraction+num)
+    * [.den](#Fraction+den)
+    * [.representation(depart, type)](#Fraction+representation)
+    * [.multiplieEntier(n)](#Fraction+multiplieEntier) ⇒ <code>object</code>
+    * [.multiplieEntierIrred(n)](#Fraction+multiplieEntierIrred) ⇒ <code>object</code>
+
+<a name="new_Fraction_new"></a>
+
+### new Fraction(num, den)
+
+| Param | Type | Description |
+| --- | --- | --- |
+| num | <code>number</code> | numérateur |
+| den | <code>number</code> | dénominateur |
+
+<a name="Fraction+num"></a>
+
+### fraction.num
+**Kind**: instance property of [<code>Fraction</code>](#Fraction)  
+**Properties**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| numérateur | <code>integer</code> | optionnel, par défaut la valeur vaut 0 |
+
+<a name="Fraction+den"></a>
+
+### fraction.den
+**Kind**: instance property of [<code>Fraction</code>](#Fraction)  
+**Properties**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| dénominateur | <code>integer</code> | optionnel, par défaut la valeur vaut 1 |
+
+<a name="Fraction+representation"></a>
+
+### fraction.representation(depart, type)
+**Kind**: instance method of [<code>Fraction</code>](#Fraction)  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| depart | <code>number</code> | N° de la première part coloriée (0 correspond à la droite du centre) |
+| type | <code>\*</code> | 'gateau' ou 'segment' ou 'barre' |
+
+<a name="Fraction+multiplieEntier"></a>
+
+### fraction.multiplieEntier(n) ⇒ <code>object</code>
+**Kind**: instance method of [<code>Fraction</code>](#Fraction)  
+**Returns**: <code>object</code> - fraction multipliée par n  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| n | <code>integer</code> | entier par lequel multiplier la fraction |
+
+<a name="Fraction+multiplieEntierIrred"></a>
+
+### fraction.multiplieEntierIrred(n) ⇒ <code>object</code>
+**Kind**: instance method of [<code>Fraction</code>](#Fraction)  
+**Returns**: <code>object</code> - fraction multipliée par n simplifiée  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| n | <code>integer</code> | entier par lequel multiplier la fraction |
+
 <a name="epsilon"></a>
 
 ## epsilon
@@ -1018,6 +1106,13 @@ liste de noms possibles pour un triangle
 
 ## denominateurs\_amis : <code>array</code>
 tableau de tableaux de dénominateurs qui vont bien ensemble pour les calculs
+le tableau [12,2,3,4,6] faisait planter 4C25-0
+
+**Kind**: global constant  
+<a name="Frac"></a>
+
+## Frac : <code>object</code>
+objet générique pour accéder à tout moment aux méthodes et proprétés de la classe Fraction()
 
 **Kind**: global constant  
 <a name="liste_de_question_to_contenu"></a>
@@ -1488,6 +1583,14 @@ Donne la liste des facteurs premiers d'un nombre
 <a name="calcul"></a>
 
 ## calcul()
+Utilise Algebrite pour s'assurer qu'il n'y a pas d'erreur dans les calculs avec des décimaux
+Le 2e argument facultatif permet de préciser l'arrondi souhaité
+
+**Kind**: global function  
+**Auteur**: Rémi Angot  
+<a name="nombreDecimal"></a>
+
+## nombreDecimal()
 Utilise Algebrite pour s'assurer qu'il n'y a pas d'erreur dans les calculs avec des décimaux
 Le 2e argument facultatif permet de préciser l'arrondi souhaité
 

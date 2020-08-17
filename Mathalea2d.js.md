@@ -26,6 +26,9 @@ M = pointSurSegment(A,B) // M est un point au hasard sur [AB]</p>
 </dd>
 <dt><a href="#pointSurCercle">pointSurCercle(c, angle, nom, positionLabel)</a></dt>
 <dd></dd>
+<dt><a href="#pointSurDroite">pointSurDroite()</a></dt>
+<dd><p>P=pointSurDroite(d,x) retourne un point sur la droite d dont l&#39;abscisse est x. Si c&#39;est impossible (droite verticale) alors ce sera le point dont l&#39;ordonnée vaut x.</p>
+</dd>
 <dt><a href="#pointIntersectionDD">pointIntersectionDD()</a></dt>
 <dd><p>M = pointIntersectionDD(d1,d2,&#39;M&#39;,&#39;below&#39;) //M est le point d&#39;intersection des droites (d1) et (d2)</p>
 </dd>
@@ -276,8 +279,15 @@ codeSegments(&#39;×&#39;,&#39;blue&#39;,p.listePoints) // Code tous les segment
 <dt><a href="#Grille">Grille()</a></dt>
 <dd><p>grille(xmin,ymin,xmax,ymax,color,opacite,pas) // Trace les axes des abscisses et des ordinnées</p>
 </dd>
+<dt><a href="#grille">grille()</a></dt>
+<dd><p>grille(xmin,ymin,xmax,ymax,color,opacite,pas) // Trace les axes des abscisses et des ordinnées</p>
+</dd>
+<dt><a href="#seyes">seyes(xmin, ymin, xmax, ymax)</a></dt>
+<dd><p>Fais un quadrillage avec des grands carreaux.</p>
+<p>Pour une sortie LaTeX, il faut penser à ajouter scale = .8</p>
+</dd>
 <dt><a href="#courbe">courbe()</a></dt>
-<dd><p>courbe(f,xmin,xmax,color,repere,step) // Trace la courbe de f</p>
+<dd><p>courbe(f,xmin,xmax,color,epaisseur,repere,step) // Trace la courbe de f</p>
 </dd>
 <dt><a href="#TexteParPoint">TexteParPoint()</a></dt>
 <dd><p>texteParPoint(&#39;mon texte&#39;,A) // Écrit &#39;mon texte&#39; avec A au centre du texte
@@ -314,9 +324,6 @@ texteParPoint(&#39;mon texte&#39;,A,45) // Écrit &#39;mon texte&#39; à centré
 </dd>
 <dt><a href="#couleurAleatoire">couleurAleatoire()</a></dt>
 <dd><p>couleurAleatoire() renvoie le code d&#39;une couleur au hasard</p>
-</dd>
-<dt><a href="#objetsToSvgEtTikz">objetsToSvgEtTikz(objets)</a></dt>
-<dd><p>Créé la sortie SVG et la sortie Tikz à partir de la liste objets</p>
 </dd>
 <dt><a href="#codeSvg">codeSvg()</a></dt>
 <dd><p>codeSvg(segment(A,B),polygone(D,E,F),labelPoints(A,B))</p>
@@ -382,6 +389,13 @@ M = pointSurSegment(A,B) // M est un point au hasard sur [AB]
 | nom | <code>string</code> |  |  |
 | positionLabel | <code>string</code> | <code>&quot;above&quot;</code> | M = pointSurCercle(c,'','M') // M est un point choisi au hasard sur le cercle c et se nomme M. N = pointSurCercle(c,90) // N est le point du cercle c situé à 90° par rapport à l'horizontale, donc au dessus du centre de c P = pointSurCercle(c,-90) // P est le point du cercle c situé à l'opposé du point N précédent. |
 
+<a name="pointSurDroite"></a>
+
+## pointSurDroite()
+P=pointSurDroite(d,x) retourne un point sur la droite d dont l'abscisse est x. Si c'est impossible (droite verticale) alors ce sera le point dont l'ordonnée vaut x.
+
+**Kind**: global function  
+**Auteur**: Jean-Claude Lhote  
 <a name="pointIntersectionDD"></a>
 
 ## pointIntersectionDD()
@@ -1008,10 +1022,34 @@ grille(xmin,ymin,xmax,ymax,color,opacite,pas) // Trace les axes des abscisses et
 
 **Kind**: global function  
 **Auteur**: Rémi Angot  
+<a name="grille"></a>
+
+## grille()
+grille(xmin,ymin,xmax,ymax,color,opacite,pas) // Trace les axes des abscisses et des ordinnées
+
+**Kind**: global function  
+**Auteur**: Rémi Angot  
+<a name="seyes"></a>
+
+## seyes(xmin, ymin, xmax, ymax)
+Fais un quadrillage avec des grands carreaux.
+
+Pour une sortie LaTeX, il faut penser à ajouter scale = .8
+
+**Kind**: global function  
+**Auteur**: Rémi Angot  
+
+| Param | Type |
+| --- | --- |
+| xmin | <code>integer</code> | 
+| ymin | <code>integer</code> | 
+| xmax | <code>integer</code> | 
+| ymax | <code>integer</code> | 
+
 <a name="courbe"></a>
 
 ## courbe()
-courbe(f,xmin,xmax,color,repere,step) // Trace la courbe de f
+courbe(f,xmin,xmax,color,epaisseur,repere,step) // Trace la courbe de f
 
 **Kind**: global function  
 **Auteur**: Rémi Angot  
@@ -1087,18 +1125,6 @@ couleurAleatoire() renvoie le code d'une couleur au hasard
 
 **Kind**: global function  
 **Auteur**: Rémi Angot  
-<a name="objetsToSvgEtTikz"></a>
-
-## objetsToSvgEtTikz(objets)
-Créé la sortie SVG et la sortie Tikz à partir de la liste objets
-
-**Kind**: global function  
-**Auteur**: Rémi Angot  
-
-| Param | Type |
-| --- | --- |
-| objets | <code>Array</code> | 
-
 <a name="codeSvg"></a>
 
 ## codeSvg()
