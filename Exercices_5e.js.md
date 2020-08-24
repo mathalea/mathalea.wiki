@@ -180,7 +180,7 @@
 <dt><a href="#Placer_points_sur_axe_relatifs">Placer_points_sur_axe_relatifs()</a></dt>
 <dd><p>Placer un point d&#39;abscisse un nombre relatif</p>
 </dd>
-<dt><a href="#reperage_point_du_plan">reperage_point_du_plan()</a></dt>
+<dt><a href="#Reperage_point_du_plan">Reperage_point_du_plan()</a></dt>
 <dd><p>Lire les coordonnées d&#39;un point du plan avec une précision allant de l&#39;unité à 0,25.</p>
 </dd>
 <dt><a href="#fonctions_probabilite1">fonctions_probabilite1()</a></dt>
@@ -222,11 +222,15 @@ et un nombre premier inferieur à 529</p>
 <dd></dd>
 <dt><a href="#Calculer_une_expression_litterale">Calculer_une_expression_litterale()</a></dt>
 <dd></dd>
+<dt><a href="#Reduire_dinstinction_somme_produit">Reduire_dinstinction_somme_produit()</a></dt>
+<dd><p>5L12-1
+Distinction entre la réduction d&#39;un produit et la réduction d&#39;une somme, on garde les même coeffs</p>
+</dd>
 <dt><a href="#Calculer_une_expression_litteraleBis">Calculer_une_expression_litteraleBis()</a></dt>
 <dd><p>5L13-4
 Déterminer la dernière opération à effectuer dans une expression littéral</p>
 </dd>
-<dt><a href="#Choisir_expression_litteraleBis">Choisir_expression_litteraleBis(nb_operations, decimal, val1, val2)</a> ⇒</dt>
+<dt><a href="#Choisir_expression_litterale">Choisir_expression_litterale(nb_operations, decimal, val1, val2)</a> ⇒</dt>
 <dd><p>Fork de la fonction de JC avec ajout de la dernière opération dans le tableau de sortie</p>
 </dd>
 <dt><a href="#Ecrire_une_expression_numerique">Ecrire_une_expression_numerique()</a></dt>
@@ -250,6 +254,12 @@ beta5G21-1</p>
 <dt><a href="#Constructibilite_des_triangles_angles">Constructibilite_des_triangles_angles()</a></dt>
 <dd><p>Vocabulaire des triangles 
 beta5G31-1</p>
+</dd>
+<dt><a href="#Trouver_oppose">Trouver_oppose()</a></dt>
+<dd><ul>
+<li>Dessiner selon un programme scratch</li>
+<li>5R10-0</li>
+</ul>
 </dd>
 </dl>
 
@@ -533,9 +543,9 @@ Placer un point d'abscisse un nombre relatif
 
 **Kind**: global function  
 **Auteur**: Jean-Claude Lhote et Rémi Angot  
-<a name="reperage_point_du_plan"></a>
+<a name="Reperage_point_du_plan"></a>
 
-## reperage\_point\_du\_plan()
+## Reperage\_point\_du\_plan()
 Lire les coordonnées d'un point du plan avec une précision allant de l'unité à 0,25.
 
 **Kind**: global function  
@@ -629,6 +639,14 @@ Transformer un programme de calcul avec les 4 opérations dans un ordre aléatoi
 ## Calculer\_une\_expression\_litterale()
 **Kind**: global function  
 **Auteur**: Jean-Claude Lhote  
+<a name="Reduire_dinstinction_somme_produit"></a>
+
+## Reduire\_dinstinction\_somme\_produit()
+5L12-1
+Distinction entre la réduction d'un produit et la réduction d'une somme, on garde les même coeffs
+
+**Kind**: global function  
+**Author**: Sébastien Lozano  
 <a name="Calculer_une_expression_litteraleBis"></a>
 
 ## Calculer\_une\_expression\_litteraleBis()
@@ -637,9 +655,9 @@ Déterminer la dernière opération à effectuer dans une expression littéral
 
 **Kind**: global function  
 **Author**: Sébastien Lozano fork Jean-Claude Lhote  
-<a name="Choisir_expression_litteraleBis"></a>
+<a name="Choisir_expression_litterale"></a>
 
-## Choisir\_expression\_litteraleBis(nb_operations, decimal, val1, val2) ⇒
+## Choisir\_expression\_litterale(nb_operations, decimal, val1, val2) ⇒
 Fork de la fonction de JC avec ajout de la dernière opération dans le tableau de sortie
 
 **Kind**: global function  
@@ -698,6 +716,14 @@ beta5G21-1
 ## Constructibilite\_des\_triangles\_angles()
 Vocabulaire des triangles 
 beta5G31-1
+
+**Kind**: global function  
+**Author**: Sébastien Lozano  
+<a name="Trouver_oppose"></a>
+
+## Trouver\_oppose()
+* Dessiner selon un programme scratch
+* 5R10-0
 
 **Kind**: global function  
 **Author**: Sébastien Lozano  

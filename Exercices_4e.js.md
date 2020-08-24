@@ -3,7 +3,7 @@
 <dl>
 <dt><a href="#Exercice_trouver_l_inverse">Exercice_trouver_l_inverse()</a></dt>
 <dd><ul>
-<li>Calcul de l&#39;inverse d&#39;un nombre. </li>
+<li>Calcul de l&#39;inverse d&#39;un nombre.</li>
 </ul>
 <p>Paramétrages possibles :</p>
 <ul>
@@ -14,7 +14,7 @@
 </ul>
 </dd>
 <dt><a href="#Exercice_multiplier_fractions">Exercice_multiplier_fractions()</a></dt>
-<dd><p>Exercice de calcul de produit de deux fractions. </p>
+<dd><p>Exercice de calcul de produit de deux fractions.</p>
 <p>Paramétrages possibles :</p>
 <ul>
 <li>1 : Produits de nombres positifs seulement</li>
@@ -53,7 +53,7 @@
 <li>1 fois sur 6, la variable est en facteur : kx(ax+b)</li>
 <li>1 fois sur 6 il faut ensuite réduire : k(ax+b)+c</li>
 </ul>
-<p>Niveau de difficulté : </p>
+<p>Niveau de difficulté :</p>
 <ul>
 <li>1 : Multiplication par un facteur positif</li>
 <li>2: Multiplication par un facteur relatif</li>
@@ -112,7 +112,7 @@
 <dt><a href="#Puissances_d_un_relatif_2">Puissances_d_un_relatif_2()</a></dt>
 <dd><p>Puissances d&#39;un relatif (2)</p>
 <ul>
-<li>Travailler des résultats automatisés </li>
+<li>Travailler des résultats automatisés</li>
 <li>mais aussi d&#39;utiliser les propriétés du produit de puissance, du quotient de puissances et des puissances de puissances</li>
 </ul>
 </dd>
@@ -169,14 +169,37 @@ Plusieurs niveaux 2, 3 ou 4 factieurs, un quotient de 2 nombres, 1  nombre sur u
 <dt><a href="#Tester_si_un_nombre_est_solution_d_une_equation_deg2">Tester_si_un_nombre_est_solution_d_une_equation_deg2()</a></dt>
 <dd><p>Tester si un nombre est solution d&#39;une équation degré 2</p>
 <ul>
-<li>4L14-1</li>
+<li>4L14-2</li>
 <li>adaptation de l&#39;exo 5L14 de Rémi Angot</li>
 </ul>
 </dd>
 <dt><a href="#Forme_litterale_introduire_une_lettre">Forme_litterale_introduire_une_lettre()</a></dt>
 <dd><p>Produire une forme littérale en introduisant une lettre pour désigner une valeur inconnue</p>
 <ul>
+<li>4P20-0</li>
+</ul>
+</dd>
+<dt><a href="#Mettre_en_equation_sans_resoudre">Mettre_en_equation_sans_resoudre()</a></dt>
+<dd><p>Produire une forme littérale en introduisant une lettre pour désigner une valeur inconnue afin de mettre en équation un problème
+à partir de figure géométriques élémentaires</p>
+<ul>
 <li>4L13-0</li>
+</ul>
+</dd>
+<dt><a href="#Graphiques_et_proportionnalite">Graphiques_et_proportionnalite()</a></dt>
+<dd><p>Graphiques_et_proportionnalite
+4P10-1</p>
+</dd>
+<dt><a href="#Trouver_erreur_resol_eq_deg1">Trouver_erreur_resol_eq_deg1()</a></dt>
+<dd><ul>
+<li>Trouver l&#39;erreur dans une equation</li>
+<li>4L15-0</li>
+</ul>
+</dd>
+<dt><a href="#Tracer_avec_scratch">Tracer_avec_scratch()</a></dt>
+<dd><ul>
+<li>Dessiner selon un programme scratch</li>
+<li>4Algo1-0</li>
 </ul>
 </dd>
 </dl>
@@ -184,7 +207,7 @@ Plusieurs niveaux 2, 3 ou 4 factieurs, un quotient de 2 nombres, 1  nombre sur u
 <a name="Exercice_trouver_l_inverse"></a>
 
 ## Exercice\_trouver\_l\_inverse()
-* Calcul de l'inverse d'un nombre. 
+* Calcul de l'inverse d'un nombre.
 
 Paramétrages possibles :
 * 1 : inverse d'un nombre entier
@@ -197,7 +220,7 @@ Paramétrages possibles :
 <a name="Exercice_multiplier_fractions"></a>
 
 ## Exercice\_multiplier\_fractions()
-Exercice de calcul de produit de deux fractions. 
+Exercice de calcul de produit de deux fractions.
 
 Paramétrages possibles :
 * 1 : Produits de nombres positifs seulement
@@ -251,7 +274,7 @@ Développer en utilisant la distributivité simple
 * 1 fois sur 6, la variable est en facteur : kx(ax+b)
 * 1 fois sur 6 il faut ensuite réduire : k(ax+b)+c
 
-Niveau de difficulté : 
+Niveau de difficulté :
 * 1 : Multiplication par un facteur positif
 * 2: Multiplication par un facteur relatif
 
@@ -344,7 +367,7 @@ Paramétrages possibles :
 
 ## Puissances\_d\_un\_relatif\_2()
 Puissances d'un relatif (2)
-* Travailler des résultats automatisés 
+* Travailler des résultats automatisés
 * mais aussi d'utiliser les propriétés du produit de puissance, du quotient de puissances et des puissances de puissances
 
 **Kind**: global function  
@@ -442,7 +465,7 @@ Tester si un nombre est solution d'une équation degré 1
 
 ## Tester\_si\_un\_nombre\_est\_solution\_d\_une\_equation\_deg2()
 Tester si un nombre est solution d'une équation degré 2
-* 4L14-1
+* 4L14-2
 * adaptation de l'exo 5L14 de Rémi Angot
 
 **Kind**: global function  
@@ -451,7 +474,40 @@ Tester si un nombre est solution d'une équation degré 2
 
 ## Forme\_litterale\_introduire\_une\_lettre()
 Produire une forme littérale en introduisant une lettre pour désigner une valeur inconnue
+* 4P20-0
+
+**Kind**: global function  
+**Author**: Sébastien Lozano  
+<a name="Mettre_en_equation_sans_resoudre"></a>
+
+## Mettre\_en\_equation\_sans\_resoudre()
+Produire une forme littérale en introduisant une lettre pour désigner une valeur inconnue afin de mettre en équation un problème
+à partir de figure géométriques élémentaires
 * 4L13-0
+
+**Kind**: global function  
+**Author**: Sébastien Lozano  
+<a name="Graphiques_et_proportionnalite"></a>
+
+## Graphiques\_et\_proportionnalite()
+Graphiques_et_proportionnalite
+4P10-1
+
+**Kind**: global function  
+**Author**: Sébastien Lozano  
+<a name="Trouver_erreur_resol_eq_deg1"></a>
+
+## Trouver\_erreur\_resol\_eq\_deg1()
+* Trouver l'erreur dans une equation
+* 4L15-0
+
+**Kind**: global function  
+**Author**: Sébastien Lozano  
+<a name="Tracer_avec_scratch"></a>
+
+## Tracer\_avec\_scratch()
+* Dessiner selon un programme scratch
+* 4Algo1-0
 
 **Kind**: global function  
 **Author**: Sébastien Lozano  

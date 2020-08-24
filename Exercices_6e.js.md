@@ -4,6 +4,9 @@
 <dt><a href="#Exercice">Exercice()</a></dt>
 <dd><p>Classe parente de tous les exercices</p>
 </dd>
+<dt><a href="#feuille_d_axes_gradues">feuille_d_axes_gradues()</a></dt>
+<dd><p>Pour imprimer des repères vierges pour les élèves.</p>
+</dd>
 <dt><a href="#Lire_abscisse_entiere">Lire_abscisse_entiere()</a></dt>
 <dd><p>Lire l&#39;abscisse entière d&#39;un point</p>
 </dd>
@@ -455,12 +458,12 @@ Pas de version LaTeX</li>
 <dt><a href="#Pavages_et_rotation">Pavages_et_rotation()</a></dt>
 <dd><p>Exercice en html seulement. Rotationss dans un pavage.</p>
 </dd>
-<dt><a href="#reperage_point_du_quart_de_plan">reperage_point_du_quart_de_plan()</a></dt>
+<dt><a href="#Reperage_point_du_quart_de_plan">Reperage_point_du_quart_de_plan()</a></dt>
 <dd><p>Lire les coordonnées d&#39;un point du quart de plan positif avec une précision allant de l&#39;unité à 0,25.</p>
 </dd>
 <dt><a href="#Vocabulaire_des_triangles">Vocabulaire_des_triangles()</a></dt>
 <dd><p>Vocabulaire des triangles
-6G20 ; 5G20-1</p>
+6G20-2 ; 5G20-1</p>
 </dd>
 <dt><a href="#Notation_segment_droite_demi_droite">Notation_segment_droite_demi_droite()</a></dt>
 <dd><p>Utiliser les notations des segments, droites et demi-droites</p>
@@ -470,11 +473,20 @@ Pas de version LaTeX</li>
 </dd>
 <dt><a href="#Vocabulaire_des_triangles_6e">Vocabulaire_des_triangles_6e()</a></dt>
 <dd><p>Vocabulaire des triangles
-6G20</p>
+6G20-2</p>
 </dd>
 <dt><a href="#Vocabulaire_des_triangles_5e">Vocabulaire_des_triangles_5e()</a></dt>
 <dd><p>Vocabulaire des triangles
 5G20-1</p>
+</dd>
+<dt><a href="#Proportionnalite_par_linearite_bis">Proportionnalite_par_linearite_bis()</a></dt>
+<dd><p>Produire une forme littérale en introduisant une lettre pour désigner une valeur inconnue</p>
+<ul>
+<li>6P11-1</li>
+</ul>
+</dd>
+<dt><a href="#Tracer_triangle_2_angles">Tracer_triangle_2_angles()</a></dt>
+<dd><p>Un nombre à 2 chiffres (non multiple de 10) + 9</p>
 </dd>
 <dt><a href="#LaTeX_static">LaTeX_static()</a></dt>
 <dd></dd>
@@ -487,6 +499,13 @@ Classe parente de tous les exercices
 
 **Kind**: global function  
 **Auteur**: Rémi Angot  
+<a name="feuille_d_axes_gradues"></a>
+
+## feuille\_d\_axes\_gradues()
+Pour imprimer des repères vierges pour les élèves.
+
+**Kind**: global function  
+**Auteur**: Jean-Claude Lhote  
 <a name="Lire_abscisse_entiere"></a>
 
 ## Lire\_abscisse\_entiere()
@@ -1258,9 +1277,9 @@ Exercice en html seulement. Rotationss dans un pavage.
 
 **Kind**: global function  
 **Auteur**: Jean-Claude Lhote  
-<a name="reperage_point_du_quart_de_plan"></a>
+<a name="Reperage_point_du_quart_de_plan"></a>
 
-## reperage\_point\_du\_quart\_de\_plan()
+## Reperage\_point\_du\_quart\_de\_plan()
 Lire les coordonnées d'un point du quart de plan positif avec une précision allant de l'unité à 0,25.
 
 **Kind**: global function  
@@ -1269,7 +1288,7 @@ Lire les coordonnées d'un point du quart de plan positif avec une précision al
 
 ## Vocabulaire\_des\_triangles()
 Vocabulaire des triangles
-6G20 ; 5G20-1
+6G20-2 ; 5G20-1
 
 **Kind**: global function  
 **Author**: Sébastien Lozano  
@@ -1291,7 +1310,7 @@ Utiliser les notations des segments, droites et demi-droites
 
 ## Vocabulaire\_des\_triangles\_6e()
 Vocabulaire des triangles
-6G20
+6G20-2
 
 **Kind**: global function  
 **Author**: Sébastien Lozano  
@@ -1303,6 +1322,21 @@ Vocabulaire des triangles
 
 **Kind**: global function  
 **Author**: Sébastien Lozano  
+<a name="Proportionnalite_par_linearite_bis"></a>
+
+## Proportionnalite\_par\_linearite\_bis()
+Produire une forme littérale en introduisant une lettre pour désigner une valeur inconnue
+* 6P11-1
+
+**Kind**: global function  
+**Author**: Sébastien Lozano  
+<a name="Tracer_triangle_2_angles"></a>
+
+## Tracer\_triangle\_2\_angles()
+Un nombre à 2 chiffres (non multiple de 10) + 9
+
+**Kind**: global function  
+**Auteur**: Rémi Angot  
 <a name="LaTeX_static"></a>
 
 ## LaTeX\_static()
