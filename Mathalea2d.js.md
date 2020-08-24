@@ -70,6 +70,10 @@ d = mediatrice(A,B,&#39;d&#39;, &#39;blue&#39;) // Médiatrice de [AB] nommée (
 <dt><a href="#CodageMediatrice">CodageMediatrice()</a></dt>
 <dd><p>m = codageMediatrice(A,B,&#39;blue&#39;,&#39;×&#39;) // Ajoute le codage du milieu et de l&#39;angle droit pour la médiatrice de [AB] en bleu</p>
 </dd>
+<dt><a href="#CodageMilieu">CodageMilieu()</a></dt>
+<dd><p>c=codageMilieu(A,B,&#39;red&#39;,&#39;||&#39;,false) marque les deux moitiés du segment [AB] avec || en rouge, le milieu n&#39;est pas tracé car dernier argument à false.
+m=codageMilieu(C,D) marque l&#39;emplacement du milieu de [CD] et marque avec X les deux moitiés.</p>
+</dd>
 <dt><a href="#ConstructionMediatrice">ConstructionMediatrice()</a></dt>
 <dd><p>m = constructionMediatrice(A,B,false,&#39;blue&#39;,&#39;×&#39;) // Trace et code la médiatrice en laissant apparent les traits de construction au compas</p>
 </dd>
@@ -146,7 +150,7 @@ t = triangle2points2angles(A,B,40,60,2) // Trace le triangle ABC tel que CAB = -
 <dd></dd>
 <dt><a href="#triangle2points1angle1longueurOppose">triangle2points1angle1longueurOppose(A, B, a, l, n)</a></dt>
 <dd></dd>
-<dt><a href="#nommePolygone">nommePolygone()</a></dt>
+<dt><a href="#NommePolygone">NommePolygone()</a></dt>
 <dd><p>nommePolygone (p,&#39;ABCDE&#39;,0.5) nomme les sommets du polygone p. Les labels sont placés à une distance paramètrable en cm des sommets (0.5 par défaut)</p>
 </dd>
 <dt><a href="#deplaceLabel">deplaceLabel()</a></dt>
@@ -254,6 +258,9 @@ codageAngleDroit(A,O,B,.5) //Fait un codage d&#39;angle droit de 5 mm pour l&#39
 <dt><a href="#afficheMesureAngle">afficheMesureAngle()</a></dt>
 <dd><p>afficheMesureAngle(A,B,C) // Affiche la mesure de l&#39;angle ABC arrondie au degré près</p>
 </dd>
+<dt><a href="#AfficheCoteSegment">AfficheCoteSegment()</a></dt>
+<dd><p>macote=afficheCoteSegment(s,&#39;x&#39;,-1,&#39;red&#39;,2) affiche une côte sur une flèche rouge d&#39;epaisseur 2 placée 1cm sous le segment s avec le texte &#39;x&#39; écrit en noir (par defaut) 0,5cm au-dessus (par defaut)</p>
+</dd>
 <dt><a href="#CodeSegment">CodeSegment()</a></dt>
 <dd><p>codeSegment(A,B,&#39;×&#39;,&#39;blue&#39;) // Code le segment [AB] avec une croix bleue
 Attention le premier argument ne peut pas être un segment</p>
@@ -264,10 +271,15 @@ codeSegments(&#39;×&#39;,&#39;blue&#39;,[A,B,C,D]) // Code les segments [AB], [
 codeSegments(&#39;×&#39;,&#39;blue&#39;,s1,s2,s3) // Code les segments s1, s2 et s3 avec une croix bleue
 codeSegments(&#39;×&#39;,&#39;blue&#39;,p.listePoints) // Code tous les segments du polygone avec une croix bleue</p>
 </dd>
+<dt><a href="#CodeAngle">CodeAngle()</a></dt>
+<dd><p>m=codeAngle(A,O,45,&#39;X&#39;,&#39;black&#39;,2,1,&#39;red&#39;,0.4) 
+code un angle du point A dont le sommet est O et la mesure 45° (sens direct) avec une marque en X.
+ la ligne est noire a une épaisseur de 2 une opacité de 100% et le remplissage à 40% d&#39;opacité est rouge.</p>
+</dd>
 <dt><a href="#Axes">Axes()</a></dt>
 <dd><p>axes(xmin,ymin,xmax,ymax,thick,xstep,ystep,epaisseur) // Trace les axes des abscisses et des ordonnées</p>
 </dd>
-<dt><a href="#LabelX">LabelX()</a></dt>
+<dt><a href="#labelX">labelX()</a></dt>
 <dd><p>labelX(xmin,xmax,step,color,pos,coeff) // Place des graduations</p>
 </dd>
 <dt><a href="#LabelY">LabelY()</a></dt>
@@ -289,6 +301,10 @@ codeSegments(&#39;×&#39;,&#39;blue&#39;,p.listePoints) // Code tous les segment
 <dt><a href="#courbe">courbe()</a></dt>
 <dd><p>courbe(f,xmin,xmax,color,epaisseur,repere,step) // Trace la courbe de f</p>
 </dd>
+<dt><a href="#cosineInterpolate">cosineInterpolate()</a></dt>
+<dd></dd>
+<dt><a href="#courbeInterpolee">courbeInterpolee(tableau, couleur, epaisseur, repere, xmin, xmax)</a></dt>
+<dd></dd>
 <dt><a href="#TexteParPoint">TexteParPoint()</a></dt>
 <dd><p>texteParPoint(&#39;mon texte&#39;,A) // Écrit &#39;mon texte&#39; avec A au centre du texte
 texteParPoint(&#39;mon texte&#39;,A,&#39;gauche&#39;) // Écrit &#39;mon texte&#39; à gauche de A (qui sera la fin du texte)
@@ -490,6 +506,14 @@ m = codageMediatrice(A,B,'blue','×') // Ajoute le codage du milieu et de l'angl
 
 **Kind**: global function  
 **Auteur**: Rémi Angot  
+<a name="CodageMilieu"></a>
+
+## CodageMilieu()
+c=codageMilieu(A,B,'red','||',false) marque les deux moitiés du segment [AB] avec || en rouge, le milieu n'est pas tracé car dernier argument à false.
+m=codageMilieu(C,D) marque l'emplacement du milieu de [CD] et marque avec X les deux moitiés.
+
+**Kind**: global function  
+**Auteur**: Jean-Claude Lhote  
 <a name="ConstructionMediatrice"></a>
 
 ## ConstructionMediatrice()
@@ -661,9 +685,9 @@ t = triangle2points2angles(A,B,40,60,2) // Trace le triangle ABC tel que CAB = -
 | l | <code>number</code> |  | la longueur du côté opposé à l'angle |
 | n | <code>number</code> | <code>1</code> | n=1 l'angle a est pris dans le sens direct et le point est le plus près de A n=2 l'angle est pris dans le sens indirect et le point est le plus près de A n=3 l'angle a est pris dans le sens direct et le point est le plus loin de A n=4 l'angle est pris dans le sens indirect et le point est le plus loin de A t = triangle2points1angle1longueurOppose(A,B,40,6) // Trace le triangle ABC tel que CAB = 40° et BC=6 Le point C est celui des deux points possible le plus près de A |
 
-<a name="nommePolygone"></a>
+<a name="NommePolygone"></a>
 
-## nommePolygone()
+## NommePolygone()
 nommePolygone (p,'ABCDE',0.5) nomme les sommets du polygone p. Les labels sont placés à une distance paramètrable en cm des sommets (0.5 par défaut)
 
 **Kind**: global function  
@@ -969,6 +993,13 @@ afficheMesureAngle(A,B,C) // Affiche la mesure de l'angle ABC arrondie au degré
 
 **Kind**: global function  
 **Auteur**: Rémi Angot  
+<a name="AfficheCoteSegment"></a>
+
+## AfficheCoteSegment()
+macote=afficheCoteSegment(s,'x',-1,'red',2) affiche une côte sur une flèche rouge d'epaisseur 2 placée 1cm sous le segment s avec le texte 'x' écrit en noir (par defaut) 0,5cm au-dessus (par defaut)
+
+**Kind**: global function  
+**Auteur**: Jean-Claude Lhote  
 <a name="CodeSegment"></a>
 
 ## CodeSegment()
@@ -987,6 +1018,15 @@ codeSegments('×','blue',p.listePoints) // Code tous les segments du polygone av
 
 **Kind**: global function  
 **Auteur**: Rémi Angot  
+<a name="CodeAngle"></a>
+
+## CodeAngle()
+m=codeAngle(A,O,45,'X','black',2,1,'red',0.4) 
+code un angle du point A dont le sommet est O et la mesure 45° (sens direct) avec une marque en X.
+ la ligne est noire a une épaisseur de 2 une opacité de 100% et le remplissage à 40% d'opacité est rouge.
+
+**Kind**: global function  
+**Auteur**: Jean-Claude Lhote  
 <a name="Axes"></a>
 
 ## Axes()
@@ -994,9 +1034,9 @@ axes(xmin,ymin,xmax,ymax,thick,xstep,ystep,epaisseur) // Trace les axes des absc
 
 **Kind**: global function  
 **Auteur**: Rémi Angot  
-<a name="LabelX"></a>
+<a name="labelX"></a>
 
-## LabelX()
+## labelX()
 labelX(xmin,xmax,step,color,pos,coeff) // Place des graduations
 
 **Kind**: global function  
@@ -1053,6 +1093,26 @@ courbe(f,xmin,xmax,color,epaisseur,repere,step) // Trace la courbe de f
 
 **Kind**: global function  
 **Auteur**: Rémi Angot  
+<a name="cosineInterpolate"></a>
+
+## cosineInterpolate()
+**Kind**: global function  
+**Source**: : https://gist.github.com/ericelliott/80905b159e1f3b28634ce0a690682957  
+<a name="courbeInterpolee"></a>
+
+## courbeInterpolee(tableau, couleur, epaisseur, repere, xmin, xmax)
+**Kind**: global function  
+**Auteur**: Rémi Angot  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| tableau | <code>array</code> | de coordonnées [x,y] |
+| couleur | <code>string</code> |  |
+| epaisseur | <code>number</code> |  |
+| repere | <code>objet</code> | (ou tableau [xscale,yscale]) |
+| xmin | <code>number</code> |  |
+| xmax | <code>number</code> |  |
+
 <a name="TexteParPoint"></a>
 
 ## TexteParPoint()
