@@ -9,7 +9,7 @@ Comme cela est montré dans [cette vidéo](https://youtu.be/CTz1vpJG68E), il est
 * On télécharge la dernière version de [MathALEA](https://github.com/remiangot/MathALEA/archive/master.zip).
 * On ouvre le répertoire local de MathALEA avec Visual Studio Code.
 * On clique en bas à droite sur "Go Live".
-* On modifie un exercice dans /include/mathalea_exercices.js.
+* On modifie un exercice dans /exercices/.
 
 ## Autre méthode : serveur HTTP local avec Python
 
