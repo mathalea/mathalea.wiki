@@ -5,15 +5,15 @@ Ce dépôt Github contient toutes les sources pour le service MathALEA disponibl
 
 Les exercices de mathématiques à **données aléatoires** sont générés en javascript par les fichiers suivants : 
 
-* `include/mathalea_exercices.js` : pour la création des énoncés 
+* `mathalea.js` : est le fichier central du moteur pour la gestion de l'affichage dynamique des exercices et des divers formulaires de paramétrage sur `exercice.html`, `mathalea.html`, `mathalealatex.html`, `exo.html`, `alacarte.html` et `cm.html`.
 
-* `include/mathalea.js` : pour la gestion de l'affichage dynamique des exercices et des divers formulaires de paramétrage sur `exercice.html`, `mathalea.html` et `mathalealatex.html`
+* Pour chaque exercice, il y a un fichier javascript stocké dans `/exercices`.
 
-* `include/mathalea_outils.js` : pour les fonctions utiles à la création des exercices
 
-* `include/mathalea_diaporama.js` pour la gestion de l'affichage des exercices sous la forme d'un diaporama chronométré sur `cm.html`
+* `module/outils.js` : pour les fonctions utiles à la création des exercices
 
-* `include/alacarte.js` pour la gestion de l'affichage des exercices sur  `alacarte/`
+* `module/2d.js` : pour les fonctions de création de graphiques (objets géométriques, représentation graphique de fonction...)
+
 
 ## Documentation
 
@@ -21,5 +21,5 @@ Les exercices de mathématiques à **données aléatoires** sont générés en j
 
 * [Création d'un exercice](Création-d'un-exercice)
 
-* [Fonctions communes](Fonctions) disponibles dans `include/mathalea_outils.js`
+* [Fonctions communes](Fonctions) disponibles dans `modules/outils.js`
 
