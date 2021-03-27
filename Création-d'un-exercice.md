@@ -89,11 +89,6 @@ Un booléen **sortie_html** est défini sur chaque page qui utilise MathALEA car
 
 À noter que certains exercices ne sont disponibles que en mode web (ceux qui utilisent de la géométrie dynamique) et d'autres que en mode LaTeX (ceux qui nécessitent des macros comme pour le calcul posé ou les droites graduées).
 
-### Liste des exercices
-
-Dans la première ligne de `static/include/mathalea_exercices.js`, on définit un dictionnaire `liste_des_exercices_disponibles` contenant tous les exercices avec l'identifiant qui sera utilisé pour les appeler.
-
-Suivant la page appelée, les exercices qui n'ont pas de version HTML ou pas de version LaTeX sont supprimés du dictionnaire.
 
 ### Variante des exercices
 
