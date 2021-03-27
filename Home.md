@@ -21,5 +21,6 @@ Les exercices de mathématiques à **données aléatoires** sont générés en j
 
 * [Création d'un exercice](Création-d'un-exercice)
 
-* [Fonctions communes](Fonctions) disponibles dans `modules/outils.js`
+* [Participer au projet avec son propre dépôt sur Github](Participer-au-projet-(Merge-upstream-&-Pull-Request))
+
 
