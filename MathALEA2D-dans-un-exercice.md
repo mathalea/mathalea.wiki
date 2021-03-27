@@ -25,7 +25,7 @@ pixelsParCm = 20, // pour la sortie SVG cela permet d'agrandir ou de réduire la
 scale = 1 // pour la sortie SVG c'est l'attribut scale de tikzpicture
 ```
 
-### Liste des exercices utilisant MathALEA2D
+### Liste non exhaustive des exercices utilisant MathALEA2D
 
 - 6G10
 - 6G10-1
