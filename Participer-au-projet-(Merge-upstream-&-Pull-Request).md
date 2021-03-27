@@ -3,7 +3,7 @@ MathALEA est un projet ouvert et participatif. La petite communauté de programm
 
 Depuis janvier 2021, les contributeurs sont invités à créer un fork de ce dépôt.
 
-Régulièrement, il faudra récupérer les nouveautés du dépôt principal dans le fork.
+Régulièrement, il faudra récupérer les nouveautés du dépôt principal dans le fork. Voici comment faire avec GitHub Desktop : 
 
 ![](https://coopmaths.fr/tutos/fork01.jpg)
 
