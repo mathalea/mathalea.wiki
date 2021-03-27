@@ -23,4 +23,6 @@ Les exercices de mathématiques à **données aléatoires** sont générés en j
 
 * [Participer au projet avec son propre dépôt sur Github](Participer-au-projet-(Merge-upstream-&-Pull-Request))
 
+* [Diaporama du LiveCoding avec le rappel de quelques fonctions basiques](https://coopmaths.fr/liveCoding)
+
 
