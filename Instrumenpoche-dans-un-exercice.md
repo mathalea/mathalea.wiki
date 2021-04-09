@@ -57,4 +57,4 @@ texte_corr += anim.htmlBouton(numero_de_l_exercice, i)
 
 Pour créer et tester ses animations, on peut utiliser [coopmaths.fr/mathalea2iep.html](https://coopmaths.fr/mathalea2iep.html).
 
-Toutes les fonctions et macros constructions sont disponibles sur [coopmaths.fr/modules/doc/Alea2iep.html](https://coopmaths.fr/modules/doc/Alea2iep.html).
+Toutes les fonctions et macros constructions sont disponibles sur [https://coopmaths.fr/modules/doc/global.html](https://coopmaths.fr/modules/doc/global.html).
