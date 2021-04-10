@@ -19,12 +19,8 @@ anim.xml = `
    </INSTRUMENPOCHE>
 `
 
-texte_corr += anim.html(numero_de_l_exercice, i)
+texte_corr += anim.html()
 ```
-
-`anim.html()` a besoin de deux arguments, le numéro de l'exercice et le numéro de la question pour créer des identifiants uniques pour les éléments HTML.
-
-Le numéro de l'exercice est récupéré comme premier argument de la méthode `this.nouvelle_version = function (numero_de_l_exercice) {...}`
 
 À noter que l'on peut remplacer `anim.html()` par `anim.htmlBouton()` et ainsi avoir un bouton pour afficher ou masquer l'animation (qui est masquée par défaut au chargement).
 
@@ -52,7 +48,7 @@ anim.compasEcarterAvecRegle(BC)
 anim.compasTracerArcCentrePoint(B,C)
 anim.compasMasquer()
 
-texte_corr += anim.htmlBouton(numero_de_l_exercice, i)
+texte_corr += anim.htmlBouton()
 ```
 
 Pour créer et tester ses animations, on peut utiliser [coopmaths.fr/mathalea2iep.html](https://coopmaths.fr/mathalea2iep.html).
