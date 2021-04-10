@@ -3,7 +3,7 @@
 Pour intégrer Instrumenpoche dans un exercice, il faut créer une instance de l'objet `Alea2Iep`
 
 ```js
-import {Alea2iep} from "/modules/Alea2iep.js";
+import Alea2iep from "../../modules/Alea2iep.js";
 const anim = new Alea2iep()
 ```
 
