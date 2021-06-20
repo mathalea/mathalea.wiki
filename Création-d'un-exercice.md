@@ -5,7 +5,7 @@ Un exercice est un objet de la classe exercice. Il a plusieurs attributs (son ti
 ### Attributs des exercices
 
 * `this.titre`  
-* `this.consigne` : châine de caractères de préférence à l'infinitif 
+* `this.consigne` : chaîne de caractères de préférence à l'infinitif 
 * `this.consigne_correction` : chaîne de caractères en général vide qui précèdera la correction.
 * `this.liste_questions` : liste de chaînes de caractères avec chacune des questions. Chaque question est définie par la méthode this.nouvelle_version puis liste_de_question_to_contenu(this) renseigne this.contenu et this.contenu_correction
 * `this.liste_corrections` : idem avec la correction
