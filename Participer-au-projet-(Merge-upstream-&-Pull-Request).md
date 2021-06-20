@@ -1,4 +1,4 @@
-MathALEA est un projet ouvert et participatif. La petite communauté de programmeurs est toujours ravie quand un nouveau membre arrive et s'engage à accompagner et à former tout ceux qui veulent rejoindre l'aventure. 
+MathALEA est un projet ouvert et participatif. La petite communauté de programmeurs est toujours ravie quand un nouveau membre arrive et s'engage à accompagner et à former tous ceux qui veulent rejoindre l'aventure. 
 
 
 Depuis janvier 2021, les contributeurs sont invités à créer un fork de ce dépôt.
