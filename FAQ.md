@@ -29,7 +29,7 @@ fonctionnent sur le même principe et accepte un paramètre supplémentaire de t
 
 exemple : on n'utilise pas `if (a/b<1) `... mais `if(inferieur(a/b,1))` ... ça évite qu'avec un `a/b=0.99999999999987` qui en fait devrait être 1 on ait une réponse affirmative.
 
-Pour l'affichage (html et Latex) nous utilisons les fonctions maison : `tex_nombre(a)` est `tex_nombrec(expression)`
+Pour l'affichage (html et Latex) nous utilisons les fonctions maison : `texNombre(a)` est `texNombrec(expression)`
 
 La première affiche un nombre avec la virgule comme séparateur décimal et regroupe les chiffres de la partie entière par tranche de trois chiffres.
 
@@ -39,9 +39,9 @@ La deuxième fait exactement la même chose mais fait appel à calcul() pour év
 ### Problème de typage des paramètres
 Dans certains exercices MathAlea, il est possible de modifier certains paramètres comme le niveau de difficulté, le maximum du choix d'un nombre ...
 
-Dans le script, cela passe par des fonctions besoin_formulaire_numerique() qui renseigne la variable sup de l'exercice.
+Dans le script, cela passe par des fonctions besoinFormulaireNumerique() qui renseigne la variable sup de l'exercice.
 
-Même si le paramètre initial this.sup est une valeur numérique (en général un entier), celui qui est retourné par la fonction besoin_formulaire_numerique() est de type String.
+Même si le paramètre initial this.sup est une valeur numérique (en général un entier), celui qui est retourné par la fonction besoinFormulaireNumerique() est de type String.
 
 Dans une instruction comme 
 `if (this.sup==2) ...`
