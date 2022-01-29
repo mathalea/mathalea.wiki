@@ -35,21 +35,5 @@ console.log('simplification6 : ',simplification6.toString(), ' - latex -> ',simp
 ```
 
 On obtient ceci :
-```
-expression de départ :  2 * x + 3
-"modification" :  2 * x
-On ajoute 2x :  2 * x + 3 + 2 * x
-On soustrait 2x :  2 * x + 3 - 2 * x
-On multiplie par 2x :  (2 * x + 3) * 2 * x
-On divise par 2x :  (2 * x + 3) / (2 * x)
-On eleve à la puissance 2x :  (2 * x + 3) ^ (2 * x)
-On prend l'opposé :  -(2 * x + 3)
-simplification1 :  4 * x + 3  - latex ->  4\cdot x+3
-simplification2 :  3  - latex ->  3
-simplification3 :  2 * (2 * x + 3) * x  - latex ->  2\cdot\left(2\cdot x+3\right)\cdot x
-simplification4 :  (2 * x + 3) / (2 * x)  - latex ->  \frac{2\cdot x+3}{2\cdot x}
-simplification5 :  (2 * x + 3) ^ (2 * x)  - latex ->  {\left(2\cdot x+3\right)}^{2\cdot x}
-simplification6 :  -(2 * x + 3)  - latex ->  -\left(2\cdot x+3\right)
-```
 
 ![](https://user-images.githubusercontent.com/20231872/151664266-344cccbd-c02a-41a0-a41c-f5aa025b90f9.png)
