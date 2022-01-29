@@ -51,3 +51,5 @@ simplification4 :  (2 * x + 3) / (2 * x)  - latex ->  \frac{2\cdot x+3}{2\cdot x
 simplification5 :  (2 * x + 3) ^ (2 * x)  - latex ->  {\left(2\cdot x+3\right)}^{2\cdot x}
 simplification6 :  -(2 * x + 3)  - latex ->  -\left(2\cdot x+3\right)
 ```
+
+![](https://user-images.githubusercontent.com/20231872/151664266-344cccbd-c02a-41a0-a41c-f5aa025b90f9.png)
