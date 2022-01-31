@@ -4,9 +4,53 @@ Voilà, la doc que j'imagine à déposer dans un premier temps sur le WIKI de Gi
 * On limite au maximum le blabla et on donne des liens pour ceux qui veulent approfondir.
 * Si des niveaux ne sont pas représentés dans le code de mathAlea, on attendra que cela soit le cas pour faire avancer la doc.
 
-Voici, les contenus en fonction de l'idée que je me fais de la difficulté en programmation JavaScript
+0. Convention
+Dans le projet mathAlea, il a été choisi d'utiliser le style d'écriture camel case plutôt que le snake case.
+Ainsi, on écrira maVariable plutôt que ma_variable.
+Pour faciliter la compréhension du code, il est préférable de commencer par une majuscule les noms des classes afin de ne pas les confondre avec une simple méthode.
+Les identifiants (noms de variables, des fonctions et des classes) doivent être explicites.
+Par exemple, on remplacera donc les a, b, c par Exercice, listeTypeDeQuestions et consigne.
+
+
 1. Niveau débutant (types, variables, fonctions, imports et portées)
-2. Niveau intermédiaire (Base de la POO : class, variables d'instances, méthodes d'instance, Héritage, surcharge, polymorphisme, composition et retour sur l'interpréteur JS)
+Les identifiants **doivent ** commencer par une lettre, un tiret bas "_" ou un symbole dollar "$"
+ ```java sript
+        const listeTypeDeQuestions
+const besoinFormulaireText```
+        On donne pour le première fois le nom (identifiant) à une variable ou une fonction.
+        Il est possible de faire plusieurs déclarations sur une même ligne :```java sript
+        const listeTypeDeQuestions, besoinFormulaireText```     
+       
+* Les membres(pourquoi, comment (déclaration, affectation, définition et appel))
+Cela doit commencer par var, let ou const.
+Déclaration : On donne pour le première fois le nom (identifiant) à une variable ou une fonction.
+```java scrit
+ const 
+  ```
+  Déclaration et définition :
+```java scrit
+  function Reglages6M23(){
+	ExerciceConversionsAires.call(this);
+	this.sup = 3;
+	this.nbColsCorr = 1;
+}
+  ```
+ou bien
+  ```java scrit
+  const Reglages6M23 = function(){
+	ExerciceConversionsAires.call(this);
+	this.sup = 3;
+	this.nbColsCorr = 1;
+}
+Appel d'une fonction :
+Éviter les copier-coller et factoriser son code
+* Portées des références (Pourquoi, comment(var, const et let))
+* Les imports (pourquoi, comment)
+2. Niveau intermédiaire (pourquoi, comment(class, variables d'instances, méthodes d'instance, Héritage, surcharge, polymorphisme, composition et retour sur l'interpréteur JS))
+La programmation Orientée Objet (POO) est un paradigme basé sur l'encapsulation et la factorisation du code.
+La factorisation du code consiste à regrouper (c'est l'inverse du copié-collé), dans la mesure du possible, toutes les parties de code identiques ou qui font la même chose en un seul exemplaire afin d'être en mesure le plus facilement possible de :
+   * corriger les bugs
+   * ajouter de nouvelles fonctionnalités
 3. Niveau avancé (accessibilité (private), accesseur (getter), mutateur (setter), variable, méthodes de classe (static) et retour sur l'interpréteur JS)
 4. Niveau expert (mixin, héritage multiple, interfaces, design pattern, etc.)
 
@@ -15,3 +59,4 @@ Cela aura également pour conséquence de préparer une éventuelle internationa
 Rem2 : Afin de faire un véritable filtre sur la quantité d'informations, dans un premier temps, 
 on ne met qu'un seul lien (celui qui nous semble le "meilleur") par personne.
 Si vous estimez que votre lien pointe vers une ressource qui vous semble inférieure ou égale à celles déjà présentes, vous ne la déposez pas.
+1
