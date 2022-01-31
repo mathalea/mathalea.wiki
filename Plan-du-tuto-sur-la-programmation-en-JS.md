@@ -6,10 +6,10 @@ Voilà, la doc que j'imagine à déposer dans un premier temps sur le WIKI de Gi
 
 0. Convention
 Dans le projet mathAlea, il a été choisi d'utiliser le style d'écriture camel case plutôt que le snake case.
-Ainsi, on écrira maVariable plutôt que ma_variable.
+Ainsi, on écrira `maVariable` plutôt que `ma_variable`.
 Pour faciliter la compréhension du code, il est préférable de commencer par une majuscule les noms des classes afin de ne pas les confondre avec une simple méthode.
 Les identifiants (noms de variables, des fonctions et des classes) doivent être explicites.
-Par exemple, on remplacera donc les a, b, c par Exercice, listeTypeDeQuestions et consigne.
+Par exemple, on remplacera donc les `const a, b, c` par `const Exercice, listeTypeDeQuestions, consigne`.
 
 
 1. Niveau débutant (types, variables, fonctions, imports et portées)
