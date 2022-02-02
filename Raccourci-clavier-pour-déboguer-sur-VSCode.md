@@ -1,6 +1,5 @@
 ### DOC NON FINALISÉE, EN COURS D'ÉCRITURE
 
-Attention, si il n’y a pas de point d’arrêt, le programme ira jusqu’au bout et les variables disparaitront.
 # 1. Windows
 * **Ctrl+F5** : Lancer l'exécution sans déboguer
 * **F5** : Lancer le débogueur ou passer au point d'arrêt suivant
