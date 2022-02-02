@@ -1,10 +1,11 @@
+### DOC NON FINALISÉE, EN COURS D'ÉCRITURE
 Voilà, la doc que j'imagine à déposer dans un premier temps sur le WIKI de GitHub:
 * La doc se base sur de la pédagogie de projet. L'idée, c'est de n'utiliser que des exemples concrets déjà présents dans le code de mathAlea.
 * On montre un exemple minimaliste pour alléger le plus possible la (sur)charge cognitive.
 * On limite au maximum le blabla et on donne des liens pour ceux qui veulent approfondir.
 * Si des niveaux ne sont pas représentés dans le code de mathAlea, on attendra que cela soit le cas pour faire avancer la doc.
 
-0. Convention
+# 0. Convention
 Dans le projet mathAlea, il a été choisi d'utiliser le style d'écriture camel case plutôt que le snake case.
 Ainsi, on écrira `maVariable` plutôt que `ma_variable`.
 Pour faciliter la compréhension du code, il est préférable de commencer par une majuscule les noms des classes afin de ne pas les confondre avec une simple méthode.
@@ -12,7 +13,7 @@ Les identifiants (noms de variables, des fonctions et des classes) doivent être
 Par exemple, on remplacera donc les `const a, b, c` par `const Exercice, listeTypeDeQuestions, consigne`.
 
 
-1. Niveau débutant (types, variables, fonctions, imports et portées)
+# 1. Niveau débutant (types, variables, fonctions, imports et portées)
 Les identifiants **doivent ** commencer par une lettre, un tiret bas "_" ou un symbole dollar "$"
  ```java sript
         const listeTypeDeQuestions
@@ -46,13 +47,13 @@ Appel d'une fonction :
 Éviter les copier-coller et factoriser son code
 * Portées des références (Pourquoi, comment(var, const et let))
 * Les imports (pourquoi, comment)
-2. Niveau intermédiaire (pourquoi, comment(class, variables d'instances, méthodes d'instance, Héritage, surcharge, polymorphisme, composition et retour sur l'interpréteur JS))
+# 2. Niveau intermédiaire (pourquoi, comment(class, variables d'instances, méthodes d'instance, Héritage, surcharge, polymorphisme, composition et retour sur l'interpréteur JS))
 La programmation Orientée Objet (POO) est un paradigme basé sur l'encapsulation et la factorisation du code.
 La factorisation du code consiste à regrouper (c'est l'inverse du copié-collé), dans la mesure du possible, toutes les parties de code identiques ou qui font la même chose en un seul exemplaire afin d'être en mesure le plus facilement possible de :
    * corriger les bugs
    * ajouter de nouvelles fonctionnalités
-3. Niveau avancé (accessibilité (private), accesseur (getter), mutateur (setter), variable, méthodes de classe (static) et retour sur l'interpréteur JS)
-4. Niveau expert (mixin, héritage multiple, interfaces, design pattern, etc.)
+# 3. Niveau avancé (accessibilité (private), accesseur (getter), mutateur (setter), variable, méthodes de classe (static) et retour sur l'interpréteur JS)
+# 4. Niveau expert (mixin, héritage multiple, interfaces, design pattern, etc.)
 
 Rem1 : Comme déjà discuté dans Slack, on anglicise dès le début les identifiants (noms) pour ne plus mélanger du Français et de l'anglais.
 Cela aura également pour conséquence de préparer une éventuelle internationalisation.
