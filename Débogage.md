@@ -7,3 +7,10 @@ Par contre, si vous mettez dans le console.log() une fonction qui renvoie quelqu
 Cependant, pour déboguer de façon plus puissante et sans risquer des mauvaises interprétations, utilisez directement le débogueur de VSCode.
 Pour plus d'efficacité, vous pouvez également utiliser les raccourcis clavier :
 https://github.com/mathalea/mathalea/wiki/Raccourci-clavier-pour-d%C3%A9boguer-sur-VSCode
+
+**Les variables**
+
+Grâce au sous-menu nommé VARIABLES, vous pouvez à tout moment visualiser, sous forme d'arbre, l'état de tous les objets créés par votre code.
+Cela est très instructif, pour suivre les différentes valeurs que prennent les variables mais surtout pour comprendre comment l'interpréteur (moteur JS) a construit les objets. En particulier, cela permet de visualiser le chainage des prototypes afin de bien comprendre l'héritage (par prototypage).
+
+**Attention, si il n’y a pas de point d’arrêt, le programme ira jusqu’au bout et les variables disparaitront.**
