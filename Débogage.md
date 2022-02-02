@@ -11,6 +11,7 @@ Par contre, si vous mettez dans le console.log() une fonction qui renvoie quelqu
 Cependant, pour déboguer de façon plus puissante et sans risquer des mauvaises interprétations, utilisez directement le débogueur de VSCode.
 Pour plus d'efficacité, vous pouvez également utiliser les raccourcis clavier :
 https://github.com/mathalea/mathalea/wiki/Raccourci-clavier-pour-d%C3%A9boguer-sur-VSCode
+https://code.visualstudio.com/Docs/editor/debugging
 # 0. Configuration
 Vous pouvez configurer différents scénarios de débogage.
 En voici, deux :
