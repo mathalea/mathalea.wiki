@@ -4,14 +4,48 @@
 
 **Attention au débogage avec console.log**
 
-Même si votre programme fonctionne parfaitement, si vous faites un console.log(instance1.maFonctionQuiNRenvoieRien('lolo')) avec une fonction qui ne renvoie rien, vous obtiendrez un undefined.
+Même si votre programme fonctionne parfaitement, si vous faites un console.log(instance1.maFonctionQuiNRenvoieRien(param)) avec une fonction qui ne renvoie rien, vous obtiendrez un undefined.
 
 Par contre, si vous mettez dans le console.log() une fonction qui renvoie quelque chose, tout sera ok.
 
 Cependant, pour déboguer de façon plus puissante et sans risquer des mauvaises interprétations, utilisez directement le débogueur de VSCode.
 Pour plus d'efficacité, vous pouvez également utiliser les raccourcis clavier :
 https://github.com/mathalea/mathalea/wiki/Raccourci-clavier-pour-d%C3%A9boguer-sur-VSCode
-**Les points d'arrêts**
+# 0. Configuration
+Vous pouvez configurer différents scénarios de débogage.
+En voici, deux :
+Le premier (Tests JS Pure) permet de vérifier ou de mieux comprendre n'importe quel code JS pur, sans se soucier de mathAlea.
+Le second (mathAlea) permet de déboguer du code mathAlea avec l'ouverture d'un serveur web qui tourne localement sur le port 8080. Cela permet de visualiser directement sur le navigateur l'exercice sur lequel vous êtes en train de travailler.
+Configuration pour tester du JS pur et mathAlea :
+```javascript
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+
+        {   "name": "Tests JS Pure",
+            "type": "node",
+            "request": "launch",
+            "program": "${file}", // Lance le débugger sur le fichier sur lequel on est en train de travailler
+
+        /**
+            "cwd": "${workspaceFolder}\\testsJS", // current working directory : Ça permet d'écrire directement
+            // "program": "testClassPerteDuThis.js" au lieu d'être obligé d'écrire "program": "${workspaceFolder}\\testsJS\\testClassPerteDuThis.js"
+            "program": "testClassPerteDuThis.js"
+        */
+        },
+          {
+            "name": "mathAlea",
+            "type": "pwa-chrome",
+            "request": "launch",
+            "url": "http://localhost:8080/mathalea.html",
+            "webRoot": "${workspaceFolder}"
+        }
+    ]
+}
+```
 
 # 1. Les points d'arrêts
 
