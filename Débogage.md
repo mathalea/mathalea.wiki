@@ -9,9 +9,10 @@ Même si votre programme fonctionne parfaitement, si vous faites un console.log(
 Par contre, si vous mettez dans le console.log() une fonction qui renvoie quelque chose, tout sera ok.
 
 Cependant, pour déboguer de façon plus puissante et sans risquer des mauvaises interprétations, utilisez directement le débogueur de VSCode.
+https://code.visualstudio.com/Docs/editor/debugging
 Pour plus d'efficacité, vous pouvez également utiliser les raccourcis clavier :
 https://github.com/mathalea/mathalea/wiki/Raccourci-clavier-pour-d%C3%A9boguer-sur-VSCode
-https://code.visualstudio.com/Docs/editor/debugging
+
 # 0. Configuration
 Vous pouvez configurer différents scénarios de débogage.
 En voici, deux :
