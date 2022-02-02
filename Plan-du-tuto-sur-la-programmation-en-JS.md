@@ -31,28 +31,37 @@ Déclaration : On donne pour le première fois le nom (identifiant) à une varia
   Déclaration et définition :
 ```java scrit
   function Reglages6M23(){
-	ExerciceConversionsAires.call(this);
-	this.sup = 3;
-	this.nbColsCorr = 1;
+	ExerciceConversionsAires.call(this)
+	this.sup = 3
+	this.nbColsCorr = 1
 }
   ```
 ou bien
   ```java scrit
   const Reglages6M23 = function(){
-	ExerciceConversionsAires.call(this);
-	this.sup = 3;
-	this.nbColsCorr = 1;
+	ExerciceConversionsAires.call(this)
+	this.sup = 3
+	this.nbColsCorr = 1
 }
+```
+
 Appel d'une fonction :
+  ```java scrit
+  Reglages6M23()
+}
+```
 Éviter les copier-coller et factoriser son code
 * Portées des références (Pourquoi, comment(var, const et let))
 * Les imports (pourquoi, comment)
+
 **2. Niveau intermédiaire** (pourquoi, comment(class, variables d'instances, méthodes d'instance, Héritage, surcharge, polymorphisme, composition et retour sur l'interpréteur JS))
 La programmation Orientée Objet (POO) est un paradigme basé sur l'encapsulation et la factorisation du code.
 La factorisation du code consiste à regrouper (c'est l'inverse du copié-collé), dans la mesure du possible, toutes les parties de code identiques ou qui font la même chose en un seul exemplaire afin d'être en mesure le plus facilement possible de :
    * corriger les bugs
    * ajouter de nouvelles fonctionnalités
+
 **3. Niveau avancé** (accessibilité (private), accesseur (getter), mutateur (setter), variable, méthodes de classe (static) et retour sur l'interpréteur JS)
+
 **4. Niveau expert** (mixin, héritage multiple, interfaces, design pattern, etc.)
 
 Rem1 : Comme déjà discuté dans Slack, on anglicise dès le début les identifiants (noms) pour ne plus mélanger du Français et de l'anglais.
