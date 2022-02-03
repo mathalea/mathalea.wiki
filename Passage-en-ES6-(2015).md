@@ -1,9 +1,17 @@
 ### EN COURS D'ÉCRITURE
 jE VOUS INVITE À APPORTER VOTRE PIERRE À L'ÉDIFICE
+
 Petit tuto pour mettre à jour son code JS
 https://www.w3schools.com/js/js_es6.asp
 
 1.var -> let ou const
+
+La portée (scope) d'une variable déclarée avec `var` est la totalité de la fonction où `var` est écrit. Cela peut poser des problèmes quand on souhaite réduire cette portée à des parties plus petites du code.
+
+`let` et `const` résolvent ce problème en réduisant la portée au bloc où la déclaration a eu lieu.
+
+De plus, `const` signifie que la variable ne peut pas être réaffectéé (à ne pas confondre avec immutable), alors que c'est l'inverse pour `let`.
+Bref, on utilise la plupart du temps `const` sauf quand la variable est réaffectée (VSCode vous l'indiquera dans l'onglet "PROBLEMS")
 
 2.Arrow Functions
 
