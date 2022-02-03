@@ -17,6 +17,7 @@ export default function TypeExo() {
 }
 ```
 vers
+
 ```javascipt
 export default class TypeExo extends Exercice {
     constructor () { //  Attention, ici on reprend les paramètres de la fonction constructeur, s'il y a des paramètres, il faut les répercuter ici bien sur
