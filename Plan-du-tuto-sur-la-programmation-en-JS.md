@@ -8,7 +8,7 @@ Voilà, la doc que j'imagine à déposer dans un premier temps sur le WIKI de Gi
 **0. Convention**
 Dans le projet mathAlea, il a été choisi d'utiliser le style d'écriture camel case plutôt que le snake case.
 Ainsi, on écrira `maVariable` plutôt que `ma_variable`.
-Pour faciliter la compréhension du code, il est préférable de commencer par une majuscule les noms des classes afin de ne pas les confondre avec une simple méthode.
+Pour faciliter la compréhension du code, il est préférable de commencer par une majuscule les noms des classes afin de ne pas les confondre avec une simple méthode:`Exercice`
 Les identifiants (noms de variables, des fonctions et des classes) doivent être explicites.
 Par exemple, on remplacera donc les `const a, b, c` par `const Exercice, listeTypeDeQuestions, consigne`.
 
@@ -21,7 +21,8 @@ Par exemple, on remplacera donc les `const a, b, c` par `const Exercice, listeTy
 Les identifiants **doivent ** commencer par une lettre, un tiret bas "_" ou un symbole dollar "$"
  ```javascript
 const listeTypeDeQuestions
-const besoinFormulaireText```
+const besoinFormulaireText
+```
 
 Il est possible de faire plusieurs déclarations sur une même ligne :
 ```javascript
@@ -43,28 +44,28 @@ function a (...) {
 Cela doit commencer par var, let ou const.
 Déclaration : On donne pour le première fois le nom (identifiant) à une variable ou une fonction.
 ```javascript
- const 
-  ```
+const 
+```
   Déclaration et définition :
 ```javascript
-  function Reglages6M23(){
-	ExerciceConversionsAires.call(this)
-	this.sup = 3
-	this.nbColsCorr = 1
-}```
+function Reglages6M23(){
+  ExerciceConversionsAires.call(this)
+  this.sup = 3
+  this.nbColsCorr = 1
+}
+```
 ou bien
 ```javascrict
 const Reglages6M23 = function(){
-ExerciceConversionsAires.call(this)
-this.sup = 3
-this.nbColsCorr = 1
+  ExerciceConversionsAires.call(this)
+  this.sup = 3
+  this.nbColsCorr = 1
 }
 ```
 
 Appel d'une fonction :
-  ```javascript
-  Reglages6M23()
-}
+```javascript
+Reglages6M23()
 ```
 Éviter les copier-coller et factoriser son code
 * Portées des références (Pourquoi, comment(var, const et let))
