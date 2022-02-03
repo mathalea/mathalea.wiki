@@ -2,11 +2,17 @@
 jE VOUS INVITE À APPORTER VOTRE PIERRE À L'ÉDIFICE
 Petit tuto pour mettre à jour son code JS
 https://www.w3schools.com/js/js_es6.asp
+
 1.var -> let ou const
+
 2.Arrow Functions
+
 3.For/of
+
 4.Map Objects
+
 5.Set Objects
+
 6.fonction constructeur -> Classes
 ```javascript
 export default function TypeExo() {
@@ -28,20 +34,37 @@ export default class TypeExo extends Exercice {
   nouvelleVersion () {...} // Dernière chose, en sortant du constructeur la fonction nouvelleVersion, on obtient bien une méthode d'instance. Ce qui est équivalent à faire TypeExo.prototype.nouvelleVersion = function () {...}
 }
 ```
+
 7.Promises
+
 8.Symbol
+
 9.Default Parameters
+
 10.Function Rest Parameter
+
 11.String.includes()
+
 12.String.startsWith()
+
 13.String.endsWith()
+
 14.Array.from()
+
 15.Array keys()
+
 16.Array find()
+
 17.Array findIndex()
+
 18.New Math Methods
+
 19.New Number Properties
+
 20.New Number Methods
+
 21.New Global Methods
+
 22.Iterables Object.entries
+
 23.JavaScript Modules
