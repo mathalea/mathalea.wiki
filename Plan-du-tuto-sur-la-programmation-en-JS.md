@@ -14,39 +14,55 @@ Par exemple, on remplacera donc les `const a, b, c` par `const Exercice, listeTy
 
 
 **1. Niveau débutant** (types, variables, fonctions, imports et portées)
+* Déclaration
+
+**Déclarer **: Donner pour le première fois le nom (l'identifiant) à une variable, une fonction, une classe, une instance, etc.
+
 Les identifiants **doivent ** commencer par une lettre, un tiret bas "_" ou un symbole dollar "$"
- ```java sript
-        const listeTypeDeQuestions
+ ```javascript
+const listeTypeDeQuestions
 const besoinFormulaireText```
-        On donne pour le première fois le nom (identifiant) à une variable ou une fonction.
-        Il est possible de faire plusieurs déclarations sur une même ligne :```java sript
-        const listeTypeDeQuestions, besoinFormulaireText```     
-       
+
+Il est possible de faire plusieurs déclarations sur une même ligne :
+```javascript
+const listeTypeDeQuestions, besoinFormulaireText
+```
+On ne peut pas déclarer plusieurs fois la même variable
+```javascript
+const a = ...
+const a = ...
+```
+Ou plus subtile
+```javascript
+const a = ...
+function a (...) {
+  ....
+}
+```
 * Les membres(pourquoi, comment (déclaration, affectation, définition et appel))
 Cela doit commencer par var, let ou const.
 Déclaration : On donne pour le première fois le nom (identifiant) à une variable ou une fonction.
-```java scrit
+```javascript
  const 
   ```
   Déclaration et définition :
-```java scrit
+```javascript
   function Reglages6M23(){
 	ExerciceConversionsAires.call(this)
 	this.sup = 3
 	this.nbColsCorr = 1
-}
-  ```
+}```
 ou bien
-  ```java scrit
-  const Reglages6M23 = function(){
-	ExerciceConversionsAires.call(this)
-	this.sup = 3
-	this.nbColsCorr = 1
+```javascrict
+const Reglages6M23 = function(){
+ExerciceConversionsAires.call(this)
+this.sup = 3
+this.nbColsCorr = 1
 }
 ```
 
 Appel d'une fonction :
-  ```java scrit
+  ```javascript
   Reglages6M23()
 }
 ```
