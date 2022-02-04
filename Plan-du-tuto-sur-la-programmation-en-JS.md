@@ -2,15 +2,17 @@
 Voilà, la doc que j'imagine à déposer dans un premier temps sur le WIKI de GitHub:
 * La doc se base sur de la pédagogie de projet. L'idée, c'est de n'utiliser que des exemples concrets déjà présents dans le code de mathAlea.
 * On montre un exemple minimaliste pour alléger le plus possible la (sur)charge cognitive.
-* On limite au maximum le blabla et on donne des liens pour ceux qui veulent approfondir.
+* On met le strict minimum et on donne des liens pour ceux qui veulent approfondir.
 * Si des niveaux ne sont pas représentés dans le code de mathAlea, on attendra que cela soit le cas pour faire avancer la doc.
 
 **0. Convention**
-Dans le projet mathAlea, il a été choisi d'utiliser le style d'écriture camel case plutôt que le snake case.
+* Dans le projet mathAlea, il a été choisi d'utiliser le style d'écriture camel case plutôt que le snake case.
 Ainsi, on écrira `maVariable` plutôt que `ma_variable`.
-Pour faciliter la compréhension du code, il est préférable de commencer par une majuscule les noms des classes afin de ne pas les confondre avec une simple méthode:`Exercice`
-Les identifiants (noms de variables, des fonctions et des classes) doivent être explicites.
+* Les constantes (au sens mathématique) sont en majuscules. `PI, NOMBRE_DE_JOURS_DANS_LA_SEMAINE`
+* Pour faciliter la compréhension du code, il est préférable de commencer par une majuscule les noms des classes afin de ne pas les confondre avec une simple méthode:`Exercice`
+* Les identifiants (noms de variables, des fonctions et des classes) doivent être explicites.
 Par exemple, on remplacera donc les `const a, b, c` par `const Exercice, listeTypeDeQuestions, consigne`.
+
 
 
 **1. Niveau débutant** (types, variables, fonctions, imports et portées)
@@ -55,7 +57,7 @@ function Reglages6M23(){
 }
 ```
 ou bien
-```javascrict
+```javascript
 const Reglages6M23 = function(){
   ExerciceConversionsAires.call(this)
   this.sup = 3
