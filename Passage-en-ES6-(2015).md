@@ -32,7 +32,7 @@ export default function TypeExo() {
 ```
 vers
 
-```javascipt
+```javascript
 export default class TypeExo extends Exercice {
     constructor () { //  Attention, ici on reprend les paramètres de la fonction constructeur, s'il y a des paramètres, il faut les répercuter ici bien sur
     super() // Appel du constructeur de la classe mère (Exercice)
@@ -40,6 +40,26 @@ export default class TypeExo extends Exercice {
   }
 
   nouvelleVersion () {...} // Dernière chose, en sortant du constructeur la fonction nouvelleVersion, on obtient bien une méthode d'instance. Ce qui est équivalent à faire TypeExo.prototype.nouvelleVersion = function () {...}
+}
+```
+Exemple avec des paramètres dans la fonction constructeur :
+```javascript
+export default function TablesParametres (tablesParDefaut = '2-3-4-5-6-7-8-9') {
+    this.titre = titre
+    TablesDeMultiplications.call(this, tablesParDefaut)
+    this.sup2 = 2
+    this.tailleDiaporama = 3
+  }
+```
+Cela donne avec une classe :
+```javascript
+export default class TablesParametres extends TablesDeMultiplications {
+  constructor (tablesParDefaut = '2-3-4-5-6-7-8-9') {
+    super(tablesParDefaut)
+    this.titre = titre
+    this.sup2 = 2
+    this.tailleDiaporama = 3
+  }
 }
 ```
 
