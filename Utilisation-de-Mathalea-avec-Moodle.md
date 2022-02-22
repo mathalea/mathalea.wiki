@@ -26,7 +26,7 @@ Appuyez sur le lien "Ajouter" et sélectionnez "de la banque de question".
 
 Il ne vous reste plus qu'à cocher les questions que vous souhaitez ajouter, puis à cliquer sur le bouton "Ajouter les questions sélectionnée".
 
-![image](https://user-images.githubusercontent.com/53106394/155230882-c37ada03-25b6-4c57-ad68-a4fe663b813d.png)
+![image](https://user-images.githubusercontent.com/53106394/155233063-d9bdf5a1-39dd-4b68-bf3a-6e4546f5ab7b.png)
 
 # Astuce
 
