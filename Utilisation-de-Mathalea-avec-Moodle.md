@@ -1,6 +1,8 @@
-# Récupération de l'exportation GIFT des questions
+Mathalea offre la possibilité d'exporter les questions afin de les intégrer directement dans un quiz moodle. Cela vous permettra par exemple d'enregistrer automatiquement les résultats des élèves.
 
-Si vous n'avez pas créé ou modifié de question, vous pouvez directement récupérer le fichier `moodle.xml` se trouvant dans le dossier `exercices/tools/`. Dans le cas contraire, vous devrez regénérer ce fichier en exécutant le fichier `generer_moodle.py` présent dans ce même dossier.
+# Récupération de l'exportation GIFT des questions
+Rendez-vous sur le site de mathalea puis ouvrir le menu Professeur et choisir `Export vers Moodle`.
+Sélectionner les exercices de votre choix, puis appuyez sur le bouton `Télécharger`.
 
 # Import des questions dans la banque de question
 
