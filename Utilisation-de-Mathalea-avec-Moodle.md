@@ -32,7 +32,9 @@ Il ne vous reste plus qu'à cocher les questions que vous souhaitez ajouter, pui
 
 # Quelques remarques sur la configuration du test
 
-Il est conseillée de configurer le test pour n'afficher qu'une seule question par page.
+Il est conseillé de configurer le test sur "Feedback à postériori". Dans le cas contraire la validation d'un exercice entraînera un rechargement de la page qui fera perdre le travail en cours sur un exercice sur la même page. Une autre possibilité est de configurer l'exercice sur "Feedback immédiat" mais de configurer le test pour n'afficher qu'une seule question par page.
+
+Mathalea n'est pas compatible avec les autres modes de comportement de question. Veuillez noter également que quelque soit la configuration du test, l'élève obtiendra la note ainsi que la correction de sa question lorsqu'il validera sa réponse.
 
 # Astuce
 
