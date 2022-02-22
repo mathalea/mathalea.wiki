@@ -1,4 +1,4 @@
- Tuto pour mettre en place un projet typeScript avec ViteJS
+# Tuto pour mettre en place un projet typeScript avec ViteJS
 
 Vite est un outil de développement de build qui permet de délivrer du code front-end en utilisant les modules EcmaScript natif.
 Au lieu de générer un "bundle" à chaque modification d'un fichier, ViteJS utilise le support des imports natifs en créant un serveur personnalisé (basé sur koa) qui va délivrer des fichiers JS compatibles avec votre navigateur web.
