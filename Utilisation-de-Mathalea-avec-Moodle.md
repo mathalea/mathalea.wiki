@@ -12,7 +12,7 @@ Accédez au menu d'importation dans la banque de question via le menu de votre a
 <td><img src="https://user-images.githubusercontent.com/53106394/155229764-400df559-8af3-4ebf-adae-22d9fb4f3585.png" width="100%" /></td>
 </tr></table>
 
-Sélectionner le format XML Moodle, déposez votre fichier dans la zone prévu à cet effet et appuyez sur le bouton d'importation.
+Sélectionner le format  `Format GIFT`, déposez votre fichier dans la zone prévu à cet effet et appuyez sur le bouton d'importation.
 
 # Ajouter des questions au test
 
