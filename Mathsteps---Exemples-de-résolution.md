@@ -17,8 +17,6 @@
 ```Javascript
   // Résoudre une équation en affichant toutes les étapes, les sous-étapes et les commentaires
   exercice = resoudre('3*x+6=5*x-2', { comment: true, reduceSteps: false, substeps: true })
-  break
-}
 ```
 * [betaEquations,s=144](http://localhost:8080/mathalea.html?ex=betaEquations,s=144,n=1,cd=1&serie=uAXn&z=1&v=ex)
 
