@@ -1,3 +1,5 @@
+Egalement pour effectuer des tests avec une version de mathsteps en ligne : [https://evykassirer.github.io/mathsteps-website/](https://evykassirer.github.io/mathsteps-website/)
+
 * [betaEquations,s=140](http://localhost:8080/mathalea.html?ex=betaEquations,s=140,n=1,cd=1&serie=uAXn&z=1&v=ex)
 ```Javascript
  // Résoudre une équation
