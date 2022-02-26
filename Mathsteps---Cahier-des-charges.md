@@ -28,6 +28,7 @@ Deux chantiers :
 - transformer une équation : une tentative a été faite dans Mathsteps pour utiliser l'identité (a+b)^2=(a+b)(a+b) et pour utiliser l'identité (a/b)^2= a^2/b^2 et une autre dans la fonction resoudre() pour transformer a/x=b/c en a*c=b*x.
 - la mise en forme des étapes de la résolution d'une équation : c'est ce que fait resoudre() principalement. On peut imaginer des méthodes sur l'objet resoudre() plutôt que des paramètres (voir plus ci-dessous les propositions).
 
+# Une classe Equation
 `equation = new Equation('égalité', '3*x+7', '6*x-8')` ou bien `new Equation('3*x+7', 'égalité', '6*x-8')` ou bien on reprend ton idée mais on traite la string avec une expression régulière pour déterminer le type de l'équation. Par exemple, si l'utilisateur entre `new Equation('3*x+7<6*x-8')` nous on s'arrange pour obtenir le type et les membres.
 ```Javascript
 class Expression{
