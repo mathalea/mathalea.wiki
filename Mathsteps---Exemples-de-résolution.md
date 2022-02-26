@@ -1,5 +1,5 @@
 # Le mathstep d'origine
-Mathstep est une librairie qui permet d'obtenir les étapes de résolution d'une équation, d'une inéquation (mais aussi d'un calcul, d'un développement-rédcution).
+Mathstep est une librairie qui permet d'obtenir les étapes de résolution d'une équation, d'une inéquation (mais aussi d'un calcul, d'un développement-réduction).
 
 Voici une interface réalisée par l'auteur de Mathsteps et permettant de le tester en ligne :
 
