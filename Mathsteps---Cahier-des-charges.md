@@ -102,9 +102,9 @@ droit.developper().simplifier()
 monEquation.operateur('*',2).simplifier()
 ```
 
-# Propriétés d'un objet resolution
+# Une classe Resolution
 ```Javascript
-resolution = new resolution('3*x+7=6*x-8')
+resolution = new Resolution('3*x+7=6*x-8')
 resolution.colorChange = blue // couleur des changements
 resolution.display = 'colonnes' //
 resolution.substeps = true | false
