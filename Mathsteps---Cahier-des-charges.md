@@ -7,12 +7,11 @@ Rem Loïc : En fait cela dépend où l'on met la phrase (L'action (verbe à l'in
 * Internationaliser ?
 * La fonction resoudre() doit-elle proposer plus d'outils de mise en forme ?
 
-
-Rem Loïc : Il faudrait faire une classe avec différentes méthodes parmi lesquelles il y aurait des méthodes spécialisées dans les calculs et d'autres dans la mise en forme.
+<br>Rem Loïc : Il faudrait faire une classe avec différentes méthodes parmi lesquelles il y aurait des méthodes spécialisées dans les calculs et d'autres dans la mise en forme.
 
 # Le code
 Faut-il poursuivre le développement avec une fonction ou bien passer à un objet equation ?
-Rem Loïc : Voir à plusieurs objets. Par exemple, Equation (convention : Majuscule car classe), Expression ainsi une Equation aurait un membre de gauche qui serait une instance de Expression. Idem avec membre de droite. Je verrais bien un type 'égalité', 'inégalité' pour Equation.
+<br>Rem Loïc : Voir à plusieurs objets. Par exemple, Equation (convention : Majuscule car classe), Expression ainsi une Equation aurait un membre de gauche qui serait une instance de Expression. Idem avec membre de droite. Je verrais bien un type 'égalité', 'inégalité' pour Equation.
 
 `equation = new Equation('égalité', '3*x+7', '6*x-8')` ou bien `new Equation('3*x+7', 'égalité', '6*x-8')` ou bien on reprend ton idée mais on traite la string avec une expression régulière pour déterminer le type de l'équation. Par exemple, si l'utilisateur entre `new Equation('3*x+7<6*x-8')` nous on s'arrange pour obtenir le type et les membres.
 ```Javascript
