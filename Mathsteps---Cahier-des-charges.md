@@ -7,6 +7,7 @@ Rem Loïc : En fait cela dépend où l'on met la phrase (L'action (verbe à l'in
 * Internationaliser ?
 * La fonction resoudre() doit-elle proposer plus d'outils de mise en forme ?
 
+
 Rem Loïc : Il faudrait faire une classe avec différentes méthodes parmi lesquelles il y aurait des méthodes spécialisées dans les calculs et d'autres dans la mise en forme.
 
 # Le code
