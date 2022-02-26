@@ -1,7 +1,7 @@
 # Présentation de la résolution
 
 * Remplacer les formes à l'infinitif ? soustraire -> soustraction
-Rem Loïc : En fait cela dépend où l'on met la phrase (L'action (verbe à l'infinitif) devrait être réservée au point de départ) tandis que soustraction devrait être réservé au résultat de l'action. C'est beaucoup plus visible quand on met des opérateurs fléchés.
+<br>Rem Loïc : En fait cela dépend où l'on met la phrase (L'action (verbe à l'infinitif) devrait être réservée au point de départ) tandis que soustraction devrait être réservé au résultat de l'action. C'est beaucoup plus visible quand on met des opérateurs fléchés.
 * _Version Latex_ : Présentation en lignes plutôt qu'en colonnes ?
 * _Version Html_ avec des folders comme [ici](https://evykassirer.github.io/mathsteps-website/) ?
 * Internationaliser ?
