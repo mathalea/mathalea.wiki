@@ -1,4 +1,20 @@
+# Le mathstepsn d'origine
 Egalement pour effectuer des tests avec une version de mathsteps en ligne : [https://evykassirer.github.io/mathsteps-website/](https://evykassirer.github.io/mathsteps-website/)
+# Utiliser la fonction resoudre
+```Javascript
+import { resoudre } from '../../modules/outilsMathjs.js'
+
+[...]
+
+exercice = resoudre('3*x+2=8')
+
+[...]
+
+this.listeQuestions.push(exercice.texte)
+this.listeCorrections.push(exercice.texteCorr)
+```
+
+# Quelques exemples de paramaétrages
 
 * [betaEquations,s=140](http://localhost:8080/mathalea.html?ex=betaEquations,s=140,n=1,cd=1&serie=uAXn&z=1&v=ex)
 ```Javascript
