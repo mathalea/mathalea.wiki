@@ -14,7 +14,7 @@ this.listeQuestions.push(exercice.texte)
 this.listeCorrections.push(exercice.texteCorr)
 ```
 
-# Quelques exemples de paramaétrages
+# Quelques exemples de paramétrages
 
 * [betaEquations,s=140](http://localhost:8080/mathalea.html?ex=betaEquations,s=140,n=1,cd=1&serie=uAXn&z=1&v=ex)
 ```Javascript
