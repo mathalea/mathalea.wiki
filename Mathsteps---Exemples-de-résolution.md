@@ -1,5 +1,9 @@
 # Le mathstep d'origine
-Egalement pour effectuer des tests avec une version de mathsteps en ligne : [https://evykassirer.github.io/mathsteps-website/](https://evykassirer.github.io/mathsteps-website/)
+Mathstep est une librairie qui permet d'obetnir les étapes de résolution d'une équation, d'une inéquation (mais aussi d'un calcul, d'un développement-rédcution).
+
+Voici une interface réalisée par l'auteur de Mathsteps et permettant de le tester en ligne :
+
+[https://evykassirer.github.io/mathsteps-website/](https://evykassirer.github.io/mathsteps-website/)
 # Utiliser la fonction resoudre
 ```Javascript
 import { resoudre } from '../../modules/outilsMathjs.js'
