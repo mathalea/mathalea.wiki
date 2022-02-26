@@ -1,4 +1,4 @@
-# Le mathstepsn d'origine
+# Le mathstep d'origine
 Egalement pour effectuer des tests avec une version de mathsteps en ligne : [https://evykassirer.github.io/mathsteps-website/](https://evykassirer.github.io/mathsteps-website/)
 # Utiliser la fonction resoudre
 ```Javascript
