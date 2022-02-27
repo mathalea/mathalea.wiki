@@ -1,0 +1,6 @@
+## Coder une course aux nombres (le plus simple pour débuter !)
+- [Coder une course aux nombres](https://github.com/mathalea/mathalea/wiki/Coder-une-course-aux-nombres)
+## Coder un exercice classique (avec toute la puissance de MathALEA !)
+- [Coder un exercice classique](https://github.com/mathalea/mathalea/wiki/Coder-un-exercice-classique)
+- [Rendre un exercice interactif](https://github.com/mathalea/mathalea/wiki/Rendre-un-exercice-interactif)
+- [Rendre un exercice exportable AMC](https://github.com/mathalea/mathalea/wiki/Rendre-un-exercice-exportable-AMC)
