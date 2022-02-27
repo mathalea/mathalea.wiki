@@ -38,7 +38,7 @@ Pour que les exercices dédiés aux courses aux nombres soient rangés au bon en
 * Mettre la réponse attendue dans `this.reponse`
 * Tester l'exercice en lançant dans un terminal `pnpm start`
 
-Par défaut, on compare des expressions littérales ou des nombres. Si vous voulez comparer autre chose (textes, fractions, longueurs par exemple, vous pouvez voir comment faire [ici](https://coopmaths.fr/documentation/tutorial-Rendre_un_exercice_interactif_simple.html#14))
+Par défaut, on compare des expressions littérales ou des nombres. Si vous voulez comparer autre chose (textes, fractions, longueurs par exemple, vous pouvez voir comment faire [ici](https://github.com/mathalea/mathalea/wiki/Rendre-un-exercice-interactif#typeInteractivite_mathLive_CAN))
 #### **Étape 6 : Partager l'exercice**
 Pour partager votre travail et le rendre accessible aux autres, vous pouvez saisir les commandes suivantes dans un terminal :
 * `git add RÉFÉRENCE.js` pour ajouter votre fichier à la liste de ceux qui seront pris en compte lors du prochain commit
