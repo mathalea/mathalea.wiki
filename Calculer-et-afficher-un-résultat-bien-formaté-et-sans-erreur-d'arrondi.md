@@ -24,7 +24,7 @@ Number(12345.6789).toLocaleString() // `'12 345,678 9'` <- une chaîne de caract
 ```
 ### Calculer et afficher en une seule ligne des nombres décimaux jusqu'à 13 chiffres significatifs
 ``` js
-Number(0.1+0.2).toFixed(1).toLocaleString() // `'0,3'` <- une chaîne de caractères avec une virgule comme séparateur décimal
+Number(0.1+0.2).toLocaleString('FR-fr', {maximumFractionDigits: 1}) // `'0,3'` <- une chaîne de caractères avec une virgule comme séparateur décimal
 ```
 
 ## Nombres décimaux de plus de 13 chiffres significatifs
