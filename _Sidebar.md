@@ -1,7 +1,7 @@
 <ul>
   <li><a href='https://github.com/mathalea/mathalea/wiki'>Home</a></li>
   <li><a href='https://github.com/mathalea/mathalea/wiki/Architecture-du-code'>Architecture du code</a></li>
-  <li>Mathsteps</li>
+  <li><a href='https://github.com/mathalea/mathalea/wiki/Mathsteps'>Mathsteps</a></li>
     <ul>
       <li><a href='https://github.com/mathalea/mathalea/wiki/Mathsteps---Cahier-des-charges'>Cahier des charges</a></li>
       <li><a href='https://github.com/mathalea/mathalea/wiki/Mathsteps---Exemples-de-r%C3%A9solution'>Exemples de résolution</a></li>
