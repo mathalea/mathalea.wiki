@@ -1,6 +1,5 @@
-# Fonctions utilisées
-- `Number(nombre).toLocaleString()` permet de formater le nombre en fonction de la syntaxe locale, donc avec le séparateur décimal et les séparateur de classe.
-- `Number(nombre).toFixed(n)` permet de convertir le nombre à virgule flottante en un nombre à décimale fixe avec n chiffres dans la partie décimale.
+# Fonction utilisée
+- `Number(nombre).toLocaleString('FR-fr', {maximumFractionDigits: 1})` permet de formater le nombre en fonction de la syntaxe locale, donc avec le séparateur décimal et les séparateur de classe (`maximumFractionDigits` correspond au nombre de signes après la virgule).
 
 # Exemples
 ## Nombres entiers
@@ -10,7 +9,7 @@
 ```
 ### Afficher des nombres entiers
 ``` js
-Number(12345678).toLocaleString() // '12 345 678' <- une chaîne de caractères
+Number(12345678).toLocaleString('FR-fr') // '12 345 678' <- une chaîne de caractères
 ```
 
 ## Nombres décimaux jusqu'à 13 chiffres significatifs
@@ -20,7 +19,7 @@ Number(0.1+0.2).toFixed(1) // 0.3 <- un nombre avec un point comme séparateur d
 ```
 ### Afficher des nombres décimaux jusqu'à 13 chiffres significatifs
 ``` js
-Number(12345.6789).toLocaleString() // `'12 345,6789'` <- une chaîne de caractères avec une virgule comme séparateur décimal et un espace séparateur de classe dans la partie entière
+Number(12345.6789).toLocaleString('FR-fr') // `'12 345,6789'` <- une chaîne de caractères avec une virgule comme séparateur décimal et un espace séparateur de classe dans la partie entière
 ```
 ### Calculer et afficher en une seule ligne des nombres décimaux jusqu'à 13 chiffres significatifs
 ``` js
