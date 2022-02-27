@@ -1,15 +1,15 @@
 Toutes nos documents sont sous licence libre (AGPL pour le JavaScript CC-BY-SA pour le tex et les pdf).
 Ce fichier décrit les choix d'architecture de code et les outils de développement utilisés.
 
-## <a id="arborescence" href="#arborescence">Arborescence</a>
-#### <a id="les-dossiers-principaux" href="#les-dossiers-principaux">Les dossiers principaux</a>
+## Arborescence
+#### Les dossiers principaux
 - Les exercices sont rangés par niveau dans `/src/js/exercices/`.
 - Les fonctions que l'on souhaite utiliser dans plusieurs exercices sont à ranger dans `/src/js/modules/`.
 - Les fichiers statiques légers sont à déposer dans `/assets/`.
 - Les fichiers statiques lourds (vidéos...) sont à déposer dans le dépôt du site coopmaths.
 - Les sources des tutoriels sont dans `/jsdoc/tutorials` et les fichiers statiques destinés aux tutoriels sont dans `/jsdoc/static/`.
 
-#### <a id="les-autres" href="#les-autres">Les autres</a>
+#### Les autres
 - Le dossier `/build/` contient la version en développement du site [coopmaths.fr](https://coopmaths.fr/), est construit avec `pnpm run build` et est consultable en faisant `pnpm start`.
 - Le dossier `/documentation/` contient toute la documentation générée à l'aide de jsdoc et consultable en ligne [ici](https://coopmaths.fr/documentation/) et en local en faisant `pnpm run doc:show`.
 - Le dossier `/node_modules/` contient toutes les dépendances installées grâce à `pnpm i`.
@@ -17,12 +17,12 @@ Ce fichier décrit les choix d'architecture de code et les outils de développem
 - Le dossier `/tasks/` contient des fichiers permettant la création de la liste des exercices `pnpm build:dicos` et de la doc `pnpm run build:doc` ainsi que l'affichage de cette dernière `pnpm run doc:show`.
 - Le dossier `/testsBrowser/` contient le nécessaire pour lancer des tests automatisés (par exemple lancer tous les exercices pour voir s'il n'y a pas d'erreur dans la console).
 
-## <a id="package-json" href="#package-json">package.json</a>
+## package.json
 le format json du `package.json` ne permettant pas d'y ajouter des commentaires, voici quelques explications sur son contenu
 
 Cf la [doc officielle](https://docs.npmjs.com/cli/v7/configuring-npm/package-json)
 
-## <a id="dependances" href="#dependances"> Dépendances </a>
+## Dépendances
 
 Si vous voulez faire un super truc, l'outil nécessaire se trouve ci-dessous, probablement :)
 
@@ -90,13 +90,13 @@ Si vous voulez faire un super truc, l'outil nécessaire se trouve ci-dessous, pr
 **Données présentes dans le README.MD mais présentes ni dans les `devDependencies`, ni les `dependencies` du `package.json`, ni dans le dossier `/src/assets/externalJs/`. Où sont-elles ?**
 * [Download.js](http://danml.com/download.html) CCBY2 (pour le téléchargement du fichier LaTeX généré).
 
-## <a id="navigateurs-cibles" href="#navigateurs-cibles">Navigateurs ciblés</a>
+## Navigateurs ciblés
 Avant le passage à webpack, mathalea exigeait des navigateurs récents (qui gèrent les [imports dynamiques](https://caniuse.com/?search=es6-module-dynamic-import)), on garde pour ce moment ce critère avec `"browserslist ["supports es6-module-dynamic-import"]`. Attention, il ne faut pas mettre de targets dans la conf babel (sinon browserlist est ignoré et c'est targets qui impose ses choix).
 
-## <a id="configuration-babel" href="#configuration-babel">Configuration babel</a>
+## Configuration babel
 On se limite à une configuration minimaliste :
 * https://babeljs.io/docs/en/babel-preset-env
 * [useBuiltIns: "usage"](https://babeljs.io/docs/en/babel-preset-env#usebuiltins) avec core-js 3, pour ne charger que les polyfill nécessaires pour le navigateur courant (donc souvent aucun), et alléger les js produits.
 
-## <a id="configuration-eslint" href="#configuration-eslint">Configuration eslint</a>
+## Configuration eslint
 On suit la norme de style de code de [standardJs](https://standardjs.com/).
