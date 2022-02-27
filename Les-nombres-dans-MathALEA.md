@@ -26,7 +26,7 @@ Ces méthodes renvoient des chaines de caractères :
 ``` js
 Number(1.234e-23).toFixed(30) // '0.000000000000000000000012340000'
 ```
-- `Number().toLocaleString()` permet de formater le nombre en fonction de la syntaxe locale, donc avec le séparateur décimal et les séparateur de classe.
+- `Number().toLocaleString('FR-fr')` permet de formater le nombre en fonction de la syntaxe locale, donc avec le séparateur décimal et les séparateur de classe.
 - `Number().toString()` fait la même chose mais au format US soit avec le . comme séparateur décimal.
 - `Number().toPrecision(n)` produit une chaine de caractère représentant le nombre avec n chiffres significatifs.
 ``` js
@@ -68,7 +68,7 @@ La solution, ici, c'est de limiter l'affichage aux seuls chiffres significatifs 
 
 Et pour cela, il n'y a vraiment pas besoin de la fonction calcul :
 ``` js
-Number(0.1+0.2).toFixed(1).toLocaleString() // `0,3`
+Number(0.1+0.2).toLocaleString('FR-fr', {maximumFractionDigits: 1}) // -> '0,3'
 ```
 
 Ainsi, pour la plupart des nombres à produire en sortie html ou LateX, `calcul` est inutile, seule une fonction limitant le nombre de chiffres significatifs est ce qu'il faut.
