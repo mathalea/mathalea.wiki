@@ -35,24 +35,25 @@ Le corollaire étant, si vous êtes bloqués par une erreur, passez en revue les
 ## Paramétrage de VSC (Visual Studio Code)
 - Ouvrir VSC.
 - Il vous proposera très rapidement d'installer le module linguistique pour le traduire en français. Sachez que dans la suite de ce tuto, ce seront les noms anglais qui seront utilisés donc si vous voulez faire le choix de le traduire en français, mieux vaut attendre la fin du tuto ;).
-- Cliquer sur "Source Control" dans le panneau de gauche, puis "Clone Repository" et ensuite sur "Clone from GitHub". [image](img/Config_VSC-1.png)
+- Cliquer sur "Source Control" dans le panneau de gauche, puis "Clone Repository" et ensuite sur "Clone from GitHub". [image](https://user-images.githubusercontent.com/85620848/155867784-8db0596a-88be-4ee7-9b03-d484ebee41cb.png)
 - Vous devrez alors vous connecter sur GitHub et autoriser VSC à accéder à votre compte.
-- Rechercher "mathalea" dans la barre du haut et cliquer sur "mathalea/mathalea" qui est le dépôt original (s'il n'y a pas de barre de recherche en haut, cliquer à nouveau sur "Clone Repository"). [image](img/Config_VSC-2.png)
+- Rechercher "mathalea" dans la barre du haut et cliquer sur "mathalea/mathalea" qui est le dépôt original (s'il n'y a pas de barre de recherche en haut, cliquer à nouveau sur "Clone Repository"). [image](https://user-images.githubusercontent.com/85620848/155867806-dc9209b8-aef9-4776-a34e-1dc82f13d46c.png)
 - Il faut ensuite choisir dans quel dossier local sera copié le code source de mathalea et ensuite laisser la copie se faire tranquillement.
-- Une fois la copie terminée, vous pourrez ouvrir directement le dossier grâce à la notification en bas à droite (si vous n'étiez pas devant l'ordinateur à ce moment là et que vous l'avez loupée, vous pouvez la faire réapparaître avec la toute petite cloche en bas à droite). [image](img/Config_VSC-3.png)
-- Vous avez maintenant accès au code source de MathALEA soigneusement copié sur votre ordinateur ! [image](img/Config_VSC-4.png)
+- Une fois la copie terminée, vous pourrez ouvrir directement le dossier grâce à la notification en bas à droite (si vous n'étiez pas devant l'ordinateur à ce moment là et que vous l'avez loupée, vous pouvez la faire réapparaître avec la toute petite cloche en bas à droite). [image](https://user-images.githubusercontent.com/85620848/155867815-c87e8b88-425d-4b39-8139-2378436ebb27.png)
+- Vous avez maintenant accès au code source de MathALEA soigneusement copié sur votre ordinateur ! [image](https://user-images.githubusercontent.com/85620848/155867822-9f1af737-61b2-4f92-b0a4-a8f524bfce66.png)
+
 - Vous pouvez le parcourir rapidement si vous êtes curieux ou continuer le paramétrage :)
 - Installer l’extension [ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint).
 - Ouvrir le terminal (CTRL+J pour **Windows** et **Linux** ou CTRL+` pour **Mac**).
     - Sur **Windows**, le terminal par défaut est **powershell** mais il rend plus compliqué les étapes suivantes, nous allons donc le remplacer par **cmd**. Pour cela :
-        - Cliquer sur la petite flèche qui pointe vers le bas à droite du terminal puis sur "Select Default Profile". [image](img/Config_VSC-5.png)
-        - Cliquer sur Command Prompt dans le menu qui s'affiche puis fermer le terminal actuel grâce à la petite poubelle en bas à droite. [image](img/Config_VSC-6.png)
-        - Vous pouvez réouvrir un nouveau terminal avec (CTRL+J) et vérifier que ce n'est plus **powershell** mais **cmd** (s'il y a un souci fermez et relancez VSC). [image](img/Config_VSC-7.png)
+        - Cliquer sur la petite flèche qui pointe vers le bas à droite du terminal puis sur "Select Default Profile". [image](https://user-images.githubusercontent.com/85620848/155867829-c422f304-6573-45fc-9c27-72bb3fddc8a1.png)
+        - Cliquer sur Command Prompt dans le menu qui s'affiche puis fermer le terminal actuel grâce à la petite poubelle en bas à droite. [image](https://user-images.githubusercontent.com/85620848/155867834-a6184504-326f-4be8-a4af-a1280e6b469d.png)
+        - Vous pouvez réouvrir un nouveau terminal avec (CTRL+J) et vérifier que ce n'est plus **powershell** mais **cmd** (s'il y a un souci fermez et relancez VSC). [image](https://user-images.githubusercontent.com/85620848/155867840-ee98f8d6-0654-49c1-8cb5-e7a81713a7be.png)
     - Remarque : Si vous voulez conserver **powershell**, à chaque fois que vous voudrez lancer un script qui commence par `npm` ou `pnpm`, il faudra faire :
         - `Set-ExecutionPolicy -ExecutionPolicy Unrestricted -Scope CurrentUser` pour enlever la sécurité.
         - `pnpm votreCommande` pour exécuter votre commande.
         - `Set-ExecutionPolicy -ExecutionPolicy Restricted -Scope CurrentUser` pour remettre la sécurité.
-- Installer pnpm (uniquement en cas de première installation sur cet ordinateur, si vous tentez de l'installer à nouveau, il vous affichera [un message d'erreur](img/Erreur-6.png) vous prévenant qu'il est déjà installé).
+- Installer pnpm (uniquement en cas de première installation sur cet ordinateur, si vous tentez de l'installer à nouveau, il vous affichera [un message d'erreur](https://user-images.githubusercontent.com/85620848/155867850-7430b662-369e-4964-92fc-6ea4bf225d85.png) vous prévenant qu'il est déjà installé).
     - Sur **Windows** il faut être administrateur et saisir `npm install -g pnpm` dans le terminal.
     - Sur **Mac** et **Linux** il faut le préfixer de `sudo`, ce qui donne `sudo npm install -g pnpm`.
 - De la même façon, saisir `pnpm i` pour installer les dépendances nécessaires (ça prendra un moment si c'est la première fois, faites autre chose en attendant mais ne fermez pas le logiciel pour éviter les problèmes). Il faudra le refaire lorsqu'on intègrera de nouveaux outils externes, ce qui n'arrivera pas tous les jours (on préviendra sur Slack).
