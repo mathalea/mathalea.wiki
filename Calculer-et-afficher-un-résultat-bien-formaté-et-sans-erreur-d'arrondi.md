@@ -15,7 +15,7 @@ Number(12345678).toLocaleString('FR-fr') // '12 345 678' <- une chaîne de carac
 ## Nombres décimaux jusqu'à 13 chiffres significatifs
 ### Calculer avec des nombres décimaux jusqu'à 13 chiffres significatifs
 ``` js
-Number(0.1+0.2).toFixed(1) // 0.3 <- un nombre avec un point comme séparateur décimal
+Number(0.1+0.2).toFixed(1) // '0.3'<- un nombre avec un point comme séparateur décimal
 ```
 ### Afficher des nombres décimaux jusqu'à 13 chiffres significatifs
 ``` js
