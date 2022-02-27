@@ -147,7 +147,7 @@ setReponse (this, i, a, {digits : 0, decimals : 0, signe : false, exposantNbChif
 ```
 Les 3 premiers paramètres sont obligatoires et désignent, respectivement, l'exercice appelant, le numéro de la question dans la programmation de l'exercice et la réponse attendue.
 
-A cela, s'ajoutent toute sorte de paramètres optionnels dont la plupart servent uniquement afin de rendre un exercice exportable AMC, soit de [façon automatisée](#compatibilite_interactivite_AMC), soit de [façon autonome](tutorial-Rendre_un_exercice_exportable_AMC.html). Seul le dernier paramètre `formatInteractif` est pertinent ici et indique le type de réponses attendues. On verra son utilité au [prochain paragraphe](#typeInteractivite_mathLive_types_reponses).
+A cela, s'ajoutent toute sorte de paramètres optionnels dont la plupart servent uniquement afin de rendre un exercice exportable AMC, soit de [façon automatisée](#compatibilite_interactivite_AMC), soit de [façon autonome](https://github.com/mathalea/mathalea/wiki/Rendre-un-exercice-exportable-AMC). Seul le dernier paramètre `formatInteractif` est pertinent ici et indique le type de réponses attendues. On verra son utilité au [prochain paragraphe](#typeInteractivite_mathLive_types_reponses).
 
 - Le fonctionnement, par défaut, de la fonction `setReponse()` est de comparer des expressions des nombres ou des résultats de calcul, de façon intuitive. On remarque que `formatInteractif: 'calcul'` étant défini par défaut, on peut s'en passer.
 
@@ -383,7 +383,7 @@ Le type `custom` est réservé aux concepteurs avertis. Il n'a pas de syntaxe pa
 
 ## <a id="compatibilite_interactivite_AMC" href="#compatibilite_interactivite_AMC"></a> [3. Compatibilité entre l'interactivité et un export AMC](#compatibilite_interactivite_AMC)
 
-Historiquement, la sortie des premiers exercices exportables AMC est plus précoce que la mise en place de l'interactivité dans les exercices. De ce fait, il existe une documentation indépendante qui permet de rendre un [exercice exportable AMC](tutorial-Rendre_un_exercice_exportable_AMC.html). L'interactivité et l'export AMC sont, donc, deux compléments d'exercices qui peuvent être indépendants.
+Historiquement, la sortie des premiers exercices exportables AMC est plus précoce que la mise en place de l'interactivité dans les exercices. De ce fait, il existe une documentation indépendante qui permet de [rendre un exercice exportable AMC](https://github.com/mathalea/mathalea/wiki/Rendre-un-exercice-exportable-AMC). L'interactivité et l'export AMC sont, donc, deux compléments d'exercices qui peuvent être indépendants.
 
 Toutefois, la création de l'interactivité dans un exercice, quel que soit le type d'interactivité choisi, permet de créer un **export AMC automatisé** par l'ajout de très peu de lignes de codes supplémentaires et sans aucune connaissance d'AMC. C'est ce codage qu'il ne faut pas hésiter de mettre en place quand on vient de rendre un exercice interactif.
 
@@ -408,9 +408,9 @@ De ce fait, lorsqu'on conçoit un exercice interactif, il serait bien de penser 
 
 Une fois qu'un exercice est interactif avec MathLive, quel que soit le formatInteractif choisi, l'export AMC automatisé est réalisable en très peu d'ajout de lignes de code. Souvent, deux lignes de codes suffisent ! En effet, grâce à la gestion anticipée de l'export AMC, certaines informations programmées lorsqu'on rend un exercice interactif sont également fournies instantanément à l'export AMC. De ce fait, très peu d'informations sont à rajouter pour qu'un export AMC soit fonctionnel.
 
-Si le concepteur de l'exercice souhaite un export AMC plus personnalisé, il se reportera à la méthode indépendante de rendre un [exercice exportable AMC](tutorial-Rendre_un_exercice_exportable_AMC.html).
+Si le concepteur de l'exercice souhaite un export AMC plus personnalisé, il se reportera à la méthode indépendante de [rendre un exercice exportable AMC](https://github.com/mathalea/mathalea/wiki/Rendre-un-exercice-exportable-AMC).
 
-**Remarque importante** : Si, en interactif, MathLive gère sans problème, via `setReponse`, un tableau de bonnes réponses, l'export AMC automatisé sera moins fonctionnel puisque AMC ne pouvant coder qu'une seule réponse, seule la première réponse du tableau sera considérée comme correcte dans AMC par ce procédé. Il faudra, soit changer la consigne pour l'export AMC, soit programmmer l'[export AMC de façon plus personnalisée](tutorial-Rendre_un_exercice_exportable_AMC.html).
+**Remarque importante** : Si, en interactif, MathLive gère sans problème, via `setReponse`, un tableau de bonnes réponses, l'export AMC automatisé sera moins fonctionnel puisque AMC ne pouvant coder qu'une seule réponse, seule la première réponse du tableau sera considérée comme correcte dans AMC par ce procédé. Il faudra, soit changer la consigne pour l'export AMC, soit programmmer l'[export AMC de façon plus personnalisée](https://github.com/mathalea/mathalea/wiki/Rendre-un-exercice-exportable-AMC).
 
 L'utilisation de `ajouteChampTexteMathLive` est propre à l'interactivité avec MathLive d'un exercice et non à un export pour AMC.
 
@@ -690,12 +690,12 @@ export const amcType = 'qcmMono' // ou 'qcmMult'
 ```
 ## <a id="export_AMC_automatise_cliqueFigure" href="#export_AMC_automatise_cliqueFigure"></a> [3. 3. L'export AMC automatisé avec `cliqueFigure`](#export_AMC_automatise_cliqueFigure)
 
-L'interactivité avec `cliqueFigure` étant sans doute la moins simple à mettre en œuvre, l'export AMC automatisé n'est pas mis en place. Toutefois, les deux exercices-témoins (6G10-3 et 4AI1-1) sont déjà exportables AMC. Les concepteurs intéressés pourront s'y référer et consulter la documentation pour [rendre un exercice exportable AMC](tutorial-Rendre_un_exercice_exportable_AMC.html).
+L'interactivité avec `cliqueFigure` étant sans doute la moins simple à mettre en œuvre, l'export AMC automatisé n'est pas mis en place. Toutefois, les deux exercices-témoins (6G10-3 et 4AI1-1) sont déjà exportables AMC. Les concepteurs intéressés pourront s'y référer et consulter la documentation pour [rendre un exercice exportable AMC](https://github.com/mathalea/mathalea/wiki/Rendre-un-exercice-exportable-AMC).
 
 
 ## <a id="export_AMC_automatise_listeDeroulante" href="#export_AMC_automatise_listeDeroulante"></a> [3. 4. L'export AMC automatisé avec `listeDeroulante`](#export_AMC_automatise_listeDeroulante)
 
-Octobre 2021 : Il n'existe qu'un seul exercice dans le format interactif `listeDeroulante` et il n'est pas encore exportable AMC. S'il devait l'étre ce ne serait pas en mode automatisé mais en mode indépendant via cette [documentation](tutorial-Rendre_un_exercice_exportable_AMC.html). car ce serait soit un QCM, soit une question ouverte au choix du concepteur.
+Octobre 2021 : Il n'existe qu'un seul exercice dans le format interactif `listeDeroulante` et il n'est pas encore exportable AMC. S'il devait l'étre ce ne serait pas en mode automatisé mais en mode indépendant via cette [documentation](https://github.com/mathalea/mathalea/wiki/Rendre-un-exercice-exportable-AMC). car ce serait soit un QCM, soit une question ouverte au choix du concepteur.
 
 
 ## <a id="export_AMC_automatise_custom" href="#export_AMC_automatise_custom"></a> [3. 5. L'export AMC automatisé avec `custom`](#export_AMC_automatise_custom)
