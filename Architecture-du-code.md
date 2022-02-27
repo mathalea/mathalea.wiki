@@ -22,7 +22,10 @@ le format json du `package.json` ne permettant pas d'y ajouter des commentaires,
 
 Cf la [doc officielle](https://docs.npmjs.com/cli/v7/configuring-npm/package-json)
 
-## <a id="dependances" href="#dependances"> Dépendances </a> (si vous voulez faire un super truc, l'outil nécessaire se trouve ci-dessous, probablement :) )
+## <a id="dependances" href="#dependances"> Dépendances </a>
+
+Si vous voulez faire un super truc, l'outil nécessaire se trouve ci-dessous, probablement :)
+
 **Dans l'entrée `dependencies` du `package.json` on indique les dépendances utilisées au runtime (par notre code quand il est exécuté)**
 * [Bugsnag](https://www.bugsnag.com) v. 7.15.0 : Outil de suivi des bugs.
 * [cortex-js/math-json](https://cortexjs.io/math-json/) v. 0.1.1 : Utilisé pour son clavier et la saisie des mathématiques dans les champs de réponses.
