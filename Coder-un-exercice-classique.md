@@ -28,7 +28,7 @@ Il n'y a pas d'interférence entre eux donc vous pouvez sans problème faire cer
 
 Les interfaces graphiques peuvent être plus faciles à prendre en main et permettent de faire très facilement des tâches très compliquées.
 
-Les lignes de commande nécessitent des "anti-sèches" au début mais ont les avantages d'avoir la même "interface" pour tout le monde et d'être "bavardes" en cas de problème, ce qui facilite grandement les échanges et les dépannages entre nous. D'autant plus qu'en cliquant sur [Utiliser_git_en_ligne_de_commandes](https://coopmaths.fr/documentation/tutorial-Utiliser_git_en_ligne_de_commandes.html) dans menu de gauche, vous aurez accès à des anti-sèches et à des solutions à différents messages d'erreur que vous pouvez rencontrer !
+Les lignes de commande nécessitent des "anti-sèches" au début mais ont les avantages d'avoir la même "interface" pour tout le monde et d'être "bavardes" en cas de problème, ce qui facilite grandement les échanges et les dépannages entre nous. D'autant plus qu'en cliquant sur [Utiliser_git_en_ligne_de_commandes](https://github.com/mathalea/mathalea/wiki/Utiliser-Git-en-ligne-de-commandes) dans menu de gauche, vous aurez accès à des anti-sèches et à des solutions à différents messages d'erreur que vous pouvez rencontrer !
 
 1. Commencer par se placer sur la branche master (locale) et la mettre à jour : saisir `git checkout master` puis `git pull` dans un terminal. [(GitKraken)](https://user-images.githubusercontent.com/85620848/155870949-4c754bbc-3dd5-4840-ac8c-df9745bfa0f5.png)
 2. Trouver à quelle [référence](https://coopmaths.fr/pdf/CoopMaths-Referentiel.pdf) l'exercice qu'on veut créer peut être rattaché.
@@ -60,7 +60,7 @@ lancez `pnpm i` ou bien `pnpm update` pour mettre à jour certains modules, puis
 - betaModèle32_cliqueFigure
 - betaModèle40_tableau_proportionnalite
 - betaModèle41_tableau_signes_variations
-Pour rentre un des modèles interactif, consulter le guide [Rendre_un_exercice_interactif_simple](https://coopmaths.fr/documentation/tutorial-Rendre_un_exercice_interactif_simple.html) dans le panneau de gauche
+Pour rentre un des modèles interactif, consulter le guide [Rendre un exercice interactif](https://github.com/mathalea/mathalea/wiki/Rendre-un-exercice-interactif) dans le panneau de gauche
 
 ## 3. Syntaxe des commit à respecter
 Afin d'avoir un changelog (notes de mises à jour) généré automatiquement, chaque **commit** doit être correctement préfixé.
