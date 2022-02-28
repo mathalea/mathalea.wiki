@@ -31,7 +31,7 @@ Number(1.234e-23).toFixed(30) // '0.000000000000000000000012340000'
 ``` js
 Number(2.55).toFixed(1)` -> '2.5' au lieu de '2.6
 ```
-- `Number(nombre).toLocaleString('FR-fr')` permet de formater le nombre en fonction de la syntaxe Française de France, donc avec le séparateur décimal ',' et les séparateurs de classe ' '. Si vous ne mettez pas de paramètre, la méthode toLocaleString ira cherche vos préférences linguistiques de votre navigateur, récupérera la locale 'FR-fr' et vous renverra le formatage en "Français de France", si votre navigateur est réglé de cette façon.
+- `Number(nombre).toLocaleString('FR-fr')` permet de formater le nombre en fonction de la syntaxe Française de France, donc avec le séparateur décimal ',' et les séparateurs de classe ' '. Si vous ne mettez pas de paramètre, la méthode toLocaleString ira chercher les préférences linguistiques de votre navigateur, récupérera la locale 'FR-fr' et vous renverra le formatage en "Français de France", si votre navigateur est réglé de cette façon.
 
 - `Number(nombre).toString(n)` convertit le nombre en base n (>=2). Exemple,
 ```js
@@ -41,33 +41,42 @@ Number(12.34).toString(5) // '22.1322222222222222222222'
 ```js
 Number(12.34).toString() // '12.34'
 ```
-- `Number(nombre).toPrecision(n)` produit une chaine de caractère représentant le nombre avec n chiffres significatifs.
+- `Number(nombre).toPrecision(n)` produit une chaine de caractère représentant le nombre avec n [chiffres significatifs](https://www.wikiwand.com/fr/Chiffre_significatif).
 ``` js
+Number(123.456).toPrecision(7) // '123.4560'
+Number(123.456).toPrecision(6) // '123.456'
 Number(123.456).toPrecision(5) // '123.46'
-Number(123.456).toPrecision(2) // '1.2e+2' ici 2 [chiffres significatifs](https://www.wikiwand.com/fr/Chiffre_significatif) sont insuffisants pour aller jusqu'à la virgule, d'où la notation scientifique.
+Number(123.456).toPrecision(2) // '1.2e+2' ici deux chiffres significatifs sont insuffisants pour aller jusqu'à la virgule, d'où la notation scientifique.
+Number(0.0456).toPrecision(5) // '0.045600' ici les 0 de gauche ne sont pas comptés comme des chiffres significatifs (ce qui n'est pas le cas des 0 de droites) donc la méthode ajoutera deux 0 à droite afin d'obtenir 5 chiffres significatifs.
 ```
-- `Number().toExponential(n)` retourne une chaine contenant le nombre en notation scientifique.
+- `Number().toExponential(n)` retourne une chaine contenant le nombre arrondi en notation scientifique arrondi avec n décimales.
+``` js
+Number(123.456).toExponential(3) // '1.235e+2'
+Number(123.456).toExponential(7) // '1.2345600e+2'
+Number(0.123456).toExponential(7) // '1.2345600e-1'
+
+```
 
 # 2. Produire des calculs exacts
 
-Comme nous l'avons vu, le format IEEE-754 possède des limitations pour le stockage des nombres réels.
+Comme nous l'avons vu, le format IEEE-754 possède des limitations pour le stockage de certains nombres réels.
 
 Depuis le début de l'aventure MathALEA, nous avons essayé de rectifier ça.
 
-La fonction calcul() était censée demander à Algebrite (une librairie de calcul formel puissante) d'effectuer les calculs. Or pour cela, il aurait fallu comme c'était prévu au départ, passer ce calcul sous la forme d'une chaine de caractères afin que javascript ne l'évalue pas avant Algebrite.
+La fonction calcul() (qui se trouve dans mathalea/src/js/modules/outils.js) était censée demander à [Algebrite](http://algebrite.org/) (une librairie de calcul formel puissante) d'effectuer les calculs. Or pour cela, il aurait fallu comme c'était prévu au départ, passer ce calcul sous la forme d'une chaine de caractères afin que javascript ne l'évalue pas avant Algebrite.
 
-Dans les faits, nous avons utilisé cette fonction avec des calculs effectués en javascript. Dés lors, l'usage d'Algebrite devenait complètement inutile.
+Or dans les faits, nous avons utilisé la fonction calcul() avec des calculs effectués en javascript. Dés lors, l'usage d'Algebrite été complètement dénaturé .
 
-En effet : `calcul(1/10 + 2/10)` est tout simplement un `calcul(0.30000000000000004)` déguisé !
+En effet : `calcul(1/10 + 2/10)` est tout simplement un `calcul(0.30000000000000004)` implicite!
 
 Pire, on s'est aperçu qu'Algebrite arrondissait alors le nombre à 10^-6, ce qui dans ce cas est convenable, mais dans des cas où la précision était plus importante, c'était la catastrophe.
 
-Depuis, la fonction `calcul()` est devenue tout simplement une fonction qui arrondit le nombre à la précision souhaitée, qui ne peut cependant pas dépasser 10^-13 sans voir apparaitre les erreurs d'arrondis de conversion.
+Depuis, la fonction `calcul()` est devenue tout simplement une fonction qui arrondit le nombre à la précision souhaitée, qui ne peut cependant pas dépasser 10^-13 sans voir apparaitre des erreurs d'arrondis.
 
 Mais cette solution a un talon d'Achille, car elle retourne un nombre en virgule flottante, qu'il faut stocker, et donc qui possède toujours ces erreurs d'arrondis.
 
-Par exemple : `calcul(0.1+0.1, 1)` retourne `0.2` mais si on y regarde d'un peu plus près :
-`calcul(0.1+0.1, 1).toFixed(18)` retourne `0.200000000000000011` !
+Par exemple : `calcul(0.1+0.1, 1)` semble retourner `0.2` mais si on y regarde d'un peu plus près :
+`calcul(0.1+0.1, 1).toFixed(18)` retourne `0.200000000000000011` car `Number(0.2).toFixed(18)` renvoie `'0.200000000000000011'`!
 
 Moralités :
 - `calcul(expressionCalculeeParJavascript)` ne sert à rien ! (enfin si : à arrondir à 13 chiffres significatifs, pour avoir des chiffres inattendus dés le 16e !)
