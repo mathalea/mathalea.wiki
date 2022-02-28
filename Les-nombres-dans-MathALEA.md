@@ -26,14 +26,25 @@ L'objet Number possède des propriétés et des méthodes bien utiles :
 ``` js
 Number(1.234e-23).toFixed(30) // '0.000000000000000000000012340000'
 ```
-**Attention**, toFixed fait des erreurs même avec n petit. Exemple, `Number(2.55).toFixed(1)` -> '2.5' au lieu de '2.6'
-- `Number(nombre).toLocaleString('FR-fr')` permet de formater le nombre en fonction de la syntaxe Française de France, donc avec le séparateur décimal '.' et les séparateurs de classe ' '. Si vous ne mettez pas de paramètre, la méthode toLocaleString ira cherche vos préférences linguistiques de votre navigateur, récupérera la locale 'FR-fr' et vous renverra le formatage en "Français de France", si votre navigateur est réglé de cette façon.
 
-- `Number(nombre).toString(n)` convertit le nombre en base n. Exemple, `Number(12.34).toString(23) // 'c.7ijhle5mc9f'`. Par défaut n = 10, donc `Number(12.34).toString() // '12.34'`
+**Attention**, toFixed fait des erreurs même avec n petit. Exemple,
+``` js
+Number(2.55).toFixed(1)` -> '2.5' au lieu de '2.6
+```
+- `Number(nombre).toLocaleString('FR-fr')` permet de formater le nombre en fonction de la syntaxe Française de France, donc avec le séparateur décimal ',' et les séparateurs de classe ' '. Si vous ne mettez pas de paramètre, la méthode toLocaleString ira cherche vos préférences linguistiques de votre navigateur, récupérera la locale 'FR-fr' et vous renverra le formatage en "Français de France", si votre navigateur est réglé de cette façon.
+
+- `Number(nombre).toString(n)` convertit le nombre en base n (>=2). Exemple,
+```js
+Number(12.34).toString(5) // '22.1322222222222222222222'
+```
+ Par défaut n = 10, donc 
+```js
+Number(12.34).toString() // '12.34'
+```
 - `Number(nombre).toPrecision(n)` produit une chaine de caractère représentant le nombre avec n chiffres significatifs.
 ``` js
 Number(123.456).toPrecision(5) // '123.46'
-Number(123.456).toPrecision(2) // '1.2e+2' ici 2 chiffres significatifs sont insuffisant pour aller jusqu'à la virgule, d'où la notation scientifique.
+Number(123.456).toPrecision(2) // '1.2e+2' ici 2 [chiffres significatifs](https://www.wikiwand.com/fr/Chiffre_significatif) sont insuffisants pour aller jusqu'à la virgule, d'où la notation scientifique.
 ```
 - `Number().toExponential(n)` retourne une chaine contenant le nombre en notation scientifique.
 
