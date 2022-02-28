@@ -3,7 +3,7 @@
 les nombres sont des primitives du langage javascript. Ils sont stockés en utilisant le format IEEE-754 qui code un nombre en binaire avec 64 bits.
 Le format IEEE-754 permet de représenter des valeurs entre ±2^−1022 et ±2^+1023, ce qui correspond à des valeurs entre ±10^−308 et ±10^+308 avec une précision sur 53 bits.
 
-Pour faire simple, un tel nombre permet de récupérer un nombre décimal avec 18 chiffres au maximum.
+Pour faire simple, un tel nombre permet de récupérer un nombre sous forme décimale avec 18 chiffres au maximum.
 
 De plus, l'utilisation du binaire pour stocker les nombres à virgule (float) peut conduire à des erreurs de calculs.
 
