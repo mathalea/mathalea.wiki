@@ -14,7 +14,7 @@ Le classique exemple est :
 
 C'est tout a fait normal compte tenu de la façon dont sont stockés les nombres. Si le sujet vous intéresse, il y a cette vidéo qui explique très bien pourquoi : [https://youtu.be/CDYiwshriWw](https://youtu.be/CDYiwshriWw)
 
-Nous verrons dans la prochaine partie quelle stratégie nous utilisons dans Mathalea pour éviter ces problèmes.
+Nous verrons dans la prochaine partie quelle stratégie nous utilisons dans MathALEA pour éviter ces problèmes.
 
 Les nombres entiers compris sur l'intervalle ±2^53 − 1 peuvent être représentés exactement sans erreur.
 
@@ -79,7 +79,7 @@ Il faudra alors employer les grands moyens : on passera par l'usage de la librai
 
 # 3. Affichage
 
-`texNombre(nombre,precision)` est la fonction de Mathalea qui s'occupera de formater les nombres en chaine de caractères exploitable en LaTeX. A ce titre, elle contient souvent des commandes Latex comme `\numprint` ou `\thickspace` qui sont du plus mauvais effet en html si la sortie de `texNombre()` ne passe pas par le transpileur LaTeX/html qu'est `Katex.render()`. Pour ce faire, elle doit impérativement s'utiliser à l'intérieur des délimiteurs $  $ qui encadrent toute expression LaTeX.
+`texNombre(nombre,precision)` est la fonction de MathALEA qui s'occupera de formater les nombres en chaine de caractères exploitable en LaTeX. A ce titre, elle contient souvent des commandes Latex comme `\numprint` ou `\thickspace` qui sont du plus mauvais effet en html si la sortie de `texNombre()` ne passe pas par le transpileur LaTeX/html qu'est `Katex.render()`. Pour ce faire, elle doit impérativement s'utiliser à l'intérieur des délimiteurs $  $ qui encadrent toute expression LaTeX.
 
 L'alternative en texte brut (non interprété par `Katex.render()`) est la fonction `stringNombre()`
 
@@ -138,13 +138,13 @@ Il n'est pas question pour l'instant d'utiliser `texNombre()` avec des objets de
 
 Pour afficher de tels objets, on passera par la méthode `toString()` de l'objet.
 
-Mais cette méthode utilise le format anglais avec le point comme séparateur décimal donc elle n'est pas très utile pour Mathalea sauf à traiter ensuite la chaine obtenue à l'aide d'un formateur maison.
+Mais cette méthode utilise le format anglais avec le point comme séparateur décimal donc elle n'est pas très utile pour MathALEA sauf à traiter ensuite la chaine obtenue à l'aide d'un formateur maison.
 
 Il semble qu'une méthode `toLocaleString()` soit prévue... mais pour l'instant, elle ne fonctionne pas avec `'fr-FR'`.
 
 Pour tester les possibilités de la classe `Decimal`, j'ai trouvé ce site https://mikemcl.github.io/decimal.js/ qui vous permet d'utiliser la classe `Decimal` directement dans la console car la classe est définie dans le code de la page html.
 
-Il faut savoir que decimal.js est inclus dans les dépendances de mathjs.js en version 7.1.1 mais dans mathalea à priori en version 10.3.1
+Il faut savoir que decimal.js est inclus dans les dépendances de mathjs.js en version 7.1.1 mais dans MathALEA à priori en version 10.3.1
 
 ``` js
 import { Decimal } from 'decimal' devrait vous donner accès à la classe. (non testé)
