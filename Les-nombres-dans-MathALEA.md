@@ -16,7 +16,7 @@ C'est tout a fait normal compte tenu de la façon dont sont stockés les nombres
 
 Nous verrons dans la prochaine partie quelle stratégie nous utilisons dans MathALEA pour éviter ces problèmes.
 
-Les nombres entiers compris sur l'intervalle [-2^53 + 1; 2^53 − 1] peuvent être représentés exactement sans erreur.
+Les nombres entiers relatifs appartenant à l'intervalle [-2^53 + 1; 2^53 − 1] peuvent être représentés sans erreur.
 
 L'objet Number possède des propriétés et des méthodes bien utiles :
 
@@ -26,10 +26,10 @@ L'objet Number possède des propriétés et des méthodes bien utiles :
 ``` js
 Number(1.234e-23).toFixed(30) // '0.000000000000000000000012340000'
 ```
-**Attention**, toFixed fait des erreurs même avec n petit. Exemple, `2.55.toFixed(1)` -> 2.5 au lieu de 2.6
-- `Number(nombre).toLocaleString('FR-fr')` permet de formater le nombre en fonction de la syntaxe Française, donc avec le séparateur décimal et les séparateurs de classe. Si vous ne mettez pas de paramètre, la méthode toLocaleString ira cherche vos préférences linguistiques de votre navigateur, récupérera la locale 'FR-fr' et vous renverra le formatage en "Français de France", si votre navigateur est réglé pour le Français.
+**Attention**, toFixed fait des erreurs même avec n petit. Exemple, `Number(2.55).toFixed(1)` -> '2.5' au lieu de '2.6'
+- `Number(nombre).toLocaleString('FR-fr')` permet de formater le nombre en fonction de la syntaxe Française de France, donc avec le séparateur décimal '.' et les séparateurs de classe ' '. Si vous ne mettez pas de paramètre, la méthode toLocaleString ira cherche vos préférences linguistiques de votre navigateur, récupérera la locale 'FR-fr' et vous renverra le formatage en "Français de France", si votre navigateur est réglé de cette façon.
 
-- `Number(nombre).toString()` fait la même chose mais au format US soit avec le '.' comme séparateur décimal et les ' ' comme séparateur de classe.
+- `Number(nombre).toString(n)` convertit le nombre en base n. Exemple, `Number(12.34).toString(23) // 'c.7ijhle5mc9f'`. Par défaut n = 10, donc `Number(12.34).toString() // '12.34'`
 - `Number(nombre).toPrecision(n)` produit une chaine de caractère représentant le nombre avec n chiffres significatifs.
 ``` js
 Number(123.456).toPrecision(5) // '123.46'
