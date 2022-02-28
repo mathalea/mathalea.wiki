@@ -16,19 +16,21 @@ C'est tout a fait normal compte tenu de la façon dont sont stockés les nombres
 
 Nous verrons dans la prochaine partie quelle stratégie nous utilisons dans MathALEA pour éviter ces problèmes.
 
-Les nombres entiers compris sur l'intervalle ±2^53 − 1 peuvent être représentés exactement sans erreur.
+Les nombres entiers compris sur l'intervalle [-2^53 + 1; 2^53 − 1] peuvent être représentés exactement sans erreur.
 
-L'objet Number ajoute aux nombres des propriétés et des méthodes bien utiles :
+L'objet Number possède des propriétés et des méthodes bien utiles :
 
-Ces méthodes renvoient des chaines de caractères :
+**Ces méthodes renvoient des chaines de caractères** :
 
-- `Number(nombre).toFixed(n)` permet de convertir le nombre à virgule flottante en un nombre à décimale fixe avec n chiffres dans la partie décimale :
+- `Number(nombre).toFixed(n)` permet d'arrondir le nombre avec n chiffres après la virgule :
 ``` js
 Number(1.234e-23).toFixed(30) // '0.000000000000000000000012340000'
 ```
-- `Number().toLocaleString('FR-fr')` permet de formater le nombre en fonction de la syntaxe locale, donc avec le séparateur décimal et les séparateur de classe.
-- `Number().toString()` fait la même chose mais au format US soit avec le . comme séparateur décimal.
-- `Number().toPrecision(n)` produit une chaine de caractère représentant le nombre avec n chiffres significatifs.
+**Attention**, toFixed fait des erreurs même avec n petit. Exemple, `2.55.toFixed(1)` -> 2.5 au lieu de 2.6
+- `Number(nombre).toLocaleString('FR-fr')` permet de formater le nombre en fonction de la syntaxe Française, donc avec le séparateur décimal et les séparateurs de classe. Si vous ne mettez pas de paramètre, la méthode toLocaleString ira cherche vos préférences linguistiques de votre navigateur, récupérera la locale 'FR-fr' et vous renverra le formatage en "Français de France", si votre navigateur est réglé pour le Français.
+
+- `Number(nombre).toString()` fait la même chose mais au format US soit avec le '.' comme séparateur décimal et les ' ' comme séparateur de classe.
+- `Number(nombre).toPrecision(n)` produit une chaine de caractère représentant le nombre avec n chiffres significatifs.
 ``` js
 Number(123.456).toPrecision(5) // '123.46'
 Number(123.456).toPrecision(2) // '1.2e+2' ici 2 chiffres significatifs sont insuffisant pour aller jusqu'à la virgule, d'où la notation scientifique.
