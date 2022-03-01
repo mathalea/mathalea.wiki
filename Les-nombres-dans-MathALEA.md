@@ -29,7 +29,7 @@ Number(1.234e-23).toFixed(30) // '0.000000000000000000000012340000'
 
 **Attention**, toFixed fait des erreurs même avec n petit. Exemple,
 ``` js
-Number(2.55).toFixed(1)` -> '2.5' au lieu de '2.6
+Number(2.55).toFixed(1)` // '2.5' au lieu de '2.6
 ```
 - `Number(nombre).toLocaleString('FR-fr')` permet de formater le nombre en fonction de la syntaxe Française de France, donc avec le séparateur décimal ',' et les séparateurs de classe ' '. Si vous ne mettez pas de paramètre, la méthode toLocaleString ira chercher les préférences linguistiques de votre navigateur, récupérera la locale 'FR-fr' et vous renverra le formatage en "Français de France", si votre navigateur est réglé de cette façon.
 
@@ -65,15 +65,15 @@ Depuis le début de l'aventure MathALEA, nous avons essayé de rectifier ça.
 
 La fonction calcul() (qui se trouve dans mathalea/src/js/modules/outils.js) était censée demander à [Algebrite](http://algebrite.org/) (une librairie de calcul formel puissante) d'effectuer les calculs. Or pour cela, il aurait fallu comme c'était prévu au départ, passer ce calcul sous la forme d'une chaine de caractères afin que javascript ne l'évalue pas avant Algebrite.
 
-Or dans les faits, nous avons utilisé la fonction calcul() avec des calculs effectués en javascript. Dés lors, l'usage d'Algebrite été complètement dénaturé .
+Or dans les faits, nous avons utilisé la fonction calcul() avec des calculs effectués en javascript. Dés lors, l'usage d'Algebrite a été complètement dénaturé .
 
 En effet : `calcul(1/10 + 2/10)` est tout simplement un `calcul(0.30000000000000004)` implicite!
 
-Pire, on s'est aperçu qu'Algebrite arrondissait alors le nombre à 10^-6, ce qui dans ce cas est convenable, mais dans des cas où la précision était plus importante, c'était la catastrophe.
+Pire, on s'est aperçu qu'Algebrite arrondissait alors le nombre à 10^-6, ce qui dans ce cas est convenable, mais dans des cas où la précision nécessaire était plus importante, c'était la catastrophe.
 
 Depuis, la fonction `calcul()` est devenue tout simplement une fonction qui arrondit le nombre à la précision souhaitée, qui ne peut cependant pas dépasser 10^-13 sans voir apparaitre des erreurs d'arrondis.
 
-Mais cette solution a un talon d'Achille, car elle retourne un nombre en virgule flottante, qu'il faut stocker, et donc qui possède toujours ces erreurs d'arrondis.
+Mais cette solution a un talon d'Achille, car elle retourne un nombre en virgule flottante, qu'il faut stocker, et donc qui possède toujours des décimales erronées.
 
 Par exemple : `calcul(0.1+0.1, 1)` semble retourner `0.2` mais si on y regarde d'un peu plus près :
 `calcul(0.1+0.1, 1).toFixed(18)` retourne `0.200000000000000011` car `Number(0.2).toFixed(18)` renvoie `'0.200000000000000011'`!
@@ -82,7 +82,7 @@ Moralités :
 - `calcul(expressionCalculeeParJavascript)` ne sert à rien ! (enfin si : à arrondir à 13 chiffres significatifs, pour avoir des chiffres inattendus dés le 16e !)
 - `calcul(expressionCalculeeParJavascript, 3)` vous garantit qu'après la 3ème décimale, il y a des zéros... jusqu'au 16ème chiffre significatif où les erreurs de conversion commencent.
 
-Bien sûr, nous n'avons pas besoin de 18 chiffres significatifs pour MathALEA, d'ailleurs, quand de tels nombres surgissent à l'affichage, notre première réaction est d'aller tout de suite ajouter un arrondi nécessaire et suffisant pour rectifier l'erreur visible.
+Bien sûr, nous n'avons pas besoin de 18 chiffres significatifs pour MathALEA, d'ailleurs, quand de tels nombres surgissent à l'affichage, notre première réaction est d'aller tout de suite ajouter un arrondi à un rang nécessaire et suffisant pour rectifier l'erreur visible.
 
 Peu importe en fait que le nombre possède des décimales indésirables à partir de la 12e ou 13e décimale, si on n'en affiche que 2 !
 
@@ -92,28 +92,27 @@ Et pour cela, il n'y a vraiment pas besoin de la fonction calcul :
 ``` js
 Number(0.1+0.2).toLocaleString('FR-fr', {maximumFractionDigits: 1}) // -> '0,3'
 ```
+avec maximumFractionDigits, le nombre maximal de décimales (de 0 à20) à utiliser pour représenter la partie décimale.
 
-Ainsi, pour la plupart des nombres à produire en sortie html ou LateX, `calcul` est inutile, seule une fonction limitant le nombre de chiffres significatifs est ce qu'il faut.
+Ainsi, pour la plupart des nombres à produire en sortie html ou LaTeX, la fonction `calcul` est inutile, seule une fonction limitant le nombre de chiffres significatifs est suffisante.
 
-Pour des calculs nécessitant plus de 13 chiffres significatifs on aura un problème puisqu'on approche de la zone de turbulences de la conversion binaire/décimale.
+Pour des calculs nécessitant plus de 13 chiffres significatifs on aura un problème puisqu'on approche de la zone de turbulences de la conversion binaire -> décimal.
 
-Il faudra alors employer les grands moyens : on passera par l'usage de la librairie decimals.js qui permet de travailler avec un format de stockage des nombres décimaux sous la forme d'un tableau de chiffres, et qui permet de réaliser tous les calculs avec autant de chiffres significatifs que nécessaire et qui sera développée [dans la partie 4](#4-la-classe-decimal--une-alternative-aux-erreurs-de-conversion-des-flottants).
+Il faudra alors employer les grands moyens : on passera par l'usage de la librairie [decimal.js](https://github.com/MikeMcl/decimal.js/) qui permet de travailler avec un format de stockage des nombres décimaux sous la forme d'un tableau de chiffres, et qui permet de réaliser tous les calculs avec autant de chiffres significatifs que nécessaire et qui sera développée [dans la partie 4](#4-la-classe-decimal--une-alternative-aux-erreurs-de-conversion-des-flottants).
 
 # 3. Affichage
 
-`texNombre(nombre,precision)` est la fonction de MathALEA qui s'occupera de formater les nombres en chaine de caractères exploitable en LaTeX. A ce titre, elle contient souvent des commandes Latex comme `\numprint` ou `\thickspace` qui sont du plus mauvais effet en html si la sortie de `texNombre()` ne passe pas par le transpileur LaTeX/html qu'est `Katex.render()`. Pour ce faire, elle doit impérativement s'utiliser à l'intérieur des délimiteurs $  $ qui encadrent toute expression LaTeX.
+Située également dans le module mathalea/src/js/modules/outils.js, la fonction `texNombre(nombre,precision)` est la fonction de MathALEA qui s'occupera de formater les nombres en chaine de caractères exploitable en [LaTeX](https://www.wikiwand.com/fr/LaTeX). A ce titre, elle contient souvent des commandes LaTeX comme `\numprint` ou `\thickspace` qui sont du plus mauvais effet en html si la sortie de `texNombre()` ne passe pas par le transpileur LaTeX -> html grâce à la fonction `Katex.render()` de la librairie [KaTeX](https://katex.org/). Pour ce faire, elle doit impérativement s'utiliser à l'intérieur des délimiteurs $codeLaTeX$ qui encadrent toute expression LaTeX.
 
-L'alternative en texte brut (non interprété par `Katex.render()`) est la fonction `stringNombre()`
+L'alternative en texte brut (non interprété par `Katex.render()`) est la fonction `stringNombre()` du module mathalea/src/js/modules/outils.js.
 
 Au départ, `texNombre(nb)` s'occupait de remplacer le séparateur décimal `.` par la virgule, et d'ajouter des espaces (`\thickspace`) comme séparateur de classe et d’enchâsser la virgule dans des accolades pour éviter l’effet typographique ajoutant un espace après celle-ci.
 
-Une évolution de `texNombre` va, en plus, permettre de limiter le nombre de chiffres significatifs à afficher.
+Une évolution de `texNombre` va, en plus, permettre de limiter le nombre de décimales.
 Usage: `texNombre(nombre, nombreDeChiffresAprèsLaVirgule)`
 ``` js
-> texNombre(0.1+0.2, 1)
-< '0,3'
-> texNombre(Math.pi, 3)
-< '3,142'
+> texNombre(0.1+0.2, 1) // '0,3'
+> texNombre(Math.pi, 3) // '3,142'
 ```
 Pour les appels à `texNombre` sans deuxième argument (l'essentiel de ce qui existe actuellement), la précision a été fixée arbitrairement à 8.
 
@@ -134,31 +133,45 @@ Le résultat affiché est un nombre entier car il n'y a pas assez de chiffres si
 
 # 4. La classe Decimal : une alternative aux erreurs de conversion des flottants
 
-La librairie decimal.js fournit une classe `Decimal` avec ses propriétés et ses méthodes, et surtout un format de stockage plus adapté que le binaire qui permet de travailler avec une précision paramétrable.
+La librairie [decimal.js](https://github.com/MikeMcl/decimal.js/) fournit une classe `Decimal` avec ses propriétés et ses méthodes de classe, et surtout un format de stockage plus adapté que le binaire qui permet de travailler avec une précision paramétrable.
 ``` js
-Decimal.precision = 30 // Les instances de la classe décimal stockeront une mantisse à 30 chiffres ! (on peut monter beaucoup plus haut, mais chaque calcul va solliciter fortement le processeur)
-let pi = Decimal().acos(-1).valueOf() // '3.14159265358979323846264338328' joli, non ?
+Decimal.precision = 30 // Les instances de la classe Decimal stockeront une mantisse à 30 chiffres ! (on peut monter beaucoup plus haut, mais chaque calcul va solliciter fortement le processeur)
+const pi = Decimal.acos(-1).valueOf() // '3.14159265358979323846264338328' joli, non ?
 ```
+Vous remarquerez que pour l'instant, nous n'avons pas créé d'instance (nous n'avons pas fait de new Decimal(...)) mais simplement fait appel directement aux propriétés et méthodes de classe.
 
-La classe `Decimal` pourra être utilisée dés que `Number()` ne sera pas assez performant en terme de précision.
-
-Attention ! Pour bénéficier des avantages d'utiliser des instances de `Decimal`, il faudra se passer des opérateurs javascript conventionnels.
-
-En effet, si on définit `a` et `b` comme instances de `Decimal`, `a+b` sera un `Number` ! javascript va convertir `a` et `b` en `Number` avant de calculer la somme.
-
-Pour obtenir un décimal, on utilisera les méthodes de la classe dont héritent les instances :
-``` js
-let somme = a.add(b) // somme est un Décimal. ici, c'est la méthode add de l'objet a qui est utilisée.
+La classe `Decimal` pourra être utilisée dés que `Number` ne sera pas assez performant en terme de précision.
+Mais cette fois-ci, il faudra créer des instances de la classe Decimal.
+```js
+const a = new Decimal(0.7)
+a.toString() // '0.7'
 ```
-Une autre syntaxe :
+Attention, `a` n'est pas un Number ou une string mais un littéral composé d'une fonction constructeur, de deux propriétés qui sont des Number et d'un tableau qui peut être composé de plusieurs Number qui représentent ses chiffres :
+![image](https://user-images.githubusercontent.com/4147355/156100441-3e73df05-291d-476c-8a2b-6f7b631db8e4.png)
+
+Ainsi, si vous aviez eu l'idée (mauvaise) de faire :
+```js
+const a = new Decimal(0.7)
+const b = new Decimal(0.1)
+const s = new Decimal(a + b) // [DecimalError] Invalid argument
+```
+Cela ne fonctionnera heureusement pas.
+Pour obtenir la somme voulue, on utilisera les méthodes d'instances :
 ``` js
-let somme = Decimal.add(a,b) // ici, c'est la méthode de classe qui est utilisée.
-let produit = a.multiply(b) ou Decimal.multiply(a,b)
+const S = a.add(b)
+```
+Là encore, `S` n'est pas un Number mais un littéral
+![image](https://user-images.githubusercontent.com/4147355/156101676-144e5f6d-62ff-45a0-93e6-f7e332c620ef.png)
+
+Une autre syntaxe moins POO (Programmation Orienté Objet) mais plus fonctionnelle est possible :
+``` js
+const somme = Decimal.add(a,b) // ici, c'est la méthode de classe qui est utilisée.
+const produit = a.multiply(b) ou Decimal.multiply(a,b)
 ```
 
 Il n'est pas question pour l'instant d'utiliser `texNombre()` avec des objets de la classe `Decimal` (c'est dans la TodoList).
 
-Pour afficher de tels objets, on passera par la méthode `toString()` de l'objet.
+Pour afficher de tels objets, on passera par la méthode `toString()` de l'objet comme indiqué plus haut.
 
 Mais cette méthode utilise le format anglais avec le point comme séparateur décimal donc elle n'est pas très utile pour MathALEA sauf à traiter ensuite la chaine obtenue à l'aide d'un formateur maison.
 
