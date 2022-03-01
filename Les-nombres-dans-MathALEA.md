@@ -147,24 +147,33 @@ const a = new Decimal(0.7)
 a.toString() // '0.7'
 ```
 Attention, `a` n'est pas un Number ou une string mais un littéral composé d'une fonction constructeur, de deux propriétés qui sont des Number et d'un tableau qui peut être composé de plusieurs Number qui représentent ses chiffres :
+
 ![image](https://user-images.githubusercontent.com/4147355/156100441-3e73df05-291d-476c-8a2b-6f7b631db8e4.png)
 
 Ainsi, si vous aviez eu l'idée (mauvaise) de faire :
 ```js
 const a = new Decimal(0.7)
 const b = new Decimal(0.1)
-const s = new Decimal(a + b) // [DecimalError] Invalid argument
+const s = new Decimal(a + b) // error
 ```
-Cela ne fonctionnera heureusement pas.
+Cela ne fonctionnera heureusement pas puisque dans cet exemple JS commence par appeller toString sur les instances de Decimal `a` et `b`, il obtient deux string puis les "additionne" donc les concatène (juxtaposition). Il obtient donc '0.70.1' ce qui déclanche une erreur.
+**Attention**, si la concaténation produit une écriture correcte, nous aurons au final une concaténation au lieu du bon résultat :
+``` js
+const a = new Decimal(7)
+const b = new Decimal(0.1)
+const s = new Decimal(a + b) // '70.1'
+```
+En effet, `new Decimal(a + b)` deviendra `new Decimal('70.1')` donc donnera `'70.1'` au final.
+
 Pour obtenir la somme voulue, on utilisera les méthodes d'instances :
 ``` js
 const S = a.add(b)
 ```
-Là encore, `S` n'est pas un Number mais un littéral
+Là encore, `S` n'est pas un Number mais un littéral.
 
 ![image](https://user-images.githubusercontent.com/4147355/156101676-144e5f6d-62ff-45a0-93e6-f7e332c620ef.png)
 
-Une autre syntaxe moins POO (Programmation Orienté Objet) mais plus fonctionnelle est possible :
+Une autre syntaxe moins POO (Programmation Orienté Objet) mais plus fonctionnelle est possible. Cette fois-ci nous utiliserons une méthode de classe :
 ``` js
 const somme = Decimal.add(a,b) // ici, c'est la méthode de classe qui est utilisée.
 const produit = a.multiply(b) ou Decimal.multiply(a,b)
