@@ -178,10 +178,10 @@ Mais cette méthode utilise le format anglais avec le point comme séparateur d�
 
 Il semble qu'une méthode `toLocaleString()` soit prévue... mais pour l'instant, elle ne fonctionne pas avec `'fr-FR'`.
 
-Pour tester les possibilités de la classe `Decimal`, j'ai trouvé ce site https://mikemcl.github.io/decimal.js/ qui vous permet d'utiliser la classe `Decimal` directement dans la console car la classe est définie dans le code de la page html.
+Pour tester les possibilités de la classe `Decimal`, je remets ici le lien https://mikemcl.github.io/decimal.js/ qui vous permet d'utiliser la classe `Decimal` directement dans la console car la classe est définie dans le code de la page html.
 
 Il faut savoir que decimal.js est inclus dans les dépendances de mathjs.js en version 7.1.1 mais dans MathALEA à priori en version 10.3.1
-
+Pour une utilisation avec node, voici une façon importer le module :
 ``` js
-import { Decimal } from 'decimal' devrait vous donner accès à la classe. (non testé)
+import Decimal from './node_modules/decimal.js/decimal.mjs'
 ```
