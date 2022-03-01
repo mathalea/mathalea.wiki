@@ -161,6 +161,7 @@ Pour obtenir la somme voulue, on utilisera les méthodes d'instances :
 const S = a.add(b)
 ```
 Là encore, `S` n'est pas un Number mais un littéral
+
 ![image](https://user-images.githubusercontent.com/4147355/156101676-144e5f6d-62ff-45a0-93e6-f7e332c620ef.png)
 
 Une autre syntaxe moins POO (Programmation Orienté Objet) mais plus fonctionnelle est possible :
