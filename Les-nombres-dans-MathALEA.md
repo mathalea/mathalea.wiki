@@ -167,7 +167,7 @@ En effet, `new Decimal(a + b)` deviendra `new Decimal('70.1')` donc donnera `'70
 
 Pour obtenir la somme voulue, on utilisera les méthodes d'instances :
 ``` js
-const S = a.add(b)
+const S = a.add(b) // '7.1' Ici c'est la méthode d'instance qui est convoquée.
 ```
 Là encore, `S` n'est pas un Number mais un littéral.
 
