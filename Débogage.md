@@ -69,7 +69,11 @@ Pour cela, il suffira de cliquer sur les boutons de navigation prévu à cet eff
 ![image](https://user-images.githubusercontent.com/4147355/156464020-d9bc0f00-95ad-4c35-babb-9937e54fc69e.png)
 
 # 2. Le suivi des variables
-Après avoir mis au moins un point d'arrêt, puis lancé votre débogueur, votre navigateur va s'ouvrir. Il faudra alors sélectionner l'exercice sur lequel vous êtes en train de travailler pour que vous puissiez le voir en temps réel. Ensuite, il suffira de cliquer sur l'un des boutons suivants 
+Après avoir mis au moins un point d'arrêt, puis lancé votre débogueur, votre navigateur va s'ouvrir. Il faudra alors sélectionner l'exercice sur lequel vous êtes en train de travailler pour que vous puissiez le voir en temps réel.
+
+![image](https://user-images.githubusercontent.com/4147355/156465063-1f797010-3798-489d-8dac-d9372af2b436.png)
+
+ Ensuite, il suffira de cliquer sur l'un des boutons suivants 
 ![image](https://user-images.githubusercontent.com/4147355/156463679-6f50d146-eeed-424f-8ec4-b4565cf3f9fa.png) pour faire avancer votre programme pas à pas.
 Grâce au sous-menu nommé VARIABLES, 
 
