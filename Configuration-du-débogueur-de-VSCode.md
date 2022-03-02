@@ -1,4 +1,8 @@
 Configuration pour tester du JS pur et mathAlea :
+Le fichier de configuration du débogueur de VSCode se nomme `launch.json` et il se trouve ici `mathalea\.vscode\launch.json`.
+
+**Attention**, pour que le débogage fonctionne correctement, il faut que le port du launch.json de VSCode soit le même que celui de webpack soit 8090.
+
 ```javascript
 {
     // Use IntelliSense to learn about possible attributes.
@@ -22,7 +26,7 @@ Configuration pour tester du JS pur et mathAlea :
             "name": "mathAlea",
             "type": "pwa-chrome",
             "request": "launch",
-            "url": "http://localhost:8080/mathalea.html",
+            "url": "http://localhost:8090/mathalea.html",
             "webRoot": "${workspaceFolder}"
         }
     ]
