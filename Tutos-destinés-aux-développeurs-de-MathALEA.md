@@ -9,4 +9,5 @@
   <li><a href="https://github.com/mathalea/mathalea/wiki/Utiliser-Git-en-ligne-de-commandes">Utiliser Git en ligne de commandes</a></li>
   <li><a href="https://github.com/mathalea/mathalea/wiki/Installer-NodeJS-sur-Linux">Installer NodeJS sur Linux</a></li>
   <li><a href="https://github.com/mathalea/mathalea/wiki/Architecture-du-code">Architecture du code</a></li>
+  <li><a href="https://github.com/mathalea/mathalea/wiki/Dictionnaires-des-DNB,-BAC-et-E3C-issus-des-sources-APMEP"> Mise à jour des dictionnaires DNB, E3C, BAC issus des exos APMEP</a></li>
 </ul>
