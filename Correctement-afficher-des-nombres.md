@@ -1,6 +1,5 @@
 # Jusqu'à 15 chiffres significatifs
 ## Les fonctions
-**Remarques importantes :** Actuellement, un bug empêche le deuxième paramètre de texNombre de fonctionner et le deuxième paramètre de stringNombre est inexistant ! Mais on y travaille ;)
 ``` js
 texNombre(nb, precision) // en LateX (entre des $ $)
 stringNombre(nb, precision) // en texte brut (en dehors des $ $)
