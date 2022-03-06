@@ -18,7 +18,7 @@ Pour les exercices DNB, BAC ou E3C :
     - **/dnb/aaaa/tex/** pour le DNB
     - **/e3c/aaaa/tex/** pour E3C
     - **/bac/aaaa/tex/** pour le BAC
-- Sur une nouvelle branche, lancer le module python de mise à jour des dictionnaires en suivant [cette doc](dicosDnbBacE3c/index.html)
+- Sur une nouvelle branche, lancer le module python de mise à jour des dictionnaires en suivant [cette doc](https://coopmaths.fr/documentation/dicosDnbBacE3c/index.html)
 
 ![Lancemment du Script](https://coopmaths.fr/documentation/dicosDnbBacE3c/assets/lancementScript.png)
 
