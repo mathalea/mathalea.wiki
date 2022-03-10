@@ -10,5 +10,5 @@
   <li><a href="https://github.com/mathalea/mathalea/wiki/Installer-NodeJS-sur-Linux">Installer NodeJS sur Linux</a></li>
   <li><a href="https://github.com/mathalea/mathalea/wiki/Architecture-du-code">Architecture du code</a></li>
   <li><a href="https://github.com/mathalea/mathalea/wiki/Dictionnaires-des-DNB,-BAC-et-E3C-issus-des-sources-APMEP"> Mise à jour des dictionnaires DNB, E3C, BAC issus des exos APMEP</a></li>
-<li><a href="https://github.com/mathalea/mathalea/wiki/Tuto-:-Tests-unitaire-avec-jest>Architecture du code"</a></li>
+<li><a href="https://github.com/mathalea/mathalea/wiki/Tuto-:-Tests-unitaire-avec-jest">Tests-unitaire-avec-jest</a></li>
 </ul>
