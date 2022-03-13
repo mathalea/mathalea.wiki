@@ -44,10 +44,18 @@ De plus, si vous avez un message d'erreur concernant l'absence de modules comme 
 
 lancez `pnpm i` ou bien `pnpm update` pour mettre à jour certains modules, puis refaites `pnpm start`.
 
-8. Enregistrer régulièrement son travail et faire un **commit** à chaque étape du projet en [respectant la syntaxe](#3-syntaxe-des-commit-%C3%A0-respecter) : faire `git add RÉFÉRENCE.js` la première fois pour ajouter le nouveau fichier aux fichiers suivis puis **commit** à chaque étape avec `git commit -m "ex: Ajout de 4A10 Reconnaître un nombre premier"`[(GitKraken)](https://user-images.githubusercontent.com/85620848/155871175-729044d7-59e7-4745-97c5-c7703ddc5e8a.png) (si cet écran n'apparaît pas, le faire apparaître [comme ceci](https://user-images.githubusercontent.com/85620848/155871182-4f905e7a-96fa-4385-bb6b-95f5848f9413.png)
-9.  Le partager avec les autres : `git push origin nomDeLaBranche` (GitKraken [Partie 1](https://user-images.githubusercontent.com/85620848/155871197-32ae2ef4-0571-4dd4-9c37-8e4243623d73.png) [Partie 2](https://user-images.githubusercontent.com/85620848/155871206-4587b485-a6d0-4006-8ced-ec7545c0c6f2.png)
+8. Enregistrer régulièrement son travail et faire un **commit** à chaque étape du projet en [respectant la syntaxe](#3-syntaxe-des-commit-%C3%A0-respecter) : faire `git add RÉFÉRENCE.js` la première fois pour ajouter le nouveau fichier aux fichiers suivis puis **commit** à chaque étape avec `git commit -m "ex: Ajout de 4L12 : Démontrer l'équivalence de deux programmes de calcul"` (VSC [Partie 1](https://user-images.githubusercontent.com/85620848/158061515-04cbb6bd-b3f3-46ef-a410-9b73be34a47b.png) [Partie 2](https://user-images.githubusercontent.com/85620848/158061915-9802316e-9f67-4d5c-b9a9-a39363d1a526.png) )
+
+9.  Le partager avec les autres : `git push origin nomDeLaBranche` (GitKraken [Partie 1](https://user-images.githubusercontent.com/85620848/155871197-32ae2ef4-0571-4dd4-9c37-8e4243623d73.png) [Partie 2](https://user-images.githubusercontent.com/85620848/155871206-4587b485-a6d0-4006-8ced-ec7545c0c6f2.png) )
+
 10. Une fois l'exercice terminé, faire un **Pull Request** via [github](https://github.com/mathalea/mathalea/branches) ou son interface graphique préférée (GitKraken [Partie 1](https://user-images.githubusercontent.com/85620848/155871212-f16a871e-ec53-44d9-beda-da7d37787a0b.png)
  [Partie 2](https://user-images.githubusercontent.com/85620848/155871217-e5e5f15b-fbe2-49f5-b048-7ba98e1e37c1.png).
+
+**Remarque :**
+Une fois tout ceci terminé, vous avez peut-être remarqué qu'il reste quelques fichiers modifiés que nous n'avons pas utilisés. Lorsque vous essairez de changer de branche, VSC vous demandera ce que vous voulez en faire.
+
+Vous pouvez prendre les devants en cliquant dessus avec le bouton droit de la souris et en choisissant d'annuler les changements (Discard Changes) [Capture d'écran](https://user-images.githubusercontent.com/85620848/158062233-d4d5d0f3-c2a0-4fae-9963-80b129969bf7.png)
+
 
 ## 2. Modèles présents dans le dossier`src/js/exercices/beta`
 - betaModele00_simple_Course_au_Nombres
