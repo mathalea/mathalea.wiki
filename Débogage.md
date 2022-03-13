@@ -42,7 +42,7 @@ Configuration pour tester du JS pur et mathAlea :
             "name": "mathAlea",
             "type": "pwa-chrome",
             "request": "launch",
-            "url": "http://localhost:8090/mathalea.html",
+            "url": "http://localhost:8080/mathalea.html",
             "webRoot": "${workspaceFolder}"
         }
     ]
