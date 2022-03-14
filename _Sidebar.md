@@ -1,6 +1,6 @@
 <ul>
   <li><a href="https://github.com/mathalea/mathalea/wiki">Home</a></li>
-  <li><a href="https://github.com/mathalea/mathalea/wiki/Astuces">Astuces</a></li>
+  <li><a href="https://github.com/mathalea/mathalea/wiki/FAQ">FAQ</a></li>
   <li><a href="https://github.com/mathalea/mathalea/wiki/Bonnes-pratiques">Bonnes pratiques</a></li>
   <li><a href="https://github.com/mathalea/mathalea/wiki/Coder-un-exercice">Coder un exercice</a></li>
   <li><a href="https://github.com/mathalea/mathalea/wiki/Configurer-VSCode">Configurer VSCode</a></li>
