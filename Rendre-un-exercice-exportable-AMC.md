@@ -1,10 +1,16 @@
-Si vous êtes sur cette page, c'est que vous souhaitez rajouter à votre exercice, un export AMC. Bonne idée, vous êtes sur la bonne page ! Tout le déroulé est décrit, sur cette page, étapes par étapes, selon vos envies. Si toutefois l'exercice est déjà interactif, il est possible que peu de lignes de code supplémentaires soient nécessaires pour le rendre exportable AMC et alors, il est préférable, avant de continuer, de consulter cette page sur la [compatibilité entre l'interactivité et un export AMC](https://github.com/mathalea/mathalea/wiki/Rendre-un-exercice-interactif#compatibilite_interactivite_AMC). Si l'offre n'est pas satisfaisante, alors revenez sur cette page.
+Si vous êtes sur cette page, c'est que vous souhaitez rajouter à votre exercice, un export AMC. Bonne idée, vous êtes sur la bonne page ! Tout le déroulé est décrit, sur cette page, étapes par étapes, selon vos envies. Si toutefois l'exercice est déjà interactif, il est possible que peu de lignes de code supplémentaires soient nécessaires pour le rendre exportable AMC et alors, il est préférable, avant de continuer, de consulter cette page sur la [compatibilité entre l'interactivité et un export AMC](tutorial-Rendre_un_exercice_interactif.html#compatibilite_interactivite_AMC). Si l'offre n'est pas satisfaisante, alors revenez sur cette page.
 
 ---
 
-MathAlea permet de rendre un exercice utilisable avec AMC (pour [Auto Multiple Choice](https://www.auto-multiple-choice.net/exemples.fr)). C'est un document Latex pour enseignant qui est produit. Sur feuille, l'elève aura un document qui reprend toutes les questions de l'exercice mais sous forme de QCM, de réponses numériques à coder, de questions ouvertes ou bien encore un mélange de toutes ces possibilités. Les copies des élèves peuvent être scannées et corrigées automatiquement via AMC.
+MathAlea permet de rendre un exercice utilisable avec AMC (pour [Auto Multiple Choice](https://www.auto-multiple-choice.net/exemples.fr)). C'est un document Latex pour enseignant qui est produit. Sur feuille, l'elève aura un document qui reprend toutes les questions de l'exercice mais sous forme de QCM, de réponses numériques à coder, de questions ouvertes ou bien encore un mélange de toutes ces possibilités. Les copies des élèves peuvent être scannées et corrigées automatiquement via AMC et dont un guide se trouve dans le [panneau de gauche](tutorial-Utiliser_AMC.html).
  
  ---
+
+```js
+ if (this.interactif && !context.isAmc) {
+          setReponse(this, i, reponse)
+ }
+```
 
 
 
@@ -163,6 +169,7 @@ this.autoCorrection[i] = {
   enonce: 'ici la (ou les) question(s) est(sont) posée(s)',
   enonceAvant: true, //EE : ce champ est facultatif et permet (si false) de supprimer l'énoncé ci-dessus avant la numérotation de chaque question. 
   enonceAvantUneFois: true, //EE : ce champ est facultatif et permet (si true) d'afficher l'énoncé ci-dessus une seule fois avant la numérotation de la première question de l'exercice. Ne fonctionne correctement que si l'option melange est à false.
+  enonceCentre: false, //EE : ce champ est facultatif et permet (si true) de centrer le champ 'enonce' ci-dessus.
   melange: false, //EE : ce champ est facultatif et permet (si false) de ne pas provoquer le mélange des questions.
   options: { multicols: true, barreseparation:false }, // facultatif. Par défaut, multicols est à false. Ce paramètre provoque un multicolonnage (sur 2 colonnes par défaut) : pratique quand on met plusieurs AMCNum. !!! Attention, cela ne fonctionne pas, nativement, pour AMCOpen. !!!
   // barreseparation (par défaut à false) permet de mettre une barre de séparation entre les deux colonnes.
@@ -173,6 +180,7 @@ this.autoCorrection[i] = {
         {
           texte: '',// Facultatif. la proposition de Qcm ou ce qui est affiché dans le corrigé pour cette question quand ce n'est pas un Qcm 
           statut: true,// true au false pour un QCM
+          sanslignes: true, // facultatif. Permet d'enlever les lignes dans AMCOpen.
           feedback: '',
           reponse: { // utilisé si type = 'AMCNum'
             texte: 'le texte affiché au dessus du formulaire numerique dans AMC', //facultatif
@@ -206,6 +214,7 @@ this.autoCorrection[i] = {
         {
           texte: '',// Facultatif. la proposition de Qcm ou ce qui est affiché dans le corrigé pour cette question quand ce n'est pas un Qcm 
           statut: true,// true au false pour un QCM
+          sanslignes: true, // facultatif. Permet d'enlever les lignes dans AMCOpen.
           feedback: '',
           reponse: { // utilisé si type = 'AMCNum'
             texte: 'le texte affiché au dessus du formulaire numerique dans AMC', //facultatif
@@ -240,6 +249,7 @@ this.autoCorrection[i] = {
 }
 ```
 
+
 Pour le type `AMCHybride`, les possibilités étant si nombreuses qu'il ne faut pas hésiter à aller regarder le code d'un exercice dont la sortie peut correspondre à vos envies de programmeur et dont quelques exemples apparaissent ci-dessous.
 
 |Exercices-témoins avec `AMCHybride`|TypeAMC utilisés|
@@ -250,6 +260,9 @@ Pour le type `AMCHybride`, les possibilités étant si nombreuses qu'il ne faut 
 |**6C10**|usage simple de `AMCOpen` et usage simple de `AMCNum`|
 |**4G20-6**|usage de `AMCOpen` et double usage de `AMCNum`|
 |**4G12**|usage multiple de `AMCOpen`|
+
+
+
 
 ## <a id="plusieurs_sorties" href="#plusieurs_sorties"></a> [4. Plusieurs sorties AMC différentes dans un même exercice](#plusieurs_sorties)
 
