@@ -19,7 +19,6 @@ MathAlea permet de rendre un exercice interactif. Directement sur l'interface We
             1.  [`ajouteChampFractionMathLive()`](#ajouteChampFractionMathLive)
         1. [Détail de la fonction `setReponse()`](#typeInteractivite_mathLive_fonction_setReponse)
         1. [Gestion des différentes types de réponses attendues](#typeInteractivite_mathLive_types_reponses)
-        1. [Comprendre pourquoi une réponse correcte est pourtant considérée fausse](#typeInteractivite_mathLive_debug)
         1. [Dans les exercices de la Course Aux Nombres](#typeInteractivite_mathLive_CAN)
         1. [Permettre plusieurs champs de réponse pour une même question](#typeInteractivite_mathLive_plusieurs_champs)
     1. [`qcm`](#typeInteractivite_qcm)
@@ -42,6 +41,9 @@ MathAlea permet de rendre un exercice interactif. Directement sur l'interface We
     1. [L'export AMC automatisé avec `cliqueFigure`](#export_AMC_automatise_cliqueFigure)
     1. [L'export AMC automatisé avec `listeDeroulante`](#export_AMC_automatise_listeDeroulante)
     1. [L'export AMC automatisé avec `custom`](#export_AMC_automatise_custom)
+1. [Je rencontre un bug](#je_rencontre_un_bug)
+    1. [Pourquoi une réponse correcte est pourtant considérée fausse ?](#typeInteractivite_mathLive_debug)
+    1. [Rien ne se passe quand je clique sur "Vérifier les réponses" / pas toutes les réponses sont vérifiées](#bug_du_D)
 
 ## <a id="code_necessaire" href="#code_necessaire"></a> [1. Charger le code nécessaire pour rendre un exercice interactif](#code_necessaire)
 
@@ -103,7 +105,6 @@ Pour rendre un exercice interactif en utilisant MathLive, il faut rajouter des l
 Les concepteurs plus curieux, trouveront, aussi, dans ce chapitre :
  - [comment comprendre, par des exemples, le détail de traitement de la comparaison entre la réponse saisie par l'élève et la réponse exacte attendue](#typeInteractivite_mathLive_fonction_setReponse),
  - [comment gérer une réponse sous forme de texte, sous forme d'une écriture scientifique, sous forme de fraction, sous forme d'intervalle, sous forme de longueur ou d'aire (avec l'unité adéquate)](#typeInteractivite_mathLive_types_reponses),
- - [comment débugguer pourquoi une réponse correcte peut être pourtant considérée fausse](#typeInteractivite_mathLive_debug),
  - [comment utiliser MathLive dans les exercices adaptés à la Course Aux Nombres](#typeInteractivite_mathLive_CAN),
  - [comment permettre plusieurs champs de réponse pour une même question](#typeInteractivite_mathLive_plusieurs_champs).
 
@@ -286,18 +287,6 @@ setReponse(this, i, [a, b], { formatInteractif: 'intervalleStrict' })
  // b est la borne supérieure de l'intervalle
  
 ```
-
-## <a id="typeInteractivite_mathLive_debug" href="#typeInteractivite_mathLive_debug"></a> [2. 1. 4. Comprendre pourquoi une réponse correcte est pourtant considérée fausse](#typeInteractivite_mathLive_debug)
-
-Le fonctionnement de MathLive peut parfois donner un résultat étonnant. Alors qu'on attend la réponse, "**1h45min**", `verifieQuestionMathLive` peut attendre "**1h45\\min**" par exemple.
-
-Si le concepteur de l'exercice se trouve dans la situation où une réponse correcte est considérée fausse, voici la procédure à suivre pour trouver la raison :
-* Ouvrir l'inspecteur (CTRL+MAJ+C sur Firefox et Chrome, Command+Option+I sur Safari).
-* Sur l'onglet débugueur, chercher dans l'onglet sources `webpack/src/js/modules/interactif/questionMathLive.js`.
-* En supposant que je formatInteractif est `calcul`, mettre un point d'arrêt sur la ligne 55 (numéro actuel de ligne mais sous réserve de non-rajout de code au-dessus évidemment) juste après le `let saisie = champTexte.value` (clic droit sur 55 puis sur Ajouter un point d'arrêt).
-* Cliquer sur Actualiser.
-* Saisir la réponse attendue dans le champ et valider la saisie.
-* Mettre le curseur sur `saisie` pour visualiser la saisie qu'il a récupéré comme sur cette [capture d'écran](https://user-images.githubusercontent.com/85620848/158129793-faf10f43-0f22-495b-967a-67c7146f0b47.png).
 
 ## <a id="typeInteractivite_mathLive_CAN" href="#typeInteractivite_mathLive_CAN"></a> [2. 1. 5. Dans les exercices de la Course Aux Nombres](#typeInteractivite_mathLive_CAN)
 
@@ -766,3 +755,25 @@ Octobre 2021 : Il n'existe qu'un seul exercice dans le format interactif `listeD
 ## <a id="export_AMC_automatise_custom" href="#export_AMC_automatise_custom"></a> [3. 3. L'export AMC automatisé avec `custom`](#export_AMC_automatise_custom)
 
 L'export AMC automatisé avec `custom` n'existe pas du fait de l'originalité des exercices associés. Si une question ouverte est toutefois désirée, il sera aisé de conférer au même processus que pour ['formatInteractif : `custom`'](#export_AMC_automatise_mathLive_texte).
+
+## <a id="je_rencontre_un_bug" href="#je_rencontre_un_bug"></a> [4. Je rencontre un bug](#je_rencontre_un_bug)
+
+## <a id="typeInteractivite_mathLive_debug" href="#typeInteractivite_mathLive_debug"></a> [4.1. Pourquoi une réponse correcte est pourtant considérée fausse ?](#typeInteractivite_mathLive_debug)
+
+Le fonctionnement de MathLive peut parfois donner un résultat étonnant. Alors qu'on attend la réponse, "**1h45min**", `verifieQuestionMathLive` peut attendre "**1h45\\min**" par exemple.
+
+Si le concepteur de l'exercice se trouve dans la situation où une réponse correcte est considérée fausse, voici la procédure à suivre pour trouver la raison :
+* Ouvrir l'inspecteur (CTRL+MAJ+C sur Firefox et Chrome, Command+Option+I sur Safari).
+* Sur l'onglet débugueur, chercher dans l'onglet sources `webpack/src/js/modules/interactif/questionMathLive.js`.
+* En supposant que je formatInteractif est `calcul`, mettre un point d'arrêt sur la ligne 55 (numéro actuel de ligne mais sous réserve de non-rajout de code au-dessus évidemment) juste après le `let saisie = champTexte.value` (clic droit sur 55 puis sur Ajouter un point d'arrêt).
+* Cliquer sur Actualiser.
+* Saisir la réponse attendue dans le champ et valider la saisie.
+* Mettre le curseur sur `saisie` pour visualiser la saisie qu'il a récupéré comme sur cette [capture d'écran](https://user-images.githubusercontent.com/85620848/158129793-faf10f43-0f22-495b-967a-67c7146f0b47.png).
+
+## <a id="bug_du_D" href="#bug_du_D"></a> [4.2. Rien ne se passe quand je clique sur "Vérifier les réponses" / pas toutes les réponses sont vérifiées](#bug_du_D)
+
+Il est possible que dans l'un des champs (celui à partir duquel les réponses ne sont plus vérifiées), la réponse saisie commence par "D".
+
+MathLive prend le "D" pour une notation exponentielle et bug lorsqu'une réponse commence par cette lettre.
+
+En attendant qu'ils résolvent le problème de leur côté, tout ce que nous pouvons faire c'est prévoir des exercices dont la réponse attendue ne commence pas par "D".
