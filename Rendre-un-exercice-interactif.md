@@ -772,8 +772,8 @@ Si le concepteur de l'exercice se trouve dans la situation où une réponse corr
 
 ## <a id="bug_du_D" href="#bug_du_D"></a> [4.2. Rien ne se passe quand je clique sur "Vérifier les réponses" / pas toutes les réponses sont vérifiées](#bug_du_D)
 
-Il est possible que dans l'un des champs (celui à partir duquel les réponses ne sont plus vérifiées), la réponse saisie commence par "D".
+Il est possible que dans l'un des champs (celui à partir duquel les réponses ne sont plus vérifiées), la réponse saisie contienne "D".
 
-MathLive prend le "D" pour une notation exponentielle et bug lorsqu'une réponse commence par cette lettre.
+MathLive prend le "D" pour une notation exponentielle et bug lorsqu'une réponse contient cette lettre majuscule.
 
-En attendant qu'ils résolvent le problème de leur côté, tout ce que nous pouvons faire c'est prévoir des exercices dont la réponse attendue ne commence pas par "D".
+En attendant qu'ils résolvent le problème de leur côté, tout ce que nous pouvons faire c'est prévoir des exercices dont la réponse attendue ne contient pas de "D".
