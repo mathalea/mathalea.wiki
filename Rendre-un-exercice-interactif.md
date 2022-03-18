@@ -779,6 +779,7 @@ Méthode 2E : On va rajouter deux console log pour comparer la saisie effectuée
      * On suppose que le `formatInteractif` du `setReponse()` est `calcul` car c'est celui le plus utilisé. Si ce n'est pas le cas, adapter le numéro de la ligne précédente au format utilisé dans la fonction `verifQuestionMathLive()`.
 * Sur votre navigateur, lancer votre exercice, le mettre en mode interactif puis ouvrir l'inspecteur.
 * Saisir votre réponse dans les champs et comparer dans la console la saisie effectuée et la réponse attendue. Adapter votre code en fonction de ce que vous observez.
+* Une fois terminé, dans le code de `questionMathLive.js`, ne pas oublier de supprimer la ligne de code rajoutée pour resoudre votre difficulté.
 
 ## <a id="bug_du_D" href="#bug_du_D"></a> [4.2. Rien ne se passe quand je clique sur "Vérifier les réponses" / pas toutes les réponses sont vérifiées](#bug_du_D)
 
