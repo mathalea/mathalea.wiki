@@ -773,8 +773,9 @@ Méthode JCL :
 * Mettre le curseur sur `saisie` pour visualiser la saisie qu'il a récupéré comme sur cette [capture d'écran](https://user-images.githubusercontent.com/85620848/158129793-faf10f43-0f22-495b-967a-67c7146f0b47.png).
 
 Méthode 2E : On va rajouter deux console log pour comparer la saisie effectuée et la réponse attendue.
+
 * Chercher (et trouver) le fichier `questionMathLive.js`. On va rajouter deux lignes de code dans la fonction `verifQuestionMathLive()`.
-* Ajouter la ligne de code suivante `console.log('saisie : ', saisie, ' reponse : ', reponse)` entre les lignes 49 et 50.
+* Ajouter la ligne de code suivante `console.log('saisie : ', saisie, ' reponse : ', reponse)` entre les lignes 50 et 51. [consoleLogSaisieReponse](https://user-images.githubusercontent.com/48183436/159039978-6fa15b73-cfe9-4e64-ac0a-f43bd9d43bdb.png)
      * On suppose que le `formatInteractif` du `setReponse()` est `calcul` car c'est celui le plus utilisé. Si ce n'est pas le cas, adapter le numéro de la ligne précédente au format utilisé dans la fonction `verifQuestionMathLive()`.
 * Sur votre navigateur, lancer votre exercice, le mettre en mode interactif puis ouvrir l'inspecteur.
 * Saisir votre réponse dans les champs et comparer dans la console la saisie effectuée et la réponse attendue. Adapter votre code en fonction de ce que vous observez.
