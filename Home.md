@@ -5,7 +5,7 @@ La documentation de MathALÉA est partagée en deux parties :
    * pour la documentation ne concernant que le contenu mathalea2D : [https://coopmaths.fr/documentation/2d/](https://coopmaths.fr/documentation/2d/),
    * pour la documentation ne concernant que mathaleaInstrumenpoche : [https://coopmaths.fr/documentation/instrumenpoche/](https://coopmaths.fr/documentation/instrumenpoche/).
 
-Si vous avez besoin d'une fonction particulière lorsque vous créez un exercice, vous pouvez y jeter un œil à ces documentations pour voir si elle n'a pas déjà été créée !
+Si vous avez besoin d'une fonction particulière lorsque vous créez un exercice, vous pouvez jeter un œil à ces documentations pour voir si elle n'a pas déjà été créée !
 
 Différents tutoriels sont accessibles via le panneau de droite, n'hésitez pas à regarder !
 
