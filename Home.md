@@ -1,6 +1,11 @@
-La documentation de MathALEA est partagée en deux partie :
-* vous êtes actuellement dans la partie qui comporte différents tutoriels conçus pour vous aider à développer des exercices sur MathALEA ;
-* il y en a une autre construite automatiquement à partir des commentaires qui détaille les différentes classes et fonctions existantes accessible [ici](https://coopmaths.fr/documentation/tout/) pour la documentation complète, [ici](https://coopmaths.fr/documentation/2d/) pour ne garder que le contenu mathalea2D et [ici](https://coopmaths.fr/documentation/instrumenpoche/) pour le contenu mathaleaInstrumenpoche. Si vous avez besoin d'une fonction particulière lorsque vous créez un exercice, vous pouvez y jeter un œil pour voir si quelqu'un d'autre ne l'a pas déjà créé !
+La documentation de MathALÉA est partagée en deux parties :
+* vous êtes actuellement dans la partie qui comporte différents tutoriels conçus pour vous aider à développer des exercices sur MathALÉA ;
+* il y en a une autre construite automatiquement à partir des commentaires qui détaille les différentes classes et fonctions existantes :        
+   * pour la documentation complète : [https://coopmaths.fr/documentation/tout/](https://coopmaths.fr/documentation/tout/),
+   * pour la documentation ne concernant que le contenu mathalea2D : [https://coopmaths.fr/documentation/2d/](https://coopmaths.fr/documentation/2d/),
+   * pour la documentation ne concernant que mathaleaInstrumenpoche : [https://coopmaths.fr/documentation/instrumenpoche/](https://coopmaths.fr/documentation/instrumenpoche/).
+
+Si vous avez besoin d'une fonction particulière lorsque vous créez un exercice, vous pouvez y jeter un œil à ces documentations pour voir si elle n'a pas déjà été créée !
 
 Différents tutoriels sont accessibles via le panneau de droite, n'hésitez pas à regarder !
 
@@ -38,9 +43,9 @@ Le corollaire étant, si vous êtes bloqués par une erreur, passez en revue les
 - Cliquer sur "Source Control" dans le panneau de gauche, puis "Clone Repository" et ensuite sur "Clone from GitHub". [image](https://user-images.githubusercontent.com/85620848/155867784-8db0596a-88be-4ee7-9b03-d484ebee41cb.png)
 - Vous devrez alors vous connecter sur GitHub et autoriser VSC à accéder à votre compte.
 - Rechercher "mathalea" dans la barre du haut et cliquer sur "mathalea/mathalea" qui est le dépôt original (s'il n'y a pas de barre de recherche en haut, cliquer à nouveau sur "Clone Repository"). [image](https://user-images.githubusercontent.com/85620848/155867806-dc9209b8-aef9-4776-a34e-1dc82f13d46c.png)
-- Il faut ensuite choisir dans quel dossier local sera copié le code source de mathalea et ensuite laisser la copie se faire tranquillement.
+- Il faut ensuite choisir dans quel dossier local sera copié le code source de MathALÉA et ensuite laisser la copie se faire tranquillement.
 - Une fois la copie terminée, vous pourrez ouvrir directement le dossier grâce à la notification en bas à droite (si vous n'étiez pas devant l'ordinateur à ce moment là et que vous l'avez loupée, vous pouvez la faire réapparaître avec la toute petite cloche en bas à droite). [image](https://user-images.githubusercontent.com/85620848/155867815-c87e8b88-425d-4b39-8139-2378436ebb27.png)
-- Vous avez maintenant accès au code source de MathALEA soigneusement copié sur votre ordinateur ! [image](https://user-images.githubusercontent.com/85620848/155867822-9f1af737-61b2-4f92-b0a4-a8f524bfce66.png)
+- Vous avez maintenant accès au code source de MathALÉA soigneusement copié sur votre ordinateur ! [image](https://user-images.githubusercontent.com/85620848/155867822-9f1af737-61b2-4f92-b0a4-a8f524bfce66.png)
 
 - Vous pouvez le parcourir rapidement si vous êtes curieux ou continuer le paramétrage :)
 - Installer l’extension [ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint).
@@ -56,10 +61,10 @@ Le corollaire étant, si vous êtes bloqués par une erreur, passez en revue les
 - Installer pnpm (uniquement en cas de première installation sur cet ordinateur, si vous tentez de l'installer à nouveau, il vous affichera [un message d'erreur](https://user-images.githubusercontent.com/85620848/155867850-7430b662-369e-4964-92fc-6ea4bf225d85.png) vous prévenant qu'il est déjà installé).
     - Sur **Windows** il faut être administrateur et saisir `npm install -g pnpm` dans le terminal.
     - Sur **Mac** et **Linux** il faut le préfixer de `sudo`, ce qui donne `sudo npm install -g pnpm`.
-- De la même façon, saisir `pnpm i` pour installer les dépendances nécessaires (ça prendra un moment si c'est la première fois, faites autre chose en attendant mais ne fermez pas le logiciel pour éviter les problèmes). Il faudra le refaire si vous déplacez le dossier qui contient MathALEA ou lorsqu'on intégrera de nouveaux outils externes, ce qui n'arrivera pas tous les jours (on préviendra sur Slack).
+- De la même façon, saisir `pnpm i` pour installer les dépendances nécessaires (ça prendra un moment si c'est la première fois, faites autre chose en attendant mais ne fermez pas le logiciel pour éviter les problèmes). Il faudra le refaire si vous déplacez le dossier qui contient MathALÉA ou lorsqu'on intégrera de nouveaux outils externes, ce qui n'arrivera pas tous les jours (on préviendra sur Slack).
 Il se peut que l'installation stoppe à cause d'une erreur : "server certificate verification failed". Pour remédier à ce problème vous devez installer (ou réinstaller les certificats sur votre système Linux en tapant `sudo apt-get install --reinstall ca-certificates` dans le terminal. Puis relancez la commande `pnpm i`)
-- Enfin, vous pouvez vérifier que tout fonctionne en lançant `pnpm start` qui va ouvrir votre navigateur par défaut pour afficher (au bout de quelques dizaines de secondes) la dernière version de MathAlea en développement !
+- Enfin, vous pouvez vérifier que tout fonctionne en lançant `pnpm start` qui va ouvrir votre navigateur par défaut pour afficher (au bout de quelques dizaines de secondes) la dernière version de MathALÉA en développement !
 
-Si le site s'affiche bien, Félicitations ! vous êtes fin prêt(e) à participer à ce projet ! et vous pouvez cliquer sur [Architecture du code](https://github.com/mathalea/mathalea/wiki/Architecture-du-code) pour comprendre comment est structuré le code de MathALEA ou directement sur [Créer un exercice](https://github.com/mathalea/mathalea/wiki/Creer-un-exercice) si vous voulez apprendre à créer votre premier exercice sans plus attendre !
+Si le site s'affiche bien, Félicitations ! vous êtes fin prêt(e) à participer à ce projet ! et vous pouvez cliquer sur [Architecture du code](https://github.com/mathalea/mathalea/wiki/Architecture-du-code) pour comprendre comment est structuré le code de MathALÉA ou directement sur [Créer un exercice](https://github.com/mathalea/mathalea/wiki/Creer-un-exercice) si vous voulez apprendre à créer votre premier exercice sans plus attendre !
 
 Sinon, c'est que cette documentation est encore à améliorer ! et vous êtes invité(e) à faire part de vos soucis sur Slack pour qu'on vous aide et qu'on améliore cette documentation :)
