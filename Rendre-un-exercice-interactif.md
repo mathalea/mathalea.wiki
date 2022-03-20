@@ -271,15 +271,13 @@ setReponse(this, i+1, reponseDen, { formatInteractif: 'calcul' }) // Il y a un c
 
 ``` js
  // Méthode 1
- // On peut utiliser la fonction texArrayReponsesCoupleDeFractions(n1, d1, n2, d2) de outils.js
-setReponse(this, i, texArrayReponsesCoupleDeFractions (n1, d1, n2, d2)) // La réponse attendue est de type \frac{n1}{n2};\frac{d1}{d2}
+setReponse(this, i, FractionX.texArrayReponsesCoupleDeFractions (n1, d1, n2, d2)) // La réponse attendue est de type \frac{n1}{n2};\frac{d1}{d2}
 // Dans ce cas, les fractions fournies par l'élève doivent avoir les mêmes chiffres que celles attendues.
 // Attention ! Les deux fractions doivent être séparées par un point virgule, n'oubliez pas de le préciser dans l'énoncé ! Voir l'exercice-témoin 3L14.
 // Toutes les possibilités de position des signes "-" sont gérées ainsi que les différents ordres des fractions.
 
  // Méthode 2
- // On peut utiliser la fonction texArrayReponsesCoupleDeFractionsEgalesEtSimplifiees(n1, d1, n2, d2) de outils.js
-setReponse(this, i, texArrayReponsesCoupleDeFractionsEgalesEtSimplifiees(n1, d1, n2, d2))
+setReponse(this, i, FractionX.texArrayReponsesCoupleDeFractionsEgalesEtSimplifiees(n1, d1, n2, d2))
 // Identique à la précédente à la différence que les fractions fournies par l'élève peuvent aussi être plus ou moins simplifiées.
 // Remarque : Cette fonction est à utiliser avec parcimonie pour limiter les temps d'attente et ménager les processeurs.
 ```
