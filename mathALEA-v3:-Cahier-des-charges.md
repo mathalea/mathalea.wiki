@@ -6,6 +6,11 @@ Il y a des numéros pour pouvoir référencer facilement chaque point.
 
 # Choix des outils
 1. Généraliser l'utilisation d'une extension comme codeStream
+# WorkFlow
+1. Suivre **toutes **les règles de bonnes pratiques (pas de copier-coller, nommage des variables, tests unitaires et autres, documentation) et n'intégrer que le code qui y répond.
+2. Se concerter avant de coder et faire une véritable travail de co-construction
+4. Code maintenable (modulaire, compréhensible et extensible)
+Avoir un cadre précis qualité dans les PR (génération de la doc exhautive, modularité, pas de code spaghetti, etc.)
 # Choix techniques :
 1. Passage de webpack à viteJS
 2. Suppression de SemanticUI et de JQuery
@@ -19,7 +24,10 @@ Il y a des numéros pour pouvoir référencer facilement chaque point.
 10. Fusionner le mode liste et le mode recherche. Le champ de recherche pourrait être toujours visible et lorsqu’on commence à saisir une recherche l’affichage des résultats remplace la liste.
 Scénarios de tests avec PlayWright
 11. Reprise du code du site statique en Go Hugo pour réorganiser le dépôt FTP et automatiser les mises en ligne
-12. Un exercice pourra être codé en JS ou TS (aucun problème puisque TS est un sur ensemble de JS donc du JS est du TS)
 13. Un exercice aura une url unique qui ne changera pas au changement de référentiel
 14. Le chronomètre pourra être paramétré exercice par exercice
-15. Écrire tout en TS
+15. Écrire tout en TS (moteur et exercices) (donc JS fonctionnera puisque TS est un sur ensemble de JS donc du JS est du TS)
+16. Découpler les librairies du moteur.
+17. Utiliser la POO et s'arranger pour avoir de l'autocomplétion.
+
+
