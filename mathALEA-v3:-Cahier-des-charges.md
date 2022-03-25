@@ -3,6 +3,7 @@ Il y a des numéros pour pouvoir référencer facilement chaque point.
 # Fonctionnalités :
 1. Proposer des corrigés différents pour une même question.
 2. Internalisation des contenus et de l'interface utilisateur
+3. Pouvoir écrire des problèmes comportant une série de questions, avec affichage des solutions question par question.
 
 # Choix des outils
 1. Généraliser l'utilisation d'une extension comme codeStream
