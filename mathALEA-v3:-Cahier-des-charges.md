@@ -13,7 +13,7 @@ Il y a des numéros pour pouvoir référencer facilement chaque point.
 4. Code maintenable (modulaire, compréhensible et extensible)
 Avoir un cadre précis qualité dans les PR (génération de la doc exhautive, modularité, pas de code spaghetti, etc.)
 # Choix techniques :
-1. Passage de webpack à viteJS
+1. Passage de webpack à viteJS ou ESBuild
 2. Suppression de SemanticUI et de JQuery
 3. Une fonction displayExercice doit pouvoir créer trois HTMLElement, un avec l’exercice, un autre avec la correction et un 3e avec les paramètres possibles
 4. Un exercice sera dans un template HTML, quand il est rendu dans un div, on pourra déplacer cette div, la mettre en plein écran... sans recalculer le contenu
@@ -23,11 +23,11 @@ Avoir un cadre précis qualité dans les PR (génération de la doc exhautive, m
 8. On change l’ordre des exercices, ça déplace les div sans tout recalculer
 9. La liste des exercices disponibles sera gérée par des templates et des modifications du DOM avec VueJS
 10. Fusionner le mode liste et le mode recherche. Le champ de recherche pourrait être toujours visible et lorsqu’on commence à saisir une recherche l’affichage des résultats remplace la liste.
-Scénarios de tests avec PlayWright
-11. Reprise du code du site statique en Go Hugo pour réorganiser le dépôt FTP et automatiser les mises en ligne
+11. Scénarios de tests avec PlayWright
+12. Reprise du code du site statique en Go Hugo pour réorganiser le dépôt FTP et automatiser les mises en ligne
 13. Un exercice aura une url unique qui ne changera pas au changement de référentiel
 14. Le chronomètre pourra être paramétré exercice par exercice
-15. Écrire tout en TS (moteur et exercices) (donc JS fonctionnera puisque TS est un sur ensemble de JS donc du JS est du TS)
+15. Écrire le moteur en TS et gérer les exercices JS comme TS.
 16. Découpler les librairies du moteur.
 17. Utiliser la POO et s'arranger pour avoir de l'autocomplétion.
 
