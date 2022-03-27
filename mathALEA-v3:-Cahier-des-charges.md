@@ -4,6 +4,7 @@ Il y a des numéros pour pouvoir référencer facilement chaque point.
 1. Proposer des corrigés différents pour une même question.
 2. Internalisation des contenus et de l'interface utilisateur
 3. Pouvoir écrire des problèmes comportant une série de questions, avec affichage des solutions question par question.
+4. Paramètres infinis et simplification de leur utilisation (plus de sup1, sup2, etc.)
 
 # Choix des outils
 1. Généraliser l'utilisation d'une extension comme codeStream
