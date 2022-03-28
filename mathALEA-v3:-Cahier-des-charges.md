@@ -5,6 +5,8 @@ Il y a des numéros pour pouvoir référencer facilement chaque point.
 2. Internalisation des contenus et de l'interface utilisateur
 3. Pouvoir écrire des problèmes comportant une série de questions, avec affichage des solutions question par question.
 4. Paramètres infinis et simplification de leur utilisation (plus de sup1, sup2, etc.)
+5. Prévoir la possibilité, pour l'utilisateur final, de faire un feedback directement au concepteur d'un exo.
+
 
 # Choix des outils
 1. Généraliser l'utilisation d'une extension comme codeStream
