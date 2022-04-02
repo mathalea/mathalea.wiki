@@ -6,12 +6,13 @@ Il y a des numéros pour pouvoir référencer facilement chaque point.
 3. Pouvoir écrire des problèmes comportant une série de questions, avec affichage des solutions question par question.
 4. Paramètres infinis et simplification de leur utilisation (plus de sup1, sup2, etc.)
 5. Prévoir la possibilité, pour l'utilisateur final, de faire un feedback directement au concepteur d'un exo.
-
+6. On peut imaginer un site/appli. L’élève y gèrerait les liens vers des exercices, vers des annales et pourrait ajouter des mots clés “déjà fait”, “à retravailler”, “maitrisé“, “difficile”... pour y fabriquer son propre parcours.
+Et pourquoi pas le prof qui “pusherait” des sélections.
 
 # Choix des outils
 1. Généraliser l'utilisation d'une extension comme codeStream
 # WorkFlow
-1. Suivre **toutes **les règles de bonnes pratiques (pas de copier-coller, nommage des variables, tests unitaires et autres, documentation) et n'intégrer que le code qui y répond.
+1. Suivre **toutes** les règles de bonnes pratiques (pas de copier-coller, nommage des variables, tests unitaires et autres, documentation) et n'intégrer que le code qui y répond.
 2. Se concerter avant de coder et faire une véritable travail de co-construction
 4. Code maintenable (modulaire, compréhensible et extensible)
 Avoir un cadre précis qualité dans les PR (génération de la doc exhautive, modularité, pas de code spaghetti, etc.)
