@@ -63,6 +63,7 @@ Vous pouvez prendre les devants en cliquant dessus avec le bouton droit de la so
 - betaModèle11_paramétrable (simple question-reponse paramétrable)
 - betaModèle20_plusieurs_types_de_questions
 - betaModèle21_paramétrables (plusieurs questions paramétrables)
+- betaModèle22_avec_une_serie_de_valeurs (donner une série de paramètres séparés par des tirets)
 - betaModèle30_constructions_géométriques
 - betaModèle31_paramétrables (constructions géométriques paramétrables)
 - betaModèle32_cliqueFigure
