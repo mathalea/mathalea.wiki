@@ -259,11 +259,18 @@ Un booléen `context.isHtml` est défini sur chaque page qui utilise MathALEA ca
 ## 6. Variante des exercices
 Afin de pouvoir appeler un exercice avec une modification (de son niveau de difficulté, de son titre...), on peut en définir une variante.
 
-Le code ci-dessous permet par exemple d'intégrer l'exercice 3A11 en 4ème sous la référence 4A10 avec le paramètres `sup2 = false` et en conservant l'interactivité et l'exportabilité AMC.
+Actuellement, deux systèmes coexistent. Si vous voulez copier un exercice avec l'ancienne déclaration de type :
+``` js
+export default function PremierOuPas () {
+  Exercice.call(this)
+```
+Vous pouvez le faire comme ceci : (si l'exercice n'est pas interactif ou compatible AMC, vous pouvez retirer certains exports de la 3ème ligne)
 ```js
 import PremierOuPas from '../3e/3A11.js'
 export const titre = 'Nombre premier ou pas'
 export { interactifReady, interactifType, amcReady, amcType } from '../3e/3A11.js'
+
+export const dateDePublication = '28/10/2021'
 
 /**
  * @author Guillaume Valmont
@@ -277,6 +284,33 @@ export default function PremierOuPas4e () {
 
 ```
 
+Si vous voulez copier un exercice avec la nouvelle déclaration de type :
+``` js
+export default class ProblemesEnEquation extends Exercice {
+  constructor () {
+    super()
+```
+Vous pouvez le faire comme ceci : (si l'exercice n'est pas interactif ou compatible AMC, vous pouvez retirer certains exports de la 3ème ligne)
+```js
+import ProblemesEnEquation from '../3e/3L13-3.js'
+export const titre = 'Mettre un problème en équation et le résoudre'
+export { interactifReady, interactifType, amcReady, amcType } from '../3e/3L13-3.js'
+
+export const dateDePublication = '04/04/2022'
+
+/**
+ * @author Guillaume Valmont
+ * reference 4L13-2
+ */
+export default class ProblemesEnEquation4e extends ProblemesEnEquation {
+  constructor () {
+    super()
+    this.titre = titre
+    this.sup = 1
+  }
+}
+
+```
 ## 7. Liste exhaustive des attributs des exercices
 #### 7. 1. Autour de l'exercice
 ``` javascript
