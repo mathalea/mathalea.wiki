@@ -36,7 +36,7 @@ MathAlea permet de rendre un exercice interactif. Directement sur l'interface We
         1. [Avec `formatInteractif : 'fraction'`](#export_AMC_automatise_mathLive_fraction)
         1. [Avec `formatInteractif : 'fractionPlusSimple'` ou `formatInteractif : 'fractionEgale'`](#export_AMC_automatise_mathLive_fractionEgale)
         1. [Avec `formatInteractif : 'intervalle'` ou `formatInteractif : 'intervalleStrict'`](#export_AMC_automatise_mathLive_intervalle)
-        1. [Avec `formatInteractif : 'texte'`, `formatInteractif : 'ignorerCasse'` ou `formatInteractif : 'longueur'`](#export_AMC_automatise_mathLive_texte)
+        1. [Avec `formatInteractif : 'texte'`, `formatInteractif : 'ignorerCasse'` ou `formatInteractif : 'unites'`](#export_AMC_automatise_mathLive_texte)
     1. [L'export AMC automatisé avec `qcm`](#export_AMC_automatise_qcm)
     1. [L'export AMC automatisé avec `cliqueFigure`](#export_AMC_automatise_cliqueFigure)
     1. [L'export AMC automatisé avec `listeDeroulante`](#export_AMC_automatise_listeDeroulante)
@@ -104,7 +104,7 @@ Pour rendre un exercice interactif en utilisant MathLive, il faut rajouter des l
 
 Les concepteurs plus curieux, trouveront, aussi, dans ce chapitre :
  - [comment comprendre, par des exemples, le détail de traitement de la comparaison entre la réponse saisie par l'élève et la réponse exacte attendue](#typeInteractivite_mathLive_fonction_setReponse),
- - [comment gérer une réponse sous forme de texte, sous forme d'une écriture scientifique, sous forme de fraction, sous forme d'intervalle, sous forme de longueur ou d'aire (avec l'unité adéquate)](#typeInteractivite_mathLive_types_reponses),
+ - [comment gérer une réponse sous forme de texte, sous forme d'une écriture scientifique, sous forme de fraction, sous forme d'intervalle, sous forme d'une réponse suivie d'une unité (de longueur, d'aire, de volume ou de masse)](#typeInteractivite_mathLive_types_reponses),
  - [comment utiliser MathLive dans les exercices adaptés à la Course Aux Nombres](#typeInteractivite_mathLive_CAN),
  - [comment permettre plusieurs champs de réponse pour une même question](#typeInteractivite_mathLive_plusieurs_champs).
 
@@ -149,13 +149,15 @@ Par défaut, `resultat` est une valeur numérique (donc sans formatage avec `tex
 ```js 
  // syntaxe de ajouteChampTexteMathLive() : ajouteChampTexteMathLive(this, i, {...options})
 texte += ajouteChampTexteMathLive(this, i,'inline') // sans retour à la ligne 
-texte += ajouteChampTexteMathLive(this, i,'longueur') // le champ de réponses oblige l'élève à remplir une valeur numérique ET une unité de longueur (ou d'aires). le clavier change et permet de saisir aussi des unités de longueur (ou d'aires).
+texte += ajouteChampTexteMathLive(this, i,'unites[Longueurs,Aires,Volumes,Masses]') // le champ de réponses oblige l'élève à remplir une valeur numérique ET une unité.
+// Le clavier par défaut change et des onglets sont rajoutés en fonction des paramètres choisis parmi Longueurs, Aires, Volumes et Masses.
+// Le premier paramètre dans unites[...] correspond à l'onglet par défaut.
 texte += ajouteChampTexteMathLive(this, i,'grecTrigo') // introduction d'un clavier virtuel qui permet de saisir 9 lettres grecques différentes et les fonctions trigonométriques classiques. Avec cette option et sans ce clavier, on peut tout de même saisir une lettre grecque en tapant sur le clavier, par exemple, "alpha" pour obtenir la lettre grecque associée.
 texte += ajouteChampTexteMathLive(this, i,'nospacebefore') // permet d'ôter l'espace qui, par défaut, précède le champ.
-texte += ajouteChampTexteMathLive(this, i,'inline largeur25 grecTrigo nospacebefore') // mélange possible des options précédentes. Options non compatibles : largeur25 avec fixed-width-150 et longueur avec grecTrigo
+texte += ajouteChampTexteMathLive(this, i,'inline largeur25 grecTrigo nospacebefore') // mélange possible des options précédentes. Options non compatibles : largeur25 avec fixed-width-150 et unites avec grecTrigo
 texte += ajouteChampTexteMathLive(this, i,'inline largeur25',{ texte: 'avant' }) // écrit "avant" devant le champ de réponses
 texte += ajouteChampTexteMathLive(this, i,'inline largeur25',{ texteApres: 'après' }) // écrit "après" derrière le champ de réponses
-texte += ajouteChampTexteMathLive(this, i,{ tailleExtensible: true }) // permet de rendre le champ de taille minuscule mais dont la taille augmente à la saisie pour s'adapter au contenu. Cette option rend caduque toutes les options qui ne sont pas dans les accolades, qu'elles soient indiquées ou non, donc ne pas mélanger cette option avec longueur et grecTrigo notamment.
+texte += ajouteChampTexteMathLive(this, i,{ tailleExtensible: true }) // permet de rendre le champ de taille minuscule mais dont la taille augmente à la saisie pour s'adapter au contenu. Cette option rend caduque toutes les options qui ne sont pas dans les accolades, qu'elles soient indiquées ou non, donc ne pas mélanger cette option avec unites et grecTrigo notamment.
 texte += ajouteChampTexteMathLive(this, i,{ texte: 'avant', texteApres: 'après', tailleExtensible: true }) // mélange possible des options entre accolades.
  ```
 
@@ -285,7 +287,7 @@ setReponse(this, i, FractionX.texArrayReponsesCoupleDeFractionsEgalesEtSimplifie
 
 - Pour comparer des **grandeurs (avec des unités)**, on code, comme dans l'exercice-témoin **6M11** :
 ``` js
-setReponse(this, i, new Grandeur(resultat, 'cm'), { formatInteractif: 'longueur' }) // resultat est un nombre. On personnalisera le champ texte avec ajouteChampTexteMathLive(this, i, 'longueur')
+setReponse(this, i, new Grandeur(resultat, 'cm'), { formatInteractif: 'unites[Longueurs]' }) // resultat est un nombre. On personnalisera le champ texte avec ajouteChampTexteMathLive(this, i, 'unites')
  // Pour utiliser Grandeur, il faudra penser à rajouter dans l'en-tête du fichier : import Grandeur from '../../modules/Grandeur.js'
 ```
 
@@ -724,7 +726,7 @@ Si on souhaite imposer le nombre de chiffres à coder dans la partie entière et
  // approx: 'intervalleStrict' est obligatoire si on ne souhaite pas inclure les bornes de l'intervalle
 ```
 
-## <a id="export_AMC_automatise_mathLive_texte" href="#export_AMC_automatise_mathLive_texte"></a> [3. 1. 6. Avec `formatInteractif : 'texte'`, `formatInteractif : 'ignorerCasse'` ou `formatInteractif : 'longueur'`](#export_AMC_automatise_mathLive_texte)
+## <a id="export_AMC_automatise_mathLive_texte" href="#export_AMC_automatise_mathLive_texte"></a> [3. 1. 6. Avec `formatInteractif : 'texte'`, `formatInteractif : 'ignorerCasse'` ou `formatInteractif : 'unites'`](#export_AMC_automatise_mathLive_texte)
 
 **Exercice-témoin pour 'texte' : 2N14-1**
 
