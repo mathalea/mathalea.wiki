@@ -133,6 +133,7 @@ Par défaut, `resultat` est une valeur numérique (donc sans formatage avec `tex
       // Choix 3
       texte += ajouteChampFractionMathLive(this, i, false, false)
  }
+```
 
 
 ## <a id="ajouteChampTexteMathLive" href="#ajouteChampTexteMathLive"></a> [2. 1. 1. 1. `ajouteChampTexteMathLive()`](#ajouteChampTexteMathLive)
