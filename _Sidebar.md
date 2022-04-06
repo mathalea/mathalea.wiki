@@ -7,4 +7,5 @@
   <li><a href="https://github.com/mathalea/mathalea/wiki/J'ai-un-message-d'erreur">J'ai un message d'erreur</a></li>
   <li><a href="https://github.com/mathalea/mathalea/wiki/Tutos-destinés-aux-développeurs-de-MathALEA">Tutos destinés aux développeurs de MathALEA</a></li>
   <li><a href="https://github.com/mathalea/mathalea/wiki/Tutos-destinés-aux-utilisateurs-de-MathALEA">Tutos destinés aux utilisateurs de MathALEA</a></li>
+  <li><a href="https://github.com/mathalea/mathalea/wiki/mathALEA-v3:-Cahier-des-charges">Cahier des charges V3</a></li>
 </ul>
