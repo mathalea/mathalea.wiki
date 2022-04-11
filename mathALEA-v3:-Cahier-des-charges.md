@@ -8,6 +8,7 @@ Il y a des numéros pour pouvoir référencer facilement chaque point.
 5. Prévoir la possibilité, pour l'utilisateur final, de faire un feedback directement au concepteur d'un exo.
 6. On peut imaginer un site/appli. L’élève y gèrerait les liens vers des exercices, vers des annales et pourrait ajouter des mots clés “déjà fait”, “à retravailler”, “maitrisé“, “difficile”... pour y fabriquer son propre parcours.
 Et pourquoi pas le prof qui “pusherait” des sélections.
+7. Refonte de la vérification d'égalité entre la réponse attendue et la valeur saisie dans mathlive
 
 # Choix des outils
 1. Généraliser l'utilisation d'une extension comme codeStream
