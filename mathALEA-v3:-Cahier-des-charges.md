@@ -9,6 +9,7 @@ Il y a des numéros pour pouvoir référencer facilement chaque point.
 6. On peut imaginer un site/appli. L’élève y gèrerait les liens vers des exercices, vers des annales et pourrait ajouter des mots clés “déjà fait”, “à retravailler”, “maitrisé“, “difficile”... pour y fabriquer son propre parcours.
 Et pourquoi pas le prof qui “pusherait” des sélections.
 7. Refonte de la vérification d'égalité entre la réponse attendue et la valeur saisie dans mathlive
+8. Gérer l'impression dans le navigateur sans recourir à Overleaf (qui restera une possibilité). Permettre à l'utilisateur d'ajouter des sauts de pages, d'éditer le texte, de personnaliser l'en-tête.
 
 # Choix des outils
 1. Généraliser l'utilisation d'une extension comme codeStream
@@ -35,5 +36,6 @@ Avoir un cadre précis qualité dans les PR (génération de la doc exhautive, m
 15. Écrire le moteur en TS et gérer les exercices JS comme TS.
 16. Découpler les librairies du moteur.
 17. Utiliser la POO et s'arranger pour avoir de l'autocomplétion.
+18. Gestion du css pour avoir un aperçu en page A4.
 
 
