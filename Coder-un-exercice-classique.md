@@ -257,40 +257,9 @@ Les exercices peuvent être affichés dans le navigateur sous forme classique [h
 Un booléen `context.isHtml` est défini sur chaque page qui utilise MathALEA car tous les codes LaTeX ne peuvent pas être affichés dans les navigateurs par KaTeX (voir les [limitations](https://katex.org/docs/supported.html)). Suivant la valeur de ce booléen le code LaTeX pourra être différent.
 
 ## 6. Variante des exercices
-Afin de pouvoir appeler un exercice avec une modification (de son niveau de difficulté, de son titre...), on peut en définir une variante.
+Afin de pouvoir appeler un exercice avec une modification (de son niveau de difficulté, de son titre...), vous pouvez procéder comme l'exemple ci-dessous qui copie l'exercice 3L13-3 en le nouvel exercice 4L13-2 avec le paramètre this.sup = 1.
 
-Actuellement, deux systèmes coexistent. Si vous voulez copier un exercice avec l'ancienne déclaration de type :
-``` js
-export default function PremierOuPas () {
-  Exercice.call(this)
-```
-Vous pouvez le faire comme ceci : (si l'exercice n'est pas interactif ou compatible AMC, vous pouvez retirer certains exports de la 3ème ligne)
-```js
-import PremierOuPas from '../3e/3A11.js'
-export const titre = 'Nombre premier ou pas'
-export { interactifReady, interactifType, amcReady, amcType } from '../3e/3A11.js'
-
-export const dateDePublication = '28/10/2021'
-
-/**
- * @author Guillaume Valmont
- * reference 4A10
- */
-export default function PremierOuPas4e () {
-  PremierOuPas.call(this)
-  this.titre = titre
-  this.sup2 = false
-}
-
-```
-
-Si vous voulez copier un exercice avec la nouvelle déclaration de type :
-``` js
-export default class ProblemesEnEquation extends Exercice {
-  constructor () {
-    super()
-```
-Vous pouvez le faire comme ceci : (si l'exercice n'est pas interactif ou compatible AMC, vous pouvez retirer certains exports de la 3ème ligne)
+(si l'exercice n'est pas interactif ou compatible AMC, il faudra retirer certains exports de la 3ème ligne)
 ```js
 import ProblemesEnEquation from '../3e/3L13-3.js'
 export const titre = 'Mettre un problème en équation et le résoudre'
