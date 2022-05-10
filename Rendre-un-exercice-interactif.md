@@ -146,6 +146,13 @@ Par défaut, `resultat` est une valeur numérique (donc sans formatage avec `tex
  - ôter l'espace par défaut, devant le champ,
  - noter un texte avant et/ou après le champ.
 
+Le clavier virtuel utilisé par défaut est le clavier collège qui contient toutes les fonctionnalités utiles au collège pour répondre aux questions liées à l'interactif.
+Toutefois, il existe d'autres claviers : 
+* clavier lycee, pour des fonctionnalités supplémentaires et propres au lycée,
+* clavier grectrigo, pour des fonctionnalités propres à la trigonométrie (les fonctions trigonométriques et les lettres grecques),
+* clavier unite, pour obliger l'utilisateur à choisir obligatoirement une unité, en complément de sa réponse numérique.
+
+La description de l'usage de ces claviers virtuels et des options proposées est indiquée ici :
 ```js 
  // syntaxe de ajouteChampTexteMathLive() : ajouteChampTexteMathLive(this, i, {...options})
 texte += ajouteChampTexteMathLive(this, i,'inline') // sans retour à la ligne 
