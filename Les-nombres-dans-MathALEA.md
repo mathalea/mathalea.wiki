@@ -184,6 +184,7 @@ Une modification de texNombre() et stringNombre() est en cours pour supporter le
 Pour tester les possibilités de la classe `Decimal`, je remets ici le lien https://mikemcl.github.io/decimal.js/ qui vous permet d'utiliser la classe `Decimal` directement dans la console car la classe est définie dans le code de la page html.
 
 Il faut savoir que decimal.js est inclus dans les dépendances de mathjs.js en version 7.1.1 mais dans MathALEA en version 10.3.1
+
 Pour utiliser la classe Decimal dans vos exercices :
 ``` js
 import { Decimal } from 'decimal.js'
