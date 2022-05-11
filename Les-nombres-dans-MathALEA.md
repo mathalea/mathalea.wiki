@@ -176,21 +176,15 @@ Là encore, `S` n'est pas un Number mais un littéral.
 Une autre syntaxe moins POO (Programmation Orienté Objet) mais plus fonctionnelle est possible. Cette fois-ci nous utiliserons une méthode de classe :
 ``` js
 const somme = Decimal.add(a,b) // ici, c'est la méthode de classe qui est utilisée.
-const produit = a.multiply(b) ou Decimal.multiply(a,b)
+const produit = a.mul(b) ou Decimal.mul(a,b)
 ```
 
-Il n'est pas question pour l'instant d'utiliser `texNombre()` avec des objets de la classe `Decimal` (c'est dans la TodoList).
-
-Pour afficher de tels objets, on passera par la méthode `toString()` de l'objet comme indiqué plus haut.
-
-Mais cette méthode utilise le format anglais avec le point comme séparateur décimal donc elle n'est pas très utile pour MathALEA sauf à traiter ensuite la chaine obtenue à l'aide d'un formateur maison.
-
-Il semble qu'une méthode `toLocaleString()` soit prévue... mais pour l'instant, elle ne fonctionne pas avec `'fr-FR'`.
+Une modification de texNombre() et stringNombre() est en cours pour supporter les instances de la classe Decimal.
 
 Pour tester les possibilités de la classe `Decimal`, je remets ici le lien https://mikemcl.github.io/decimal.js/ qui vous permet d'utiliser la classe `Decimal` directement dans la console car la classe est définie dans le code de la page html.
 
-Il faut savoir que decimal.js est inclus dans les dépendances de mathjs.js en version 7.1.1 mais dans MathALEA à priori en version 10.3.1
-Pour une utilisation avec node, voici une façon importer le module :
+Il faut savoir que decimal.js est inclus dans les dépendances de mathjs.js en version 7.1.1 mais dans MathALEA en version 10.3.1
+Pour utiliser la classe Decimal dans vos exercices :
 ``` js
-import Decimal from './node_modules/decimal.js/decimal.mjs'
+import { Decimal } from 'decimal.js'
 ```
