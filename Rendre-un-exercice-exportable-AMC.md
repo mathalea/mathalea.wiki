@@ -170,9 +170,10 @@ this.autoCorrection[i] = {
   enonceAvantUneFois: true, //EE : ce champ est facultatif et permet (si true) d'afficher l'énoncé ci-dessus une seule fois avant la numérotation de la première question de l'exercice. Ne fonctionne correctement que si l'option melange est à false.
   enonceCentre: false, //EE : ce champ est facultatif et permet (si true) de centrer le champ 'enonce' ci-dessus.
   melange: false, //EE : ce champ est facultatif et permet (si false) de ne pas provoquer le mélange des questions.
-  options: { multicols: true, barreseparation:false, multicolsAll:false }, // facultatif. Par défaut, multicols est à false. Ce paramètre provoque un multicolonnage (sur 2 colonnes par défaut) des propositions : pratique quand on met plusieurs AMCNum. !!! Attention, cela ne fonctionne pas, nativement, pour AMCOpen. !!!
+  options: { multicols: true, barreseparation:false, multicolsAll:false, avecSymboleMult: false }, // facultatif. Par défaut, multicols est à false. Ce paramètre provoque un multicolonnage (sur 2 colonnes par défaut) des propositions : pratique quand on met plusieurs AMCNum. !!! Attention, cela ne fonctionne pas, nativement, pour AMCOpen. !!!
   // barreseparation (par défaut à false) permet de mettre une barre de séparation entre les deux colonnes.
   // multicolsAll (par défaut à false) permet le multicolonnage sur 2 colonnes en incluant l'énoncé. multicolsAll annule multicols.
+  // avecSymboleMult (par défaut à false) permet en cas de QCMMult d'avoir un numéro de question ET le symbole indiquant un choix multiple possible et non unique.
   propositions: [
     {
       type: type1, // on donne le type de la première question-réponse qcmMono, qcmMult, AMCNum, AMCOpen
@@ -260,6 +261,7 @@ Pour le type `AMCHybride`, les possibilités étant si nombreuses qu'il ne faut 
 |**6C10**|usage simple de `AMCOpen` et usage simple de `AMCNum`|
 |**4G20-6**|usage de `AMCOpen` et double usage de `AMCNum`|
 |**4G12**|usage multiple de `AMCOpen`|
+|**6G22**|usage multiple de `QCMMult`|
 
 
 
