@@ -188,3 +188,26 @@ Pour utiliser la classe Decimal dans vos exercices :
 ``` js
 import { Decimal } from 'decimal.js'
 ```
+Un exemple :
+
+Dans 4C30-2.js, la classe Decimal est utilisée pour définir les réponses décimales équivalentes à 10^(-n). Il est à noter que les instances de la classe Decimal sont parfaitement compatibles avec le format interactif 'calcul' sans aucune adaptation. Ainsi 
+```js
+setReponse(this, i, Decimal.pow(10, -n))
+```
+ sera compatible avec la saisie utilisateur "0,00000....1".
+
+Un autre exemple :
+```js
+const d = randint(1,9)
+const c = randint(1,9)
+const m = randint(1,9)
+const a = (new Decimal(d*100+c*10+m)).div(1000) // a = 0.dcm
+const b = (new Decimal((10-m)*100+(10-d)*10+10-c)).div(1000)
+const somme = a.add(b) // somme est instance de Decimal
+const produit = a.mul(b) // produit aussi
+const angle = Decimal.acos(a).div(Decimal.acos(-1).mul(180)).round() // angle entier en degré dont le cosinus s'approche de a.
+if (somme.lt(produit)) { // méthode lessThan
+    result = `$${texNombre(somme)} < ${texNombre(produit)}` 
+}
+result2 = `$\\cos(${texNombre(angle)}) \\approx ${texNombre(a)}`
+```
