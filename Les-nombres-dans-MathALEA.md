@@ -43,7 +43,7 @@ a = a.div(10)
 
 De la même façon, on pourra faire `a.plus(10)`, `a.minus(10)`, `a.mul(10)` par exemple. Plus d'exemples sur la page [Comment gérer des nombres décimaux ?](https://github.com/mathalea/mathalea/wiki/Comment-g%C3%A9rer-des-nombres-d%C3%A9cimaux-%3F) de la [FAQ](https://github.com/mathalea/mathalea/wiki/FAQ).
 
-Les fonctions `setReponse` et `verifQuestionMathLive` prennent déjà en compte les décimaux et au fur et à mesure toutes les fonctions que vous utilisez habituellement seront modifiées pour être utilisables de la même façon avec des décimaux.
+Les fonctions `setReponse` et `verifQuestionMathLive` prennent déjà en compte les décimaux et au fur et à mesure toutes les fonctions que vous utilisez habituellement seront modifiées pour être utilisables de la même façon avec des décimaux (vous pouvez demander l'adaptation d'une fonction sur le canal #javascript du Slack).
 
 **Récapitulatif :**
 
