@@ -1,3 +1,60 @@
+- [0. Résumé](0-résumé)
+- [1. L'objet Number](#1-lobjet-number)
+- [2. Produire des calculs exacts](#2-produire-des-calculs-exacts)
+- [3. Affichage](#3-affichage)
+- [4. La classe Decimal : une alternative aux erreurs de conversion des flottants](#4-la-classe-decimal--une-alternative-aux-erreurs-de-conversion-des-flottants)
+
+# 0. Résumé
+Parce qu'on a un système de numération décimale et que 10 est divisible par 1, 2, 5 et 10, l'écriture décimale des 1/1^n, 1/2^n, 1/5^n, 1/10^n est finie mais dès qu'on veut diviser l'unité par autre chose qu'une puissance de 2, 5 ou 10, on se retrouve avec une infinité de décimales.
+
+Comme les ordinateurs sont basées sur une numération binaire, il n'y a que les 1/2^n qui ont un résultat exact, ce qui fait qu'un simple "0,1" qui s'écrit simplement en numération décimale n'a pas de correspondance exacte en binaire. Si on affecte la valeur 0.1 à une variable, elle sera traitée comme étant 0.100000000000000005551115123126...
+
+Pour palier à ce problème, un gros travail a été fait pour se limiter aux 15 chiffres significatifs qui sont *safe* et c'est ce qui a donné lieu à *l'épopée du texNombre* début 2022.
+
+Suite à ce travail, on est aujourd'hui en mesure de correctement afficher des nombres tant qu'on utilise `texNombre` entre des `$`, `stringNombre` hors des `$` et qu'on calibre correctement ces fonctions à l'aide du paramètre précision en deuxième position (nombre de chiffres max suffisants dans la partie décimale).
+
+Mais il y a un autre problème. Si la réponse attendue à une question est "0.1" et que vous saisissez cette réponse, il peut arriver qu'elle soit comptée comme incorrecte car la comparaison de nombres se fait avec 18 décimales et dans ce cas la réponse vraiment attendue est "0.100000000000000006".
+En travaillant avec des nombres décimaux (opérations, comparaison etc.) on se trimbale forcément des scories comme ce "6" à la fin qui sera additionné, multiplié, comparé etc.
+
+Pour travailler avec des 'vrais décimaux', il y a une librairie `decimal.js` qui propose d'utiliser une classe `Decimal()` dont les instances (qu'on appellera à partir d'ici : les décimaux) ne contiennent que les chiffres significatifs du nombre et pas de scorie !
+
+Remarque : la librairie `mathjs.js` permet aussi de travailler avec ces décimaux qu'elle a redéfini en `BigNumber`.
+
+`math.bignumber('0.1')` retourne un décimal et comme `mathjs` se base sur le type de ses variables pour définir le type du résultat, on peut utiliser toutes les fonctions de `mathjs` avec des `BigNumber` (décimaux) et obtenir d'autres décimaux. On peut bien sûr faire la même chose avec la classe `Decimal()`.
+
+En haut de l'exercice, il faudra ajouter la ligne
+``` js
+import Decimal from 'decimal.js'
+```
+
+Puis lorsqu'on aura besoin de travailler avec des nombres décimaux, ce sera un peu différent mais pas très compliqué.
+
+Par exemple, au lieu de faire :
+``` js
+let a = randint(1, 9)
+a = a / 10
+```
+
+il suffira de faire :
+``` js
+let a = new Decimal(randint(1, 9))
+a = a.div(10)
+```
+
+De la même façon, on pourra faire `a.plus(10)`, `a.minus(10)`, `a.mul(10)` par exemple. Plus d'exemples sur la page [Comment gérer des nombres décimaux ?](https://github.com/mathalea/mathalea/wiki/Comment-g%C3%A9rer-des-nombres-d%C3%A9cimaux-%3F) de la [FAQ](https://github.com/mathalea/mathalea/wiki/FAQ).
+
+Les fonctions `setReponse` et `verifQuestionMathLive` prennent déjà en compte les décimaux et au fur et à mesure toutes les fonctions que vous utilisez habituellement seront modifiées pour être utilisables de la même façon avec des décimaux.
+
+**Récapitulatif :**
+
+Si la réponse attendue dans votre exercice est une valeur calculée avec des opérations sur des entiers (**uniquement addition, multiplication ou soustraction**) donnant assurément un entier (**un quotient même entier peut réserver des surprises**) ou alors une chaîne de caractères (comme '3x+5' par exemple) alors vous n'avez pas besoin de décimaux.
+
+Dans tous les autres cas, il est sage d'utiliser des décimaux pour éviter les erreurs (un [mode d'emploi](https://github.com/mathalea/mathalea/wiki/Comment-g%C3%A9rer-des-nombres-d%C3%A9cimaux-%3F) se trouve dans la [FAQ](https://github.com/mathalea/mathalea/wiki/FAQ)).
+
+Attention ! n'utilisez pas des décimaux comme paramètres d'une fonction à moins d'être certain que la fonction les supporte (les fonctions `outils.js` ou `2d.js` ... n'ont pas été conçues pour ça ) !
+
+Exemple : `texNombre()`, `stringNombre()`, `setReponse()` acceptent des décimaux, mais ce n'est pas le cas de `troncature()` par exemple (mais peu importe puisque le décimal a en lui la méthode `trunc()` qui renvoie un décimal bien sûr ! Et si vous avez besoin de vous servir de votre décimal dans une fonction qui ne prend que des flottants, il y a la méthode `.toNumber()` qui retourne un nombre standard à virgule flottante.
+
 # 1. L'objet Number
 
 les nombres sont des primitives du langage javascript. Ils sont stockés en utilisant le format IEEE-754 qui code un nombre en binaire avec 64 bits.
