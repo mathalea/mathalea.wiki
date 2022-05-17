@@ -1,5 +1,9 @@
 Javascript gère très mal les nombres décimaux par défaut, lorsque nous aurons besoin d'utiliser des nombres décimaux, nous allons utiliser la bibliothèque decimal.js.
 
+### **Vidéos d'explication :**
+- [Pourquoi utiliser Decimal ?](https://coopmaths.slack.com/archives/CS1R03YS0/p1652617034738149)
+- [Exemple d'application](https://coopmaths.slack.com/archives/CS1R03YS0/p1652731553040799)
+
 ### 1. Commencer par importer la bibliothèque decimal.js
 Ajouter en haut du fichier :
 ``` js
