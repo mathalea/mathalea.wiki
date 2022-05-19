@@ -10,6 +10,7 @@ Il y a des numéros pour pouvoir référencer facilement chaque point.
 Et pourquoi pas le prof qui “pusherait” des sélections.
 7. Refonte de la vérification d'égalité entre la réponse attendue et la valeur saisie dans mathlive
 8. Gérer l'impression dans le navigateur sans recourir à Overleaf (qui restera une possibilité). Permettre à l'utilisateur d'ajouter des sauts de pages, d'éditer le texte, de personnaliser l'en-tête.
+9. Pour la sortie papier prévoir l'ajout optionnel de QRCode vers la vidéo choisie par le professeur.
 
 # Choix des outils
 1. Généraliser l'utilisation d'une extension comme codeStream
