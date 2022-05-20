@@ -11,7 +11,11 @@ import Decimal from 'decimal.js'
 ```
 ### 2. Créer un nombre décimal a qui vaut un nombre aléatoire (entier) entre 1 et 9 (par exemple)
 ``` js
-let a = new Decimal(randint(1, 9))
+let a = new Decimal(randint(1, 9)) // la variable a contient un objet Decimal qui veut un nombre aléatoire (entier) entre 1 et 9
+// new Decimal permet de créer un nouvel (new) objet de type (de classe) Decimal (objet dans le sens programmation orientée objet c'est à dire un truc qui possède des propriétés et des fonctions)
+// Lorsqu'on crée un nouveau décimal (new Decimal), on peut lui affecter une valeur initiale entre parenthèses.
+// new Decimal(45) crée un objet Decimal qui vaut 45, new Decimal(8) crée un objet qui vaut 8 etc.
+// On peut directement injecter la fonction randint() qui est fréquemment utilisée pour directement créer un nombre décimal qui a une valeur initiale aléatoire
 ```
 **Remarque importante :**
 
@@ -23,7 +27,12 @@ Si on fait ça, notre nombre décimal sera déjà vérolé à la source !
 
 Il faut plutôt faire :
 ``` js
-let a = new Decimal(randint(1, 9)).div(10)
+let a = new Decimal(randint(1, 9)).div(10) // La variable a contient un objet Decimal qui vaut entre 0.1 et 0.9
+// On disait plus tôt qu'un nombre décimal est un objet qui possède des propriétés et des fonctions
+// Et bien il possède de nombreuses fonctions (cf la liste ci-dessous) !
+// Dans cet exemple, on utilise une fonction qui lui permet de se faire diviser (par 10 en l'occurrence)
+// Pour utiliser une fonction ou une propriété d'un objet, on ajoute un point suivi de la fonction ou de la propriété (visuellement, une fonction a des parenthèses et une propriété non et au fond une fonction "fait des trucs" alors qu'une propriété représente une "valeur" ou un attribut de l'objet)
+// Si, plus tard on veut additionner 5 au nombre a, on peut par exemple utiliser a.plus(5)
 ```
 De cette façon, on aura un nombre décimal "propre"
 
