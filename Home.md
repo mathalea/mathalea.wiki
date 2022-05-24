@@ -2,6 +2,7 @@ La documentation de MathALÉA est partagée en deux parties :
 * vous êtes actuellement dans la partie qui comporte différents tutoriels conçus pour vous aider à développer des exercices sur MathALÉA ;
 * il y en a une autre construite automatiquement à partir des commentaires qui détaille les différentes classes et fonctions existantes :        
    * pour la documentation complète : [https://coopmaths.fr/documentation/tout/](https://coopmaths.fr/documentation/tout/),
+   * pour la documentation ne concernant que `outils.js` et `fractions.js` : [https://coopmaths.fr/documentation/](https://coopmaths.fr/documentation/),
    * pour la documentation ne concernant que le contenu mathalea2D : [https://coopmaths.fr/documentation/2d/](https://coopmaths.fr/documentation/2d/),
    * pour la documentation ne concernant que mathaleaInstrumenpoche : [https://coopmaths.fr/documentation/instrumenpoche/](https://coopmaths.fr/documentation/instrumenpoche/).
 
