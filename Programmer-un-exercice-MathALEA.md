@@ -1,9 +1,20 @@
 ## Coder une course aux nombres (le plus simple pour débuter !)
 - [Coder une course aux nombres](https://github.com/mathalea/mathalea/wiki/Coder-une-course-aux-nombres)
+
 ## Coder un exercice classique (avec toute la puissance de MathALEA !)
 - [Coder un exercice classique](https://github.com/mathalea/mathalea/wiki/Coder-un-exercice-classique)
 - [Rendre un exercice interactif](https://github.com/mathalea/mathalea/wiki/Rendre-un-exercice-interactif)
 - [Rendre un exercice exportable AMC](https://github.com/mathalea/mathalea/wiki/Rendre-un-exercice-exportable-AMC)
+
+## Bonnes pratiques
+
+<ul>
+  <li><a href="https://github.com/mathalea/mathalea/wiki/Conseils-pour-les-débutants">Conseils pour les débutants</a></li>
+  <li><a href="https://github.com/mathalea/mathalea/wiki/Conseils-pour-faire-de-bons-problèmes">Conseils pour faire de bons problèmes</a></li>
+  <li><a href="https://github.com/mathalea/mathalea/wiki/Base-de-la-programmation-en-JavaScript">Base de la programmation en JavaScript</a></li>
+  <li><a href="https://github.com/mathalea/mathalea/wiki/Plan-du-tuto-sur-la-programmation-en-JS">Plan du tuto sur la programmation en JS</a></li>
+  <li><a href="https://github.com/mathalea/mathalea/wiki/Passage-en-ES6-(2015)">Passage en ES6 (2015)</a></li>
+</ul>
 
 
 ## FAQ
