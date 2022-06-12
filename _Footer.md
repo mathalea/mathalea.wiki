@@ -1,1 +1,1 @@
-'
+![Logo coopmaths](https://coopmaths.fr/images/logo2.png)
