@@ -1,21 +1,22 @@
-La documentation de MathALÉA est partagée en deux parties :
-* vous êtes actuellement dans la partie qui comporte différents tutoriels conçus pour vous aider à développer des exercices sur MathALÉA ;
-* il y en a une autre construite automatiquement à partir des commentaires qui détaille les différentes classes et fonctions existantes :        
+La documentation de MathALÉA est séparée en deux parties :
+* vous êtes actuellement dans la partie qui comporte différents tutoriels écrits par la communauté et conçus pour vous aider à développer des exercices sur MathALÉA ;
+* il y en a une autre générée automatiquement à partir des commentaires du code (JSCode) qui détaille les différentes classes et fonctions existantes :        
    * pour la documentation complète : [https://coopmaths.fr/documentation/tout/](https://coopmaths.fr/documentation/tout/),
    * pour la documentation ne concernant que `outils.js` et `fractions.js` : [https://coopmaths.fr/documentation/](https://coopmaths.fr/documentation/),
    * pour la documentation ne concernant que le contenu mathalea2D : [https://coopmaths.fr/documentation/2d/](https://coopmaths.fr/documentation/2d/),
    * pour la documentation ne concernant que mathaleaInstrumenpoche : [https://coopmaths.fr/documentation/instrumenpoche/](https://coopmaths.fr/documentation/instrumenpoche/).
 
-Si vous avez besoin d'une fonction particulière lorsque vous créez un exercice, vous pouvez jeter un œil à ces documentations pour voir si elle n'a pas déjà été créée !
+Si vous avez besoin d'une fonction particulière lorsque vous créez un exercice, vous pouvez jeter un œil à ces documentations pour voir si elle n'a pas déjà été créée.
 
-Différents tutoriels sont accessibles via le panneau de droite, n'hésitez pas à regarder !
+Différents tutoriels sont accessibles via le panneau de droite, n'hésitez pas à les consulter.
 
 # Guide de première installation
 Le but de ce guide n'est pas de vous guider pas à pas mais de vous faire éviter tous les écueils. Il vous aiguillera à chaque "intersection" mais supposera que vous serez capables de vous en sortir à chaque "ligne droite" comme par exemple que vous serez capables de cliquer sur "suivant" lors des installations (même si c'est écrit en anglais !).
 
 Par contre, il est important que vous suiviez chacune de ces étapes, car si vous en oubliez une, vous serez certainement bloqué par une erreur par la suite.
 
-Le corollaire étant, si vous êtes bloqués par une erreur, passez en revue les points précédents pour vérifier si vous avez bien tout fait.
+Le corollaire étant, si vous êtes bloqué par une erreur, passez en revue les points précédents pour vérifier si vous avez bien tout fait.
+
 ## Installation des logiciels
 - Commencer par se créer un compte sur Github.com puis le communiquer à Rémi Angot pour obtenir des droits d'écriture (sauf sur la branche master qui est protégée pour tout le monde). Vous n'avez pas à attendre qu'il le fasse pour faire la suite, alors c'est parti !
 - Installer [Visual Studio Code](https://code.visualstudio.com/Download) (conseillé si vous voulez avoir moins de soucis lors de l'installation) ou [VSCodium](https://vscodium.com) (si vous êtes plus débrouillard et voulez une installation sans aucune trace de Microsoft), appelés **VSC** par la suite.
@@ -66,6 +67,6 @@ Le corollaire étant, si vous êtes bloqués par une erreur, passez en revue les
 Il se peut que l'installation stoppe à cause d'une erreur : "server certificate verification failed". Pour remédier à ce problème vous devez installer (ou réinstaller les certificats sur votre système Linux en tapant `sudo apt-get install --reinstall ca-certificates` dans le terminal. Puis relancez la commande `pnpm i`)
 - Enfin, vous pouvez vérifier que tout fonctionne en lançant `pnpm start` qui va ouvrir votre navigateur par défaut pour afficher (au bout de quelques dizaines de secondes) la dernière version de MathALÉA en développement !
 
-Si le site s'affiche bien, Félicitations ! vous êtes fin prêt(e) à participer à ce projet ! et vous pouvez cliquer sur [Architecture du code](https://github.com/mathalea/mathalea/wiki/Architecture-du-code) pour comprendre comment est structuré le code de MathALÉA ou directement sur [Créer un exercice](https://github.com/mathalea/mathalea/wiki/Programmer-un-exercice-MathALEA) si vous voulez apprendre à créer votre premier exercice sans plus attendre !
+Si le site s'affiche bien, félicitations, vous êtes fin prêt·e à participer à ce projet et vous pouvez cliquer sur [Architecture du code](https://github.com/mathalea/mathalea/wiki/Architecture-du-code) pour comprendre comment est structuré le code de MathALÉA ou directement sur [Programmer un exercice](https://github.com/mathalea/mathalea/wiki/Programmer-un-exercice-MathALEA) si vous voulez apprendre à créer votre premier exercice sans plus attendre.
 
-Sinon, c'est que cette documentation est encore à améliorer ! et vous êtes invité(e) à faire part de vos soucis sur Slack pour qu'on vous aide et qu'on améliore cette documentation :)
+Sinon, c'est que cette documentation est encore à améliorer et vous êtes invité·e à faire part de vos soucis sur Slack pour qu'on vous aide et qu'on améliore cette documentation ;-)
