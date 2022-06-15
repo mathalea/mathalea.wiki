@@ -23,20 +23,21 @@ Avoir un cadre précis qualité dans les PR (génération de la doc exhautive, m
 1. Passage de webpack à viteJS ou ESBuild
 2. Suppression de SemanticUI et de JQuery
 3. Une fonction displayExercice doit pouvoir créer trois HTMLElement, un avec l’exercice, un autre avec la correction et un 3e avec les paramètres possibles
-4. Un exercice sera dans un template HTML, quand il est rendu dans un div, on pourra déplacer cette div, la mettre en plein écran... sans recalculer le contenu
-5. Reprendre la fonction exerciceToContenu pour créer des HTMLElement et non du texte
-6. Utiliser VueJS pour faire un design reactif et avoir un design de type component/plugin pour une meilleure réutilisation des dits composants
-7. On change un paramètre, ça ne recalcule que le div de l’exercice concerné et pas tout le reste
-8. On change l’ordre des exercices, ça déplace les div sans tout recalculer
-9. La liste des exercices disponibles sera gérée par des templates et des modifications du DOM avec VueJS
-10. Fusionner le mode liste et le mode recherche. Le champ de recherche pourrait être toujours visible et lorsqu’on commence à saisir une recherche l’affichage des résultats remplace la liste.
-11. Scénarios de tests avec PlayWright
-12. Reprise du code du site statique en Go Hugo pour réorganiser le dépôt FTP et automatiser les mises en ligne
-13. Un exercice aura une url unique qui ne changera pas au changement de référentiel
-14. Le chronomètre pourra être paramétré exercice par exercice
-15. Écrire le moteur en TS et gérer les exercices JS comme TS.
-16. Découpler les librairies du moteur.
-17. Utiliser la POO et s'arranger pour avoir de l'autocomplétion.
-18. Gestion du css pour avoir un aperçu en page A4.
+4. Il faut aussi prévoir un displayQuestion pour afficher les questions les unes après les autres
+5. Un exercice sera dans un template HTML, quand il est rendu dans un div, on pourra déplacer cette div, la mettre en plein écran... sans recalculer le contenu
+6. Reprendre la fonction exerciceToContenu pour créer des HTMLElement et non du texte
+7. Utiliser VueJS pour faire un design reactif et avoir un design de type component/plugin pour une meilleure réutilisation des dits composants
+8. On change un paramètre, ça ne recalcule que le div de l’exercice concerné et pas tout le reste
+9. On change l’ordre des exercices, ça déplace les div sans tout recalculer
+10. La liste des exercices disponibles sera gérée par des templates et des modifications du DOM avec VueJS
+11. Fusionner le mode liste et le mode recherche. Le champ de recherche pourrait être toujours visible et lorsqu’on commence à saisir une recherche l’affichage des résultats remplace la liste.
+12. Scénarios de tests avec PlayWright
+13. Reprise du code du site statique en Go Hugo pour réorganiser le dépôt FTP et automatiser les mises en ligne
+14. Un exercice aura une url unique qui ne changera pas au changement de référentiel
+15. Le chronomètre pourra être paramétré exercice par exercice
+16. Écrire le moteur en TS et gérer les exercices JS comme TS.
+17. Découpler les librairies du moteur.
+18. Utiliser la POO et s'arranger pour avoir de l'autocomplétion.
+19. Gestion du css pour avoir un aperçu en page A4.
 
 
