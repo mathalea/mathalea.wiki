@@ -1,3 +1,12 @@
+### Objectifs
+
+Partir d'une feuille blanche, utiliser des outils modernes (plus de SemanticUI, plus de JQuery, plus de manipulation de string d'HTML) et refaire les fonctionnalités actuelles de façon plus modulaire et plus maintenable.
+
+Lorsque les fonctionnalités actuels seront de retour, on pourra ajouter de nouvelles fonctionnalités.
+
+La v3 sera aussi l'occasion de moderniser l'interface utilisateur.
+
+
 ### exercicesDisponibles.json
 
 - UUID
@@ -40,6 +49,8 @@ Ce json devra permettre de fabriquer le menu avec les liens vers les exercices f
     - objetParametres pour de futurs exercices pour avoir plus de souplesses que sup, sup2... ? À réfléchir pour le codage dans l'url
     - typeDAffichage : 'web'|'diaporama'|'latex'|'amc'...
 
+
 ### Idées pour l'UI
 
-- Les paramètres et la corrections pourraient s'afficher en popup ou à la demande dessous en accordéon ou en remplacement...
+- Utiliser [Quasar](https://quasar.dev) et [Pinia](https://pinia.vuejs.org) ?
+- Les paramètres et la correction pourraient s'afficher en popup ou à la demande dessous en accordéon ou en remplacement...
