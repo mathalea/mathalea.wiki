@@ -1,3 +1,6 @@
+[Réflexions du groupe de travail (été 2022)](https://github.com/mathalea/mathalea/wiki/V3---Groupe-de-travail)
+
+
 **Propositions qui devront surement être réorganisées:**
 Il y a des numéros pour pouvoir référencer facilement chaque point.
 # Fonctionnalités :
