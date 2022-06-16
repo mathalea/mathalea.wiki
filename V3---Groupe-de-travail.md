@@ -19,6 +19,7 @@ La v3 sera aussi l'occasion de moderniser l'interface utilisateur.
 - updateExercice(exerciceEtParams) modifie la div de l'exercice avec ses nouveaux paramètres
 - updateUrl(exercicesChoisisEtParams)
 - buildJsonExercices()
+- buildReferentiel()
 - displayMenu(sectionActive) => HTMLDivElement
 - updateMenu(sectionActive) injecte dans le DOM les éléments nécessaires à la section, réalise une animation et affiche le menu
 - updateOrdreDesExercices() met à jour l'ordre de exercicesChoisisEtParams et met à jour l'affichage
@@ -38,12 +39,25 @@ La v3 sera aussi l'occasion de moderniser l'interface utilisateur.
 
 - UUID
 - titre
-- url
-- niveau
-- referentiel2022 : 3G20
 - tags: [amcReady, interactifReady, Pythagore...]
 - date de publication
 - date de modification importante
+
+### UUIDtoUrl
+
+- UUID
+- url
+
+### referentiel.json
+
+- referentiel2022 : {
+ 3e : 
+ { 3G2 : 
+   {
+    3G20
+    UUID
+ }
+}
 
 
 Ce json devra permettre de fabriquer le menu avec les liens vers les exercices filtrés (par niveau et chapitre, par mot-clé...)
