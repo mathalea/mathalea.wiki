@@ -24,6 +24,23 @@ La v3 sera aussi l'occasion de moderniser l'interface utilisateur.
 - updateMenu(sectionActive) injecte dans le DOM les éléments nécessaires à la section, réalise une animation et affiche le menu
 - updateOrdreDesExercices() met à jour l'ordre de exercicesChoisisEtParams et met à jour l'affichage
 
+### Séparation du travail
+
+- Chantier display 
+   - Afficher les div des exercices
+   - Voir les adaptations à apporter aux exercices particuliers (animations Instrumenpoche, mathalea2d, ceux qui attendent l'event exercicesAffiches...)
+   - Tester l'interactivité
+
+- Chantier json et menus
+   - Faire un buildJsons() en nodeJS
+   - Générer le HTML de ces menus
+
+- Chantier interface graphique
+   - Si framework il y a, il devra avoir une place très limitée pour pouvoir en changer facilement
+
+Dans un 2e temps, il faudra réfléchir aux fonctionnalités avancées et aux différentes sorties
+
+
 ### Tests
 
 [Liste de tests créée par Cédric](https://docs.google.com/document/d/1AhNk6AbYhqVXAKAdSOog0OONtTbJMvJ4FS1guPOuGoQ/edit?usp=sharing)
