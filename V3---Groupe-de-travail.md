@@ -35,32 +35,52 @@ La v3 sera aussi l'occasion de moderniser l'interface utilisateur.
     - objetParametres pour de futurs exercices pour avoir plus de souplesses que sup, sup2... ? À réfléchir pour le codage dans l'url
     - typeDAffichage : 'web'|'diaporama'|'latex'|'amc'...
 
-### exercicesDisponibles.json
 
-- UUID
-- titre
-- tags: [amcReady, interactifReady, Pythagore...]
-- date de publication
-- date de modification importante
+### referentiel2022.json
 
-### UUIDtoUrl
-
-- UUID
-- url
-
-### referentiel.json
-
-- referentiel2022 : {
+{
  3e : 
  { 3G2 : 
    {
-    3G20
+    3G20,
     UUID
+   },
+  {
+    3G21,
+    UUID
+   },
  }
 }
 
+Les différents référentiel devront permettre de construire l'arbre fermé avec les niveaux et chapitres. Au clic sur un niveau ou un chapitre, on récupère les identifiants des items et les UUID.
 
-Ce json devra permettre de fabriquer le menu avec les liens vers les exercices filtrés (par niveau et chapitre, par mot-clé...)
+### exercicesDisponibles.json
+
+{
+  UUID : {
+            titre: "...",
+            tags: [amcReady, interactifReady, Pythagore...],
+            datePublication: "...",
+            dateModif: "..."
+         }
+  UUID : ...
+}
+
+On connait la liste des UUID à afficher, on filtre et on récupère les informations utiles à la construction du menu.
+
+Remarque : les référentiels ne sont pas obligatoires, on peut imaginer un affichage par mots-clés ou par mot contenu dans le titre.
+Il sera aussi possible d'ouvrir un référentiel et de le combiner avec un filtre suivant la recherche de l'utilisateur.
+
+### UUIDtoUrl
+
+{
+  UUID : {url : "exercices/3e/3G20.ts" }
+}
+
+Au clic, on récupère l'URL du constructeur de l'exercice avant d'en créer une instance
+
+
+
 
 ### Rétrocompatibilité
 
