@@ -49,7 +49,8 @@ Dans un 2e temps, il faudra réfléchir aux fonctionnalités avancées et aux di
 
 - Exercices classiques (6C10-1)
 - Exercice avec MathALEA2D (6G10)
-- Exercice avec IEP (5G40)
+- Exercice avec IEP après clic sur bouton (5G40)
+- Exercice avec IEP (3G11)
 - Exercice avec Scratch (6Algo10)
 - Exercice de DNB / CRPE...
 
