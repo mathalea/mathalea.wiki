@@ -26,6 +26,12 @@ La v3 sera aussi l'occasion de moderniser l'interface utilisateur.
 - displayMenu(sectionActive) => HTMLDivElement
 - updateMenu(sectionActive) injecte dans le DOM les éléments nécessaires à la section, réalise une animation et affiche le menu
 - updateOrdreDesExercices() met à jour l'ordre de exercicesChoisisEtParams et met à jour l'affichage
+- Gérer les chargements de modules : 
+   - MathLive
+   - IEP
+   - xCas
+   - MG32
+   - Scratch
 
 ### Séparation du travail
 
