@@ -18,6 +18,7 @@ La v3 sera aussi l'occasion de moderniser l'interface utilisateur.
 - displayIntroEtConsigne(exerciceEtParams) => HTMLDivElement
 - lister et gérer les exercices qui ont un affichage particulier et ceux qui attendent un event exercicesAffiches
 - displayParamsExercice(exerciceEtParams) => HTMLDivElement
+- Gérer l'ordre d'affichage des exercices (à l'heure actuelle la vitesse de chargement peut modifier l'ordre)
 - updateExercice(exerciceEtParams) modifie la div de l'exercice avec ses nouveaux paramètres
 - updateUrl(exercicesChoisisEtParams)
 - buildJsonExercices()
