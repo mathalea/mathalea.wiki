@@ -9,11 +9,13 @@ La v3 sera aussi l'occasion de moderniser l'interface utilisateur.
 
 ### ToDo
 
-- Nouveau dépôt qui reprend exercices et modules de l'actuel
-- Configuration viteJs + TypeScript
-- displayExercice(exerciceEtParams) => HTMLDivElement
+- ~Nouveau dépôt qui reprend exercices et modules de l'actuel~
+- ~Configuration viteJs + TypeScript~
+- ~displayExercice(Promise<Exercice>, HTMLDivElement) => Promise<HTMLDivElement>~
+- ~displayQuestion(Promise<Exercice>, numQuestion, HTMLDivElement) => Promise<HTMLDivElement>~
+- ~displayCorrection(Promise<Exercice>, HTMLDivElement) => Promise<HTMLDivElement>~
+- ~displayCorrectionQuestion(Promise<Exercice>, HTMLDivElement) => Promise<HTMLDivElement>~
 - displayIntroEtConsigne(exerciceEtParams) => HTMLDivElement
-- displayQuestion(exerciceEtParams, numQuestion) => HTMLDivElement
 - lister et gérer les exercices qui ont un affichage particulier et ceux qui attendent un event exercicesAffiches
 - displayParamsExercice(exerciceEtParams) => HTMLDivElement
 - updateExercice(exerciceEtParams) modifie la div de l'exercice avec ses nouveaux paramètres
@@ -44,6 +46,13 @@ Dans un 2e temps, il faudra réfléchir aux fonctionnalités avancées et aux di
 ### Tests
 
 [Liste de tests créée par Cédric](https://docs.google.com/document/d/1AhNk6AbYhqVXAKAdSOog0OONtTbJMvJ4FS1guPOuGoQ/edit?usp=sharing)
+
+- Exercices classiques (6C10-1)
+- Exercice avec MathALEA2D (6G10)
+- Exercice avec IEP (5G40)
+- Exercice avec Scratch (6Algo10)
+- Exercice de DNB / CRPE...
+
 
 ### Fonctionnement du moteur
 
