@@ -129,8 +129,30 @@ Au clic, on récupère l'URL du constructeur de l'exercice avant d'en créer une
 - Cohabitation des deux moteurs ?
 - Anciennes url qui pointent vers les nouvelles UUID ?
 
+### Gestion des url
+
+mathalea.html?id=45erere,s=1,s2=false,n=10&id=bvcbv&n=10&s=2&serie=fdsfd&v=...&z=...
+mathalea.html?ex=3G20 => mathalea.html?id=45erere
+
+settingsToUrl() : contraindre la mise à jour avec un temps minimum (1s ?) 
+
+Utiliser l'objet natif URL
+
+Raccourcir les url ? Nous ou un serveur externe
+
+URL <=> listeOrdonneeExercicesEtParametres [{UUID, paramètres, ordre: 1}, {UUID2, paramètres, ordre: 2}, ...]
+
+liste à garder dans un store ?
+
+### UUID
+
+Comment les créer ? Comment s'assurer de ne pas créer de doublons
+
 
 ### Idées pour l'UI
 
 - Utiliser [Quasar](https://quasar.dev) et [Pinia](https://pinia.vuejs.org) ?
 - Les paramètres et la correction pourraient s'afficher en popup ou à la demande dessous en accordéon ou en remplacement...
+- L'aléatoire reste fixé à l'exercice, à la div
+- Le temps peut être paramètre exercice par exercice
+- Choix des différentes corrections
