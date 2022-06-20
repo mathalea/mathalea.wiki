@@ -72,6 +72,7 @@ Dans un 2e temps, il faudra réfléchir aux fonctionnalités avancées et aux di
 
 ### referentiel2022.json
 
+```
 {
  3e : 
  { 3G2 : 
@@ -85,20 +86,27 @@ Dans un 2e temps, il faudra réfléchir aux fonctionnalités avancées et aux di
    },
  }
 }
+```
 
 Les différents référentiel devront permettre de construire l'arbre fermé avec les niveaux et chapitres. Au clic sur un niveau ou un chapitre, on récupère les identifiants des items et les UUID.
 
-### exercicesDisponibles.json
+### exercicesDisponiblesReferentiel2022.json
 
+```
 {
-  UUID : {
-            titre: "...",
-            tags: [amcReady, interactifReady, Pythagore...],
-            datePublication: "...",
-            dateModif: "..."
-         }
-  UUID : ...
+  3e : {
+    3G2 : {
+            UUID : {
+              titre: "...",
+              tags: [amcReady, interactifReady...],
+              themes: [Pythagore, ...]
+              datePublication: "...",
+              dateModif: "..."
+           },
+           UUID : ...
 }
+```
+Faire l'équivalent avec exercicesDisponibles6.json (sans CAN), exercicesDisponiblesCan6.json...
 
 On connait la liste des UUID à afficher, on filtre et on récupère les informations utiles à la construction du menu.
 
