@@ -1,4 +1,18 @@
-[Réflexions du groupe de travail (été 2022)](https://github.com/mathalea/mathalea/wiki/V3---Groupe-de-travail)
+# [Réflexions du groupe de travail (été 2022)](https://github.com/mathalea/mathalea/wiki/V3---Groupe-de-travail)
+
+
+# CAN
+
+- Quand on choisit plusieurs questions, il faudrait qu'on ait la possibilité de changer une question par une question et de choisir pour le diaporama un temps par question (icônes à ajouter pour chaque question : temps et "nouvelles données")
+- un menu qui permettrait de réellement créer des can en choisissant les questions que l'on souhaitent. Pour le moment, on choisit les exercices mais ceux-ci ne sont pas intégrer sous forme de questions. Du coup on a une liste d'exercices mais pas une liste de questions qui ferait un sujet can.
+- le problème des points quand il y a 2 champs à compléter pour l'interactif. Il faudrait compter 1p pour la question dans ce cas pour avoir un total de points cohérents par rapport au nombre de questions.
+- Régler le problème de l'affichage interactif et une question à la fois qui comportent des bugs (par exemple les questions 6 et 7 de la can 2018 6ième.
+- Améliorer l'affichage du diaporama pour les figures géométriques ou tableaux de variations (pratiquement inutilisable à l'heure actuelle)
+- une sortie pdf plus sympa avec un petit logo made coopmaths
+- Can aléatoire "organisée" par exemple sur 10, 20 ou 30 questions, on choisit 5 questions niveau 6 dans le thème calculs, 5 niveau 5 dans le thème géométrie...
+- Créer sa can de a à z avec les questions que l'on veut.
+
+# AMC
 
 
 **Propositions qui devront surement être réorganisées:**
