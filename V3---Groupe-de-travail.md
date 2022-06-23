@@ -116,7 +116,7 @@ Il sera aussi possible d'ouvrir un référentiel et de le combiner avec un filtr
 ### UUIDtoUrl
 
 {
-  "UUID" : "exercices/3e/3G20.ts" }
+  "UUID" : "exercices/3e/3G20.ts"
 }
 
 Au clic, on récupère l'URL du constructeur de l'exercice avant d'en créer une instance
