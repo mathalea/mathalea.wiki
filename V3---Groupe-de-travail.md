@@ -77,13 +77,14 @@ Dans un 2e temps, il faudra réfléchir aux fonctionnalités avancées et aux di
  3e : 
  { 3G2 : 
    {
-    3G20,
-    UUID
+    3G20 : UUID,
+    3G21 : UUID,
    },
-  {
-    3G21,
-    UUID
-   },
+   3G3 : 
+   {
+    3G30 : UUID,
+    3G31 : UUID,
+   }
  }
 }
 ```
