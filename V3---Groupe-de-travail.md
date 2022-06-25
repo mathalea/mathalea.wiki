@@ -147,7 +147,17 @@ liste à garder dans un store ?
 
 ### UUID
 
-Comment les créer ? Comment s'assurer de ne pas créer de doublons
+Comment les créer ? Comment s'assurer de ne pas créer de doublons 
+Processus retenu par Jean-claude
+-> La fonction builJsonDictionnaireExercices() de exercicesToJson.js parcours l'ensemble des exercices.
+-> Le dictionnaire est chargé si il est présent, sinon il est créé.
+-> La liste des uuids déjà utilisées (si il y en a) est créée afin d'éviter de réutiliser ces uuids.
+-> Les uuids sont créées en même temps que les exercices sont ajoutés au dictionnaire exercicesDisponiblesReferentiel2022.json
+-> On vérifie bien entendu que la nouvelle uuids n'est pas dans la liste de celles qui sont déjà utilisées. 
+-> à ce moment là, on renseigne deux propriétés exportées dans le fichier de l'exercice : uuid et ref.
+-> La présence de ces propriétés signifie que l'exercice est déjà dans le dictionnaire (qui contient aussi l'uuid de chaque entrée) donc il est ignoré.
+Note: La classification des exercices dans le dictionnaire (niveau, chapitre) est basée sur le nom du fichier. Il convient donc de respecter les préfixes communs à tous les exercices d'un même niveau. Les exercices dont le nom commence par beta ou P0 sont ignorés par le processus.
+Note: Aucune uuid ne doit être renseignée manuellement.
 
 
 ### Idées pour l'UI
