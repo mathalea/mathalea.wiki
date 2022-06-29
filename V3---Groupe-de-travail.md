@@ -1,6 +1,6 @@
 ### GogoleDoc des fonctionnalités actuelles
 
-<a href="https://docs.google.com/spreadsheets/d/1fuXCzNlRXuPfhpwlvgWHpp-orGwRHmh57BzXiep00s8/edit#gid=0" target="_blank">Kick My Ass ! U+1F440</a>
+<a href="https://docs.google.com/spreadsheets/d/1fuXCzNlRXuPfhpwlvgWHpp-orGwRHmh57BzXiep00s8/edit#gid=0" target="_blank">Kick My Ass ! 👀</a>
 
 ### Objectifs
 
