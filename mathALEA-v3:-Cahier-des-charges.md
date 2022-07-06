@@ -11,6 +11,7 @@
 - une sortie pdf plus sympa avec un petit logo made coopmaths
 - Can aléatoire "organisée" par exemple sur 10, 20 ou 30 questions, on choisit 5 questions niveau 6 dans le thème calculs, 5 niveau 5 dans le thème géométrie...
 - Créer sa can de a à z avec les questions que l'on veut.
+- Prévoir un tuto vidéo pour expliquer les différentes fonctionnalités
 
 # AMC
 
