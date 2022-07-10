@@ -1,6 +1,5 @@
-### GogoleDoc des fonctionnalités actuelles
-
-<a href="https://docs.google.com/spreadsheets/d/1fuXCzNlRXuPfhpwlvgWHpp-orGwRHmh57BzXiep00s8/edit#gid=0" target="_blank">Kick My Ass ! 👀</a>
+### État des lieux
+<a href="https://docs.google.com/spreadsheets/d/1fuXCzNlRXuPfhpwlvgWHpp-orGwRHmh57BzXiep00s8/edit#gid=0" target="_blank">Liste des fonctionnalités</a>
 
 ### Objectifs
 
