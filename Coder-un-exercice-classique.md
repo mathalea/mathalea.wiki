@@ -13,6 +13,7 @@ Si vous ne voulez pas d'un truc trop lourd et voulez apporter votre contribution
   - [4. 5. Exemple d'un exercice avec plusieurs types de questions visible sur http://coopmaths.fr/ex6C30](#4-5-exemple-dun-exercice-avec-plusieurs-types-de-questions-visible-sur-httpcoopmathsfrex6c30)
 - [5. Exercice LaTeX ou exercice HTML ?](#5-exercice-latex-ou-exercice-html-)
 - [6. Variante des exercices](#6-variante-des-exercices)
+    - [6. 1. Exercice différent selon l'année scolaire](#61-exercice-diff%C3%A9rent-selon-lann%C3%A9e-scolaire)
 - [7. Liste exhaustive des attributs des exercices](#7-liste-exhaustive-des-attributs-des-exercices)
     - [7. 1. Autour de l'exercice](#7-1-autour-de-lexercice)
     - [7. 2. Construction de l'exercice](#7-2-construction-de-lexercice)
@@ -284,6 +285,14 @@ export default class ProblemesEnEquation4e extends ProblemesEnEquation {
 }
 
 ```
+
+#### 6.1 Exercice différent selon l'année scolaire
+On peut adapter l'exercice selon qu'il soit affiché en 6e, 5e, 4e, 3e etc.
+Pour cela : 
+1. Faire une variante de l'exercice comme présentée ci-dessus
+2. Dans le constructeur, après le `super()`, ajouter `this.niveau = 5` si on est en 5e, `this.niveau = 4` si on est en 4e etc.
+3. Dans le code de l'exercice original, ajouter un `switch (this.niveau) {}` ou un `if (this.niveau === 5) {}` et y insérer les modifications.
+
 ## 7. Liste exhaustive des attributs des exercices
 #### 7. 1. Autour de l'exercice
 ``` javascript
