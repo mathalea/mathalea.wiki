@@ -77,6 +77,14 @@ Dans un 2e temps, il faudra réfléchir aux fonctionnalités avancées et aux di
 
 ```
 {
+ can : {
+    6e : {
+        can6C : {
+          can6C01 : UUID,
+          can6C02 : UUID,
+        }
+    }
+  },
  3e : 
  { 3G2 : 
    {
@@ -110,6 +118,34 @@ Les différents référentiel devront permettre de construire l'arbre fermé ave
            UUID : ...
 }
 ```
+
+Proposition pour exercicesAleatoiresDisponibles (Rémi 23/07) : 
+
+```
+{
+  {
+    "uuid": "gfdg345",
+    "url": "6e/6C10.js",
+    titre: "Utiliser les tables de multiplications",
+    tags: ["amcReady", "interactifReady"...],
+    themes: ["Pythagore", ...],
+    datePublication: "...",
+    dateModif: null
+  },
+{
+    "uuid":"azertp",
+    "url": 'can/6e/can6N20.js',
+    titre: "Écriture décimale",
+    tags: [amcReady, interactifReady...],
+    themes: ["Numération", ...],
+    datePublication: "...",
+    dateModif: "..."
+  },
+}
+
+```
+
+
 Faire l'équivalent avec exercicesDisponibles6.json (sans CAN), exercicesDisponiblesCan6.json...
 
 On connait la liste des UUID à afficher, on filtre et on récupère les informations utiles à la construction du menu.
