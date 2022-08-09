@@ -121,11 +121,12 @@ console.log(f.representationIrred(x, y, rayon, depart = 0, type = 'gateau', coul
  //   c'est la même chose que f.representation() mais le numérateur et le dénominateur sont simplifiés avant de graduer.
 ```
 ## Usages
-On veut utiliser la classe fraction pour travailler avec une écriture fractionnaire : $\frac{4.2}{5.3}$
+On veut utiliser la classe FractionX pour travailler avec une écriture fractionnaire : $\frac{4.2}{5.3}$
+Ce n'est pas possible ! FractionX ne travaille qu'avec des entiers !
 ```Javascript
-let f = fraction(42,53).reduire(0.1) // f.n = 42, f.d = 53, f.num = 4.2 et f.den = 5.3
+new FractionX(4.2,5.3) donnera la fraction 42/53.
 ```
-Ne pas utiliser directement fraction(4.2, 5.3). En effet, le constructeur tolère très mal les numérateurs et dénominateurs décimaux. Il essayera de trouver un rationnel le plus proche de 4.2/5.3 et pour une raison obscure, on aura de meilleurs résultats avec fraction(4.2/5.3)
+Pour un tel usage, il faut utiliser la fonction outil texFraction(4.2, 5.3) entre $.
 
 
 
