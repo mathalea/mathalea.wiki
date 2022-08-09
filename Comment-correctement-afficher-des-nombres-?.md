@@ -6,7 +6,9 @@ stringNombre(nb, precision) // en texte brut (en dehors des $ $)
 ```
 - **nb** correspond au nombre qu'on veut afficher
 - **precision** correspond au nombre de décimales maximum qu'on veut afficher (le nombre sera arrondi si besoin)
-- **Remarque importante :** Si le nombre de chiffres significatifs est supérieur à 15, cela déclenche une erreur. Gardez cela en tête lorsque vous décidez des valeurs que peuvent prendre vos variables (le nombre de décimales est fixé par le paramètre **precision** mais le nombre de chiffres de la partie entière est de votre ressort)
+- **Remarques importantes :**
+  - Le paramètre `precision` est 'techniquement' facultatif pour assurer une rétrocompatibilité à moindre coût mais il doit toujours être précisé. Sinon, on prend le risque de se retrouver avec de nombreuses décimales "émergentes".
+  - Si le nombre de chiffres significatifs est supérieur à 15, cela déclenche une erreur. Gardez cela en tête lorsque vous décidez des valeurs que peuvent prendre vos variables (le nombre de décimales est fixé par le paramètre **precision** mais le nombre de chiffres de la partie entière est de votre ressort)
 
 ## Exemples
 ``` js
