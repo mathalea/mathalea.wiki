@@ -37,7 +37,7 @@ console.log(f.numIrred) // -1 c'est f.num simplifié au maximum avec son signe
 console.log(f.denIrred) // 2 c'est f.den simplifié au maximum avec son signe
 console.log(f.s) // -1 (hérité de Fraction)
 console.log(f.signe) // -1 (redondant pour cause d'utilisation dans des exercices.)
-console.logf.n) // 1 (hérité de Fraction) numérateur réduit positif (mathjs simplifie automatiquement les fractions et en extrait le signe)
+console.log(f.n) // 1 (hérité de Fraction) numérateur réduit positif (mathjs simplifie automatiquement les fractions et en extrait le signe)
 console.log(f.d) // 2 (hérité de Fraction) dénominateur réduit positif
 
 console.log(f.pourcentage) // -50 valeur de la fraction en % arrondi à 6 chiifres
