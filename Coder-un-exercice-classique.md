@@ -52,6 +52,9 @@ lancez `pnpm i` ou bien `pnpm update` pour mettre à jour certains modules, puis
 10. Une fois l'exercice terminé, faire un **Pull Request** via [github](https://github.com/mathalea/mathalea/branches) ou son interface graphique préférée (GitKraken [Partie 1](https://user-images.githubusercontent.com/85620848/155871212-f16a871e-ec53-44d9-beda-da7d37787a0b.png)
  [Partie 2](https://user-images.githubusercontent.com/85620848/155871217-e5e5f15b-fbe2-49f5-b048-7ba98e1e37c1.png).
 
+**Conseil :$$
+Pour avoir des énoncés homogènes sur le site, n'hésitez pas à jeter un oeil à la page [Homogénéité des énoncés](https://github.com/mathalea/mathalea/wiki/Homog%C3%A9n%C3%A9it%C3%A9-des-%C3%A9nonces) !
+
 **Remarque :**
 Une fois tout ceci terminé, vous avez peut-être remarqué qu'il reste quelques fichiers modifiés que nous n'avons pas utilisés. Lorsque vous essairez de changer de branche, VSC vous demandera ce que vous voulez en faire.
 
