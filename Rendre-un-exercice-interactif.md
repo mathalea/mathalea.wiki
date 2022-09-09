@@ -146,6 +146,7 @@ Par défaut, `resultat` est une valeur numérique (donc sans formatage avec `tex
 
 Le clavier virtuel utilisé par défaut est le clavier collège qui contient toutes les fonctionnalités utiles au collège pour répondre aux questions liées à l'interactif.
 Toutefois, il existe d'autres claviers : 
+* clavier college6eme, pour un usage simplifié pour les 6èmes avec la possibilité de mettre des espaces (dans l'usage des grands nombres),
 * clavier lycee, pour des fonctionnalités supplémentaires et propres au lycée,
 * clavier grectrigo, pour des fonctionnalités propres à la trigonométrie (les fonctions trigonométriques et les lettres grecques),
 * clavier unite, pour obliger l'utilisateur à choisir obligatoirement une unité, en complément de sa réponse numérique.
