@@ -18,3 +18,12 @@ Remarques : `\num`, `\ang` et `\SI` ne sont pas reconnus par KaTeX. Si on veut l
 
 ## Les espaces
 
+Afin de respecter une règle typographique de base, penser à insérer des espaces insécables avant les deux points, les points virgules, les points d'exclamation et d'interrogation.
+
+```latex
+Des exemples d'espaces insécables bien gérés~:
+\begin{itemize}
+  \item une liste de deux lignes~;
+  \item dont voici la deuxième~!
+\end{itemize}
+Ne se sent-on pas mieux comme cela~?
