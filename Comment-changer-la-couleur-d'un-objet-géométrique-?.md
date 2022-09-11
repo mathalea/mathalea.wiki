@@ -11,10 +11,10 @@ AB.color = colorLatexOrHTML('red')
 ```
 Par contre, si je fais `AB.color = 'red'` alors boum ! j'ai tout faux !
 
-__Remarque :__
+**Remarques :**
 
-Je peux aussi utiliser un codage RGB HTML pour obtenir la couleur que je veux.
-
+- Bien sûr, on peut utiliser d'autres couleurs que `'red'`, en fait on peut utiliser tout plein de noms ! La liste complète est disponible sur [w3schools](https://www.w3schools.com/cssref/css_colors.asp)
+- On peut aussi utiliser un codage RGB HTML pour obtenir une couleur précise.
 Par exemple, pour créer une droite de couleur "orange MathALÉA" : 
 ``` js
 const AB = droite(A, B, '(AB)', '#F15929')
