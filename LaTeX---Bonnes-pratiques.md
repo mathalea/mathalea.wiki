@@ -27,6 +27,7 @@ Des exemples d'espaces insécables bien gérés~:
   \item dont voici la deuxième~!
 \end{itemize}
 Ne se sent-on pas mieux comme cela~?
+```
 
 ## Mélange texte et mathématiques
 
