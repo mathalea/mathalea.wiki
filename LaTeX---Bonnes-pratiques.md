@@ -27,3 +27,7 @@ Des exemples d'espaces insécables bien gérés~:
   \item dont voici la deuxième~!
 \end{itemize}
 Ne se sent-on pas mieux comme cela~?
+
+## Mélange texte et mathématiques
+
+Ce qui est mathématique, doit rester mathématique. Pour que les espaces soient corrects avec les opérateurs et les phrases du style "Aire=...", il faudrait écrire `$\text{Aire}=$`.
