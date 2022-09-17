@@ -1,4 +1,4 @@
-# Liste des exercices manquants par rapport au [référentiel](https://coopmaths.fr/referentiel)
+### Liste des exercices manquants par rapport au [référentiel](https://coopmaths.fr/referentiel)
 
 * 4C10 : effectuer des produits et des quotients de nombres relatifs
 * 4C22: Une option pour avoir des divisions : effectuer des multiplications et des divisions de fractions
