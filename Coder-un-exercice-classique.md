@@ -269,7 +269,7 @@ Afin de pouvoir appeler un exercice avec une modification (de son niveau de diff
 
 (si l'exercice n'est pas interactif ou compatible AMC, il faudra retirer certains exports de la 3ème ligne)
 ```js
-import ProblemesEnEquation from '../3e/3L13-3.js'
+import ProblemesEnEquation from '../3e/3L13-3.js' // Attention à ne pas mettre d'accolades autour de ProblemesEnEquation !
 export const titre = 'Mettre un problème en équation et le résoudre'
 export { interactifReady, interactifType, amcReady, amcType } from '../3e/3L13-3.js'
 
