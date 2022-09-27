@@ -96,8 +96,8 @@ this.autoCorrection = [
         statut: 3, //OBLIGATOIRE (ici c'est le nombre de lignes du cadre pour la réponse de l'élève sur AMC)
         feedback: '',
         enonce: 'Texte écrit au dessus ou avant les cases à cocher', // EE : ce champ est facultatif et fonctionnel qu'en mode hybride (en mode normal, il n'y a pas d'intérêt)
-        sanscadre : false // EE : ce champ est facultatif et permet (si true) de cacher le cadre et les lignes acceptant la réponse de l'élève  
-        pointilles : false // EE : ce champ est facultatif et permet (si true) d'enlever les pointillés sur chaque ligne.  
+        sanscadre : false, // EE : ce champ est facultatif et permet (si true) de cacher le cadre et les lignes acceptant la réponse de l'élève  
+        pointilles : true // EE : ce champ est facultatif et permet (si false) d'enlever les pointillés sur chaque ligne.  
       }
     ]
   }
