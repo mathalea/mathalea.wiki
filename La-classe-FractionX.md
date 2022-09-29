@@ -99,7 +99,13 @@ console.log(f.sommeFractions(f2,f3,f4)) // nouvel objet FractionX = f + f2 + f3 
 
 console.log(f.produitFraction(f2)) // nouvel objet FractionX = f * f2 (note : le résultat est une fraction irréductible car la somme est simplifiée)
 
+console.log(f.texProduitFraction(f2, simplifier) // produit une chaine de caractère latex qui effectue le produit des fractions f et f2 avec simplification si simplifier = false (méthode par division par le pgcd), true (méthode par factorisation en produit de facteurs premiers) et 'none' pas de simplification
+
 console.log(f.produitFractions(f2,f3,f4)) // nouvel objet FractionX = f * f2 * f3 * f4 (note : le résultat est une fraction irréductible car le produit est simplifiée)
+
+console.log(f.diviseFraction(f2)) // nouvel objet FractionX = f/f2
+
+console.log(f.texDiviseFraction(f2, simplifier, symbole) // // produit une chaine de caractère latex qui effectue le quotient des fractions f et f2 avec simplification si simplifier = false (méthode par division par le pgcd), true (méthode par factorisation en produit de facteurs premiers) et 'none' pas de simplification. La première opération est une fraction de fraction si symbole = '/' (valeur par défaut), sinon, c'est l'obèle qui est utilisée.
 
 console.log(f.fractionDecimale()) // nouvel objet FractionX égal à f dont le dénominateur est la plus petite puissance de 10 permettant l'écriture de la valeur décimale de f. retourne NaN si f n'est pas un nombre décimal.
 
