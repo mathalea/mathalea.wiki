@@ -29,6 +29,7 @@
   <li><a href="https://github.com/mathalea/mathalea/wiki/Comment-gérer-l'agencement-de-la-page-%3F">Comment gérer l'agencement de la page ?</a></li>
   <li><a href="https://github.com/mathalea/mathalea/wiki/Comment-effectuer-des-opérations-sur-des-expressions-littérales-avec-Mathjs-%3F">Comment effectuer des opérations sur des expressions littérales avec Mathjs ?</a></li>
   <li><a href="https://github.com/mathalea/mathalea/wiki/Comment-faire-un-tableau-de-signes-ou-de-variations-%3F">Comment faire un tableau de signes ou de variations ?</a></li>
+  <li><a href="https://github.com/mathalea/mathalea/wiki/Je-reviens-après-une-absence-plus-ou-moins-prolongée,-Que-faire">Comment s'y remettre après une longue absence ?</a></li>
 </ul>
 
 ## Pour aller plus loin...
