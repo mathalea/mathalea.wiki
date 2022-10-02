@@ -122,7 +122,7 @@ this.autoCorrection[i] = {
     reponse: {
       texte: 'le texte affiché au dessus du formulaire numerique dans AMC', // facultatif
       valeur: [nombre], // obligatoire (la réponse numérique à comparer à celle de l'élève), NE PAS METTRE DE STRING à virgule ! 4.9 et non pas 4,9. Cette valeur doit être passée dans un tableau d'où la nécessité des crochets.
-      aussicorrect: reponsebis, // EE : ce champ est facultatif et permet de proposer une seconde réponse correcte.
+      aussiCorrect: reponsebis, // EE : ce champ est facultatif et permet de proposer une seconde réponse correcte.
       alignement: 'flushleft', // EE : ce champ est facultatif et n'est fonctionnel que pour l'hybride. Il permet de choisir où les cases sont disposées sur la feuille. Par défaut, c'est comme le texte qui le précède. Pour mettre à gauche, au centre ou à droite, choisir parmi ('flushleft', 'center', 'flushright').
       param: {
         digits: 3, // obligatoire pour AMC (le nombre de chiffres pour AMC, si digits est mis à 0, alors il sera déterminé pour coller au nombre décimal demandé)
