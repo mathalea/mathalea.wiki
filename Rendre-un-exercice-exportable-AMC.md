@@ -141,6 +141,7 @@ this.autoCorrection[i] = {
         baseNbChiffres : 2, // facultatif. Si la réponse est une puissance, baseNbChiffres est le nombre de chiffres sur lequel on veut que AMC code la base. Si cette valeur est trop petite ou absente, elle sera automatiquement adaptée pour être la valeur la plus adéquate.
       }
     }
+}
 
 
 // La valeur de tolérance "approx" est forcément un entier avec la contrainte suivante :
