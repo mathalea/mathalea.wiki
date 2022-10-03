@@ -155,6 +155,7 @@ La description de l'usage de ces claviers virtuels et des options proposées est
 ```js 
  // syntaxe de ajouteChampTexteMathLive() : ajouteChampTexteMathLive(this, i, {...options})
 texte += ajouteChampTexteMathLive(this, i,'inline') // sans retour à la ligne 
+texte += ajouteChampTexteMathLive(this, i,'inline college6eme') // pour le clavier propre aux 6èmes et CM
 texte += ajouteChampTexteMathLive(this, i,'unites[Longueurs,Aires,Volumes,Masses]') // le champ de réponses oblige l'élève à remplir une valeur numérique ET une unité.
 // Le clavier par défaut change et des onglets sont rajoutés en fonction des paramètres choisis parmi Longueurs, Aires, Volumes et Masses.
 // Le premier paramètre dans unites[...] correspond à l'onglet par défaut.
