@@ -138,6 +138,7 @@ export default function Ajouter9 () { // On clôture cette première partie par 
 ``` javascript
     this.listeQuestions = []   // On commence par créer les emplacements qui vont contenir toutes les questions,
     this.listeCorrections = [] // et les corrections.
+    this.comment = '...' //  texte à destination des professeurs pour expliquer vos choix et comment sont construits les questions
 
     for (let i = 0, texte, texteCorr, a, cpt = 0; i < this.nbQuestions && cpt < 50;) {
       // on déclare les variables utilisées dans la boucle
