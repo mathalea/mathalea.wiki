@@ -16,7 +16,7 @@
   - par exemple, si on veut juste mettre le TEXTE en gras et le garder en noir on peut faire `miseEnEvidence(TEXTE, 'black')`
 
 ## Quelles couleurs ?
-COULEUR peut être un nom comme `'black'`, `'blue'`, `'brown'`, `'cyan'`, `'darkgray'`, `'gray'`, `'green'`, `'lightgray'`, `'lime'`, `'magenta'`, `'olive'`, `'pink'`, `'purple'`, `'red'`, `'teal'`, `'violet'`, `'white'` ou `'yellow'`
+COULEUR peut être n'importe quelle couleur HTML, et il y en a ! Vous les trouverez en suivant [ce lien](https://www.w3schools.com/colors/colors_names.asp)
 
 Ou alors un codage RGB HTML pour obtenir une couleur précise.
 Par exemple `'#F15929'` pour créer une droite de couleur "orange MathALÉA"
