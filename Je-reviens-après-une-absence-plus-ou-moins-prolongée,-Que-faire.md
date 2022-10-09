@@ -1,7 +1,7 @@
 # Première opération : récupérer tous les commits qu'on a loupé en notre absence
-Dans un terminal à la racine du dossier Mathalea : 
-
+Saisir dans le terminal 
 ```
+git checkout master
 git pull
 ```
 
@@ -15,11 +15,10 @@ pnpm i
 ```
 
 # Troisième opération : Créer une nouvelle branche et basculer dessus
+Jeter un oeil à la page [Coder un exercice classique](https://github.com/mathalea/mathalea/wiki/Coder-un-exercice-classique) peut être une bonne idée !
 
+Ou si vous voulez vous lancer directement dans la création d'un exercice :
 ```
-git branch maNouvelleBranche
-
-git checkout maNouvelleBranche
+git checkout -b maNouvelleBranche
 ```
-
-_Ces deux dernières opérations peuvent être faites via le « Contrôle de code source » de Visual Studio._
+et c'est parti !
