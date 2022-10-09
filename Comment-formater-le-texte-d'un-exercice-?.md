@@ -9,6 +9,8 @@
   - COULEUR peut être un nom de couleur en anglais ou un code hexadécimal
 
 ## LateX (entre des $)
+- `miseEnCouleur(TEXTE, COULEUR)` met le TEXTE en COULEUR
+  - COULEUR peut être un nom de couleur en anglais ou un code hexadécimal
 - `miseEnEvidence(TEXTE, COULEUR)` met le TEXTE en COULEUR et en gras
   - COULEUR peut être un nom de couleur en anglais ou un code hexadécimal
   - par exemple, si on veut juste mettre le TEXTE en gras et le garder en noir on peut faire `miseEnEvidence(TEXTE, 'black')`
