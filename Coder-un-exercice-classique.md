@@ -125,6 +125,16 @@ export const dateDeModifImportante = '24/10/2021' // Une date de modification im
 */
 export default function Ajouter9 () { // On clôture cette première partie par exporter la fonction par défaut qui contiendra le reste du code.
 ```
+
+**Remarque :**
+
+Si vous copiez un exercice existant, vous verrez qu'il contient un truc comme : 
+``` js
+export const uuid = 'b16c6'
+export const ref = 'CM005'
+```
+Il faut supprimer ces lignes, elles seront ajoutées par la suite par le moteur et il risque alors de bugger à ce moment là.
+
 ### 4. 2. Le paramétrage des valeurs par défaut
 ``` javascript
   Exercice.call(this) // La deuxième partie commence toujours par cette ligne pour récupérer toutes les propriétés de la classe Exercice.
