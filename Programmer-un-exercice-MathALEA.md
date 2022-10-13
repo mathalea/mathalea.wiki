@@ -36,6 +36,7 @@
 ## Pour aller plus loin...
 
 <ul>
+  <li><a href="https://github.com/mathalea/mathalea/wiki/Comment-modifier-la-documentation-JSDoc">Comment modifier la documentation JSDoc</a></li>
   <li><a href="https://github.com/mathalea/mathalea/wiki/Les-nombres-dans-MathALEA">Les nombres dans MathALEA</a></li>
   <li><a href="https://github.com/mathalea/mathalea/wiki/Mathsteps">Mathsteps</a></li>
   <li><a href="https://github.com/mathalea/mathalea/wiki/Outils-Mathjs">Outils Mathjs</a></li>
