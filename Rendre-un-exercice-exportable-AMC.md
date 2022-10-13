@@ -77,7 +77,7 @@ this.autoCorrection[i] = {
     } //.... autant de fois qu'il y a de propositions dans le qcm
   ],
   options: {
-    ordered: true // (si les réponses doivent rester dans l'ordre ci-dessus, false s'il faut les mélanger),
+    ordered: true, // (si les réponses doivent rester dans l'ordre ci-dessus, false s'il faut les mélanger),
     lastChoice: index // (en cas de mélange, l'index à partir duquel les propositions restent à leur place, souvent le dernier choix par défaut)
   }
 }
