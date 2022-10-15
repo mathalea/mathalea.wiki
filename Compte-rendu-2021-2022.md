@@ -27,7 +27,7 @@ Avec 3000 messages sur Slack et 290 commits lors du dernier mois, on peut dire q
 - MathémaTICE : article de Cédric Grolleau dans la revue de mars et des brèves.
 - Article à venir dans la lettre de [Gutenberg](https://www.gutenberg-asso.fr/-Lettre-GUTenberg-).
 - Participation au colloque des pédagogies coopératives organisée par l'ICEM34 et le CRAP-Cahiers Pédagogiques avec qui les liens sont forts.
-- Christophe Poulain (auteur du package ProfCollege et du site [Melusine](https://melusine.eu.org/lab/cp)) nous apporte son aide sur LaTeX et de nouvelles idées d'exercices.
+- Christophe Poulain (auteur du package ProfCollege et contributeur du site [Melusine](https://melusine.eu.org/lab/cp)) nous apporte son aide sur LaTeX et de nouvelles idées d'exercices.
 
 ### Documentation
 
