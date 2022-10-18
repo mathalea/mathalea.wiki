@@ -190,6 +190,8 @@ Le résultat affiché est un nombre entier car il n'y a pas assez de chiffres si
 
 # 4. La classe Decimal : une alternative aux erreurs de conversion des flottants
 
+Un guide plus pratique de la classe Decimal est accessible via ce lien : [Comment gérer les nombres décimaux ?](https://github.com/mathalea/mathalea/wiki/Comment-g%C3%A9rer-des-nombres-d%C3%A9cimaux-%3F)
+
 La librairie [decimal.js](https://github.com/MikeMcl/decimal.js/) fournit une classe `Decimal` avec ses propriétés et ses méthodes de classe, et surtout un format de stockage plus adapté que le binaire qui permet de travailler avec une précision paramétrable.
 ``` js
 Decimal.precision = 30 // Les instances de la classe Decimal stockeront une mantisse à 30 chiffres ! (on peut monter beaucoup plus haut, mais chaque calcul va solliciter fortement le processeur)
