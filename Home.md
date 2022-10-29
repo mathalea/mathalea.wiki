@@ -1,9 +1,10 @@
 La documentation de MathALÉA est séparée en deux parties :
 * vous êtes actuellement dans la partie qui comporte différents tutoriels écrits par la communauté et conçus pour vous aider à développer des exercices sur MathALÉA ;
 * il y en a une autre générée automatiquement à partir des commentaires du code (JSCode) qui détaille les différentes classes et fonctions existantes :        
-   * pour la documentation complète : [https://coopmaths.fr/documentation/tout/](https://coopmaths.fr/documentation/tout/),
    * pour la documentation ne concernant que le contenu mathalea2D : [https://coopmaths.fr/documentation/2d/](https://coopmaths.fr/documentation/2d/),
-   * pour la documentation ne concernant que mathaleaInstrumenpoche : [https://coopmaths.fr/documentation/instrumenpoche/](https://coopmaths.fr/documentation/instrumenpoche/).
+   * pour la documentation ne concernant que mathaleaInstrumenpoche : [https://coopmaths.fr/documentation/instrumenpoche/](https://coopmaths.fr/documentation/instrumenpoche/)
+   * pour la documentation des outils : [https://coopmaths.fr/documentation/outils/](https://coopmaths.fr/documentation/outils/),
+   * pour les autres fonctions : [https://coopmaths.fr/documentation/tout/](https://coopmaths.fr/documentation/tout/),
 
 Si vous avez besoin d'une fonction particulière lorsque vous créez un exercice, vous pouvez jeter un œil à ces documentations pour voir si elle n'a pas déjà été créée.
 
