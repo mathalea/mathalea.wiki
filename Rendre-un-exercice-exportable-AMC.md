@@ -106,7 +106,10 @@ this.autoCorrection = [
 
 L'exemple ci-dessus est pour un exercice ne produisant qu'une seule zone de réponse, quel que soit le nombre de questions. Pour une zone de réponse par question, il faut utiliser le type [`AMCHybride`](#AMCHybride). 
 
-
+|Exercice-témoin avec usage de `AMCOpen` spécifique|Façon utilisée|
+|-----|-----|
+|**4G12**|Figures géométriques à juste valider|
+|**6N30-2**|Placement de point à juste valider|
 
 ## <a id="AMCNum_AMCOpenNum" href="#AMCNum_AMCOpenNum"></a> [3.3. `AMCNum`, `AMCOpenNum`, `AMCOpenNum✖︎2` et `AMCOpenNum✖︎3`](#AMCNum_AMCOpenNum)
 
@@ -263,7 +266,7 @@ Pour le type `AMCHybride`, les possibilités étant si nombreuses qu'il ne faut 
 |**6N23-1**|quadruple usage de `AMCNum`|
 |**6C10**|usage simple de `AMCOpen` et usage simple de `AMCNum`|
 |**4G20-6**|usage de `AMCOpen` et double usage de `AMCNum`|
-|**4G12**|usage multiple de `AMCOpen`|
+|**6G32-1**|usage multiple de `AMCOpen`|
 |**6G22**|usage multiple de `QCMMult`|
 
 
