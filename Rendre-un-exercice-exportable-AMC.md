@@ -222,6 +222,7 @@ this.autoCorrection[i] = {
           texte: '',// Facultatif. la proposition de Qcm ou ce qui est affiché dans le corrigé pour cette question quand ce n'est pas un Qcm 
           statut: true,// true au false pour un QCM
           sanslignes: true, // facultatif. Permet d'enlever les lignes dans AMCOpen.
+          pointilles : true, // facultatif. Permet d'enlever les pointilles dans AMCOpen. 
           feedback: '',
           reponse: { // utilisé si type = 'AMCNum'
             texte: 'le texte affiché au dessus du formulaire numerique dans AMC', //facultatif
