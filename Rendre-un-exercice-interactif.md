@@ -792,14 +792,14 @@ Méthode JCL :
 * Saisir la réponse attendue dans le champ et valider la saisie.
 * Mettre le curseur sur `saisie` pour visualiser la saisie qu'il a récupéré comme sur cette [capture d'écran](https://user-images.githubusercontent.com/85620848/158129793-faf10f43-0f22-495b-967a-67c7146f0b47.png).
 
-Méthode 2E : On va rajouter deux console log pour comparer la saisie effectuée et la réponse attendue.
+Méthode 2E et GV : On va rajouter deux console log pour comparer la saisie effectuée et la réponse attendue.
 
-* Chercher (et trouver) le fichier `questionMathLive.js`. On va rajouter deux lignes de code dans la fonction `verifQuestionMathLive()`.
-* Ajouter la ligne de code suivante `console.log('saisie : ', saisie, ' reponse : ', reponse)` entre les lignes 50 et 51 comme montré [ici](https://user-images.githubusercontent.com/48183436/159039978-6fa15b73-cfe9-4e64-ac0a-f43bd9d43bdb.png).
-     * On suppose que le `formatInteractif` du `setReponse()` est `calcul` car c'est celui le plus utilisé. Si ce n'est pas le cas, adapter le numéro de la ligne précédente au format utilisé dans la fonction `verifQuestionMathLive()`.
-* Sur votre navigateur, lancer votre exercice, le mettre en mode interactif puis ouvrir l'inspecteur.
+* Chercher (et trouver) le fichier `questionMathLive.js`.
+* Dans la fonction `verifQuestionMathLive()`, chercher le `case` qui correspond au `formatInteractif` utilisé par l'exercice (`case 'calcul'`par défaut)
+* Ajouter la ligne de code suivante `console.log('saisie : ', saisie, ' reponse : ', reponse)` avant le `if` qui vérifie si `resultat = 'OK'` comme montré [ici](https://user-images.githubusercontent.com/85620848/204003428-8a8392f5-9848-4717-85d9-98b9cb1f65da.png).
+* Sur votre navigateur, lancer votre exercice, le mettre en mode interactif puis ouvrir la console.
 * Saisir votre réponse dans les champs et comparer dans la console la saisie effectuée et la réponse attendue. Adapter votre code en fonction de ce que vous observez.
-* Une fois terminé, dans le code de `questionMathLive.js`, ne pas oublier de supprimer la ligne de code rajoutée pour resoudre votre difficulté.
+* Une fois terminé, dans le code de `questionMathLive.js`, ne pas oublier de supprimer la ligne de code rajoutée pour résoudre votre difficulté.
 
 ## <a id="bug_du_D" href="#bug_du_D"></a> [4.2. Rien ne se passe quand je clique sur "Vérifier les réponses" / pas toutes les réponses sont vérifiées](#bug_du_D)
 
