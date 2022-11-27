@@ -9,7 +9,7 @@ import Decimal from 'decimal.js'
 ```
 ### 2. Créer un nombre décimal a qui vaut un nombre aléatoire (entier) entre 1 et 9 (par exemple)
 ``` js
-let a = new Decimal(randint(1, 9)) // la variable a contient un objet Decimal qui veut un nombre aléatoire (entier) entre 1 et 9
+let a = new Decimal(randint(1, 9)) // la variable a contient un objet Decimal qui vaut un nombre aléatoire (entier) entre 1 et 9
 // new Decimal permet de créer un nouvel (new) objet de type (de classe) Decimal (objet dans le sens programmation orientée objet c'est à dire un truc qui possède des propriétés et des fonctions)
 // Lorsqu'on crée un nouveau décimal (new Decimal), on peut lui affecter une valeur initiale entre parenthèses.
 // new Decimal(45) crée un objet Decimal qui vaut 45, new Decimal(8) crée un objet qui vaut 8 etc.
