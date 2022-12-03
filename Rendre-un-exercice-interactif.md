@@ -314,6 +314,8 @@ setReponse(this, i, [a, b], { formatInteractif: 'intervalleStrict' })
  
 ```
 
+- Pour ne pas accepter les multiplications dans la réponse, on peut utiliser `formatInteractif: 'formeDeveloppee'` comme dans 3L11 
+
 ## <a id="typeInteractivite_mathLive_CAN" href="#typeInteractivite_mathLive_CAN"></a> [2. 1. 5. Dans les exercices de la Course Aux Nombres](#typeInteractivite_mathLive_CAN)
 
 Exercice-témoin : **can6C15**
