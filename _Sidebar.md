@@ -8,4 +8,5 @@
   <li><a href="https://github.com/mathalea/mathalea/wiki/LaTeX---Bonnes-pratiques">LaTeX − Bonnes pratiques</a></li>
   <li><a href="https://github.com/mathalea/mathalea/wiki/ToDo">ToDo</a></li>
   <li><a href="https://github.com/mathalea/mathalea/wiki/Comptes-rendus">Comptes rendus</a></li>
+  <li><a href="https://github.com/mathalea/mathalea/wiki/Évolutions-du-référentiel">Référentiel (évolutions à prévoir)</a></li>
 </ul>
