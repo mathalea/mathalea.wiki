@@ -1,3 +1,13 @@
+### Évolutions du moteur pour le rendu LaTeX et du préambule
+
+- Remplacer le `\newpage` avant la correction par un `\clearpage`
+
+
+### Améliorations du code LaTeX des exercices
+
+- À quoi sert le `mathscr` des exercices 1-E12, 1-E12-1, 1-E12-2 ?
+
+
 ### Liste des exercices manquants par rapport au [référentiel](https://coopmaths.fr/referentiel)
 
 * 4C10 : effectuer des produits et des quotients de nombres relatifs
