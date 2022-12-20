@@ -90,4 +90,5 @@ a.isNaN                   // renvoie true si a n'est pas un nombre (Not a Number
 #### Bonus
 ``` js
 pi = Decimal.acos(-1)
+a.toNumber()              // convertit a en number primitif
 ```
