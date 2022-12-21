@@ -10,7 +10,7 @@ Et pour la visualiser, il suffit de lancer `pnpm run doc:show` dans un terminal.
 
 Vous pouvez faire les deux actions en une ligne en lançant `pnpm run doc show` (sans les deux points).
 
-Lorsqu'on lance `pnpm run buid:doc`, les fichiers `base.json`, `mathalea2d.json`, `mathaleaInstrumEnPoche.json` et `tout.json` du dossier `jsdoc/` sont lus.
+Lorsqu'on lance `pnpm run build:doc`, les fichiers `base.json`, `mathalea2d.json`, `mathaleaInstrumEnPoche.json` et `tout.json` du dossier `jsdoc/` sont lus.
 * `base.json` va générer une documentation dans le dossier `documentation/`
     * dont la page d'accueil sera une version html de `src/demarrage.md` ;
     * qui contiendra des versions html des .md de `jsdoc/tutorials/` ;
