@@ -33,6 +33,8 @@
   <li><a href="https://github.com/mathalea/mathalea/wiki/Comportement-différent-suivant-la-version-du-moteur-de-MathALEA">Comment avoir un comportement différent suivant la version de MathALEA ?</a></li>
 </ul>
 
+- [Gérer l'alignement des figures TikZ](https://github.com/mathalea/mathalea/wiki/Alignement-des-figures-TikZ)
+
 ## Pour aller plus loin...
 
 <ul>
