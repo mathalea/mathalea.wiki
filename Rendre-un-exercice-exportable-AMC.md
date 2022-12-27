@@ -21,7 +21,7 @@ MathAlea permet de rendre un exercice utilisable avec AMC (pour [Auto Multiple C
 1. [Configurer le `typeAMC` choisi](#configurer_typeAMC)
     1. [`qcmMono` et `qcmMult`](#qcmMono_qcmMult)
     1. [`AMCOpen`](#AMCOpen)
-    1. [`AMCNum`, `AMCOpenNum`, `AMCOpenNum✖︎2` et `AMCOpenNum✖︎3`](#AMCNum_AMCOpenNum)
+    1. [`AMCNum`, `AMCOpenNum` et `AMCOpenNum✖︎2`](#AMCNum_AMCOpenNum)
     1. [`AMCHybride`](#AMCHybride)
 1. [Plusieurs sorties AMC différentes dans un même exercice](#plusieurs_sorties)
 
@@ -41,7 +41,6 @@ export const amcType = 'typeAMC'
 |[`'AMCNum'`](#AMCNum_AMCOpenNum)|réponse numérique à coder (AMCNumericChoice dans le langage AMC)|**6C10**|
 |[`'AMCOpenNum'`](#AMCNum_AMCOpenNum)|mélange de `'AMCOpen'` et `'AMCNum'`, une question ouverte et une réponse numérique à coder. Octobre 2021 : il est préférable ne plus utiliser `AMCOpenNum` au profit de `AMCHybride`.|**3G30**|
 |[`'AMCOpenNum✖︎2'`](#AMCNum_AMCOpenNum)|identique à `'AMCOpenNum'` avec deux réponses numériques (`reponse` et `reponse2`). Octobre 2021 : il est préférable ne plus utiliser `AMCOpenNum✖︎2` au profit de `AMCHybride`.|**4C21**|
-|[`'AMCOpenNum✖︎3'`](#AMCNum_AMCOpenNum)|identique à `'AMCOpenNum'` avec trois réponses numériques (`reponse`, `reponse2` et `reponse3`). Octobre 2021 : il est préférable ne plus utiliser `AMCOpenNum✖︎3` au profit de `AMCHybride`.|**3L11-1**|
 |[`'AMCHybride'`](#AMCHybride)|utilisation de plusieurs choix (exclusifs ou répétés) parmi `'qcmMono'`, `'qcmMult'`, `'AMCOpen'` et `'AMCNum'` |**2F10-2**|
 
 ## <a id="definir_correction" href="#definir_correction"></a> [2. Définir la correction](#definir_correction)
@@ -111,7 +110,7 @@ L'exemple ci-dessus est pour un exercice ne produisant qu'une seule zone de rép
 |**4G12**|Figures géométriques à juste valider|
 |**6N30-2**|Placement de point à juste valider|
 
-## <a id="AMCNum_AMCOpenNum" href="#AMCNum_AMCOpenNum"></a> [3.3. `AMCNum`, `AMCOpenNum`, `AMCOpenNum✖︎2` et `AMCOpenNum✖︎3`](#AMCNum_AMCOpenNum)
+## <a id="AMCNum_AMCOpenNum" href="#AMCNum_AMCOpenNum"></a> [3.3. `AMCNum`, `AMCOpenNum` et `AMCOpenNum✖︎2`](#AMCNum_AMCOpenNum)
 
 
 ```js
@@ -158,9 +157,7 @@ this.autoCorrection[i] = {
 ```
 `AMCOpenNum✖︎2` contient aussi un attribut `reponse2` au fonctionnement identique à celui de l'attribut `reponse` ci-dessus.
 
-`AMCOpenNum✖︎3` contient aussi des attributs `reponse2` et `reponse3` aux fonctionnements identiques à celui de l'attribut `reponse` ci-dessus.
-
-Les dernières options ajoutées pour `AMCNum` n'ont pas été implémentées pour `AMCOpenNum`, `AMCOpenNum✖︎2` et pour `AMCOpenNum✖︎3` parce que les types `AMCOpenNum`, `AMCOpenNum✖︎2` et `AMCOpenNum✖︎3` sont amenés à disparaître au profit de `AMCHybride`.
+Les dernières options ajoutées pour `AMCNum` n'ont pas été implémentées pour `AMCOpenNum` et pour `AMCOpenNum✖︎2` parce que les types `AMCOpenNum` et `AMCOpenNum✖︎2` sont amenés à disparaître au profit de `AMCHybride`.
 
 
 
