@@ -268,7 +268,7 @@ Pour le type `AMCHybride`, les possibilités étant si nombreuses qu'il ne faut 
 |**4G20-6**|usage de `AMCOpen` et double usage de `AMCNum`|
 |**6G32-1**|usage multiple de `AMCOpen`|
 |**6G22**|usage multiple de `QCMMult`|
-|**3G10-1**|quadruple usage de `AMCNum` + usage de enonceApresNumQuestion et de multicolsApresEnonce|
+|**3G10-1**|sextuple usage de `AMCNum` + usage de enonceApresNumQuestion et de multicolsApresEnonce|
 
 
 
