@@ -172,12 +172,11 @@ this.autoCorrection[i] = {
   enonceAvant: true, //EE : ce champ est facultatif et permet (si false) de supprimer l'énoncé ci-dessus avant la numérotation de chaque question. 
   enonceAvantUneFois: true, //EE : ce champ est facultatif et permet (si true) d'afficher l'énoncé ci-dessus une seule fois avant la numérotation de la première question de l'exercice. Ne fonctionne correctement que si l'option melange est à false.
   enonceCentre: false, //EE : ce champ est facultatif et permet (si true) de centrer le champ 'enonce' ci-dessus.
-  enonceApresNumQuestion: false, //EE : ce champ est facultatif et permet (si true) de mettre le champ 'enonce' à côté du numéro de question (et non avant par défaut).
+  enonceApresNumQuestion: false, // New (12/2022) EE : ce champ est facultatif et permet (si true) de mettre le champ 'enonce' à côté du numéro de question (et non avant par défaut).
   melange: false, //EE : ce champ est facultatif et permet (si false) de ne pas provoquer le mélange des questions.
-  options: { multicols: true, barreseparation:false, multicolsAll:false, avecSymboleMult: false, multicolsApresEnonce: false }, // facultatif. Par défaut, multicols est à false. Ce paramètre provoque un multicolonnage (sur 2 colonnes par défaut) des propositions : pratique quand on met plusieurs AMCNum. !!! Attention, cela ne fonctionne pas, nativement, pour AMCOpen. !!!
+  options: { multicols: true, barreseparation:false, multicolsAll:false, avecSymboleMult: false}, // facultatif. Par défaut, multicols est à false. Ce paramètre provoque un multicolonnage (sur 2 colonnes par défaut) des propositions : pratique quand on met plusieurs AMCNum. !!! Attention, cela ne fonctionne pas, nativement, pour AMCOpen. !!!
   // barreseparation (par défaut à false) permet de mettre une barre de séparation entre les deux colonnes.
   // multicolsAll (par défaut à false) permet le multicolonnage sur 2 colonnes en incluant l'énoncé. multicolsAll annule multicols.
-  // multicolsApresEnonce (par défaut à false) permet le multicolonnage sur 2 colonnes après l'énoncé si enonceApresNumQuestion = true aussi.
   // avecSymboleMult (par défaut à false) permet en cas de QCMMult d'avoir un numéro de question ET le symbole indiquant un choix multiple possible et non unique.
   propositions: [
     {
@@ -188,6 +187,7 @@ this.autoCorrection[i] = {
           statut: true,// true au false pour un QCM
           sanslignes: true, // facultatif. Permet d'enlever les lignes dans AMCOpen.
           feedback: '',
+          multicolsBegin: true,  // New (12/2022) EE : ce champ est facultatif et permet (si true) d'inclure cette question et au moins la suivante dans un multicols. Il est nécessaire d'avoir un _multicolsEnd: true_ sur une question suivante (pas forcément celle juste après).
           reponse: { // utilisé si type = 'AMCNum'
             texte: 'le texte affiché au dessus du formulaire numerique dans AMC', //facultatif
             valeur: nombre, // obligatoire (la réponse numérique à comparer à celle de l'élève). EE : Si une fraction est la réponse, mettre un tableau sous la forme [num,den]
@@ -223,6 +223,7 @@ this.autoCorrection[i] = {
           sanslignes: true, // facultatif. Permet d'enlever les lignes dans AMCOpen.
           pointilles : true, // facultatif. Permet d'enlever les pointilles dans AMCOpen. 
           feedback: '',
+          multicolsEnd: true, // New (12/2022) EE : ce champ est facultatif et permet (si true) d'inclure cette question et au moins la précédente dans un multicols. Il est nécessaire d'avoir un _multicolsBegin: true_ sur une question précédente (pas forcément celle juste avant).
           reponse: { // utilisé si type = 'AMCNum'
             texte: 'le texte affiché au dessus du formulaire numerique dans AMC', //facultatif
             valeur: nombre, // obligatoire (la réponse numérique à comparer à celle de l'élève). EE : Si une fraction est la réponse, mettre un tableau sous la forme [num,den]
@@ -268,7 +269,7 @@ Pour le type `AMCHybride`, les possibilités étant si nombreuses qu'il ne faut 
 |**4G20-6**|usage de `AMCOpen` et double usage de `AMCNum`|
 |**6G32-1**|usage multiple de `AMCOpen`|
 |**6G22**|usage multiple de `QCMMult`|
-|**3G10-1**|sextuple usage de `AMCNum` + usage de enonceApresNumQuestion et de multicolsApresEnonce|
+|**3G10-1**|sextuple usage de `AMCNum` + usage de _enonceApresNumQuestion_ et de _multicolsBegin_/_multicolsEnd_|
 
 
 
