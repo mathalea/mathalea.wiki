@@ -7,7 +7,7 @@ const AB = droite(A, B, '(AB)', 'red')
 2ème possibilité :
 ``` js
 const AB = droite(A, B)
-AB.color = colorLatexOrHTML('red')
+AB.color = colorToLatexOrHTML('red')
 ```
 Par contre, si je fais `AB.color = 'red'` alors boum ! j'ai tout faux !
 
