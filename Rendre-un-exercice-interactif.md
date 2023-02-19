@@ -451,9 +451,31 @@ setReponse(this, i, [a, d]) // S'il y a plusieurs menus déroulants, le troisiè
 
 ## <a id="typeInteractivite_custom" href="#typeInteractivite_custom"></a> [2. 6. `custom`](#typeInteractivite_custom)
 
-Exercices-témoins : **6I12**, **5R11-2**, **6N11-2**, **6N21**, **6N30-2**
+Exercices-témoins : **6I12**, **5R11-2**, **6N11-2**, **6N21**, **6N30-2**, **6D12**
 
 Le type `custom` est réservé aux concepteurs avertis. Il n'a pas de syntaxe particulière et sa programmation est propre à chaque concepteur. Les divers exercices-témoins peuvent témoigner de cette hétérogénéité et donner cours à l'inspiration pour d'autres exercices interactifs.
+
+On commence par ajouter un champ de réponse dans le texte.
+
+```js
+if (this.interactif) {
+        texte += `<div>${texteInteractif} : <span contenteditable="true" id=saisie${i} style="display: inline-block;
+        text-align: center; width: 70px; box-shadow: rgba(0, 0, 0, 0.1) 0px 1px 3px 0px, rgba(0, 0, 0, 0.1) 0px 1px 2px -1px;"></span></div>`
+      }
+```
+
+Le principe ensuite est de créer une fonction en dehors de la boucle qui analysera les réponses.
+
+```js
+this.correctionInteractive = (i) => {
+      // On récupère la saisie à l'aide d'un sélecteur CSS
+      // Il faut s'assurer que numeroExercice est bien un argument de notre fonction qui créé l'exercice
+      const spanSaisie = document.querySelector(`#exercice${numeroExercice} #saisie${i}`)
+      saisie = spanSaisie.innerText
+      // On retourne 'OK' ou 'KO' suivant que la réponse est correcte ou pas
+      return (saisie === reponse[i]) ? 'OK' : 'KO'
+    }
+```
 
 ## <a id="compatibilite_interactivite_AMC" href="#compatibilite_interactivite_AMC"></a> [3. Compatibilité entre l'interactivité et un export AMC](#compatibilite_interactivite_AMC)
 
