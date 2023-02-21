@@ -146,10 +146,11 @@ Par défaut, `resultat` est une valeur numérique (donc sans formatage avec `tex
 
 Le clavier virtuel utilisé par défaut est le clavier collège qui contient toutes les fonctionnalités utiles au collège pour répondre aux questions liées à l'interactif.
 Toutefois, il existe d'autres claviers : 
-* clavier college6eme, pour un usage simplifié pour les 6èmes avec la possibilité de mettre des espaces (dans l'usage des grands nombres),
-* clavier lycee, pour des fonctionnalités supplémentaires et propres au lycée,
-* clavier grectrigo, pour des fonctionnalités propres à la trigonométrie (les fonctions trigonométriques et les lettres grecques),
-* clavier unite, pour obliger l'utilisateur à choisir obligatoirement une unité, en complément de sa réponse numérique.
+* clavier `college6eme`, pour un usage simplifié pour les 6èmes avec la possibilité de mettre des espaces (dans l'usage des grands nombres),
+* clavier `lycee`, pour des fonctionnalités supplémentaires et propres au lycée,
+* clavier `grectrigo`, pour des fonctionnalités propres à la trigonométrie (les fonctions trigonométriques et les lettres grecques),
+* clavier `unite`, pour obliger l'utilisateur à choisir obligatoirement une unité, en complément de sa réponse numérique.
+* clavier `clavierHms` pour saisir des horaires ou des durées 
 
 La description de l'usage de ces claviers virtuels et des options proposées est indiquée ici :
 ```js 
@@ -299,6 +300,27 @@ setReponse(this, i, new Grandeur(resultat, 'cm'), { formatInteractif: 'unites', 
  // Pour utiliser Grandeur, il faudra penser à rajouter dans l'en-tête du fichier : import Grandeur from '../../modules/Grandeur.js'
 ```
 
+- Pour comparer des **durees**, on code, comme dans l'exercice témoin **6D12** : 
+
+```js
+  setReponse(this, i, Hms.fromString(d1), { formatInteractif: 'hms' }) // Où d est de la forme '4h12' ou '4h12min' ou '4h3min55s' ou '3min55'
+  texte += ajouteChampTexteMathLive(this, i, 'clavierHms', { texte: texteInteractif })
+```
+
+Il est possible d'utiliser la classe Hms pour créer des durées et les manipuler : 
+
+```js
+const d = new Hms({minute: 4, second: 72})
+d.normalize () // Mettra au format classique { minute: 5, second: 12 }
+const d2 = Hms.fromString('12min15') // Autre manière de créer une durée à partir d'un texte
+d.add(d2) // Pour additionner les durées
+d.substract(d2) // Pourtrouver l'écart en valeur absolue entre les 2 horaires
+d.toString() // '5 min 12 s'
+d.toString2() // '5 min 12'
+d.toSeconds() // 312
+d.isGreaterThan(d2) // false
+d.isEqual(d2) // false
+```
 
 - Pour comparer un nombre au sein d'un **intervalle**, on code, comme dans l'exercice-témoin **4S11** :
 ``` js
