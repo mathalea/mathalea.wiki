@@ -19,21 +19,37 @@
 
 
 ## FAQ
-
+#### Texte
 <ul>
   <li><a href="https://github.com/mathalea/mathalea/wiki/Comment-formater-le-texte-d'un-exercice-%3F">Comment formater le texte d'un exercice ?</a></li>
+</ul>
+
+#### Nombres
+<ul>
   <li><a href="https://github.com/mathalea/mathalea/wiki/Comment-correctement-afficher-des-nombres-%3F">Comment correctement afficher des nombres ?</a></li>
-  <li><a href="https://github.com/mathalea/mathalea/wiki/Comment-changer-la-couleur-d'un-objet-géométrique-%3F">Comment changer la couleur d'un objet géométrique ?</a></li>
   <li><a href="https://github.com/mathalea/mathalea/wiki/Comment-gérer-des-nombres-décimaux-%3F">Comment gérer des nombres décimaux ?</a></li>
   <li><a href="https://github.com/mathalea/mathalea/wiki/Comment-gérer-des-durées-%3F">Comment gérer des durées ?</a></li>
-  <li><a href="https://github.com/mathalea/mathalea/wiki/Comment-gérer-l'agencement-de-la-page-%3F">Comment gérer l'agencement de la page ?</a></li>
   <li><a href="https://github.com/mathalea/mathalea/wiki/Comment-effectuer-des-opérations-sur-des-expressions-littérales-avec-Mathjs-%3F">Comment effectuer des opérations sur des expressions littérales avec Mathjs ?</a></li>
+</ul>
+
+#### Géométrie
+<ul>
+  <li><a href="https://github.com/mathalea/mathalea/wiki/Comment-changer-la-couleur-d'un-objet-géométrique-%3F">Comment changer la couleur d'un objet géométrique ?</a></li>
+  <li><a href="https://github.com/mathalea/mathalea/wiki/Comment-modifier-la-taille-d'un-objet-géométrique-%3F">Comment modifier la tailler d'un objet géométrique ?</a></li>
+</ul>
+
+#### Mise en page
+<ul>
+  <li><a href="https://github.com/mathalea/mathalea/wiki/Comment-gérer-l'agencement-de-la-page-%3F">Comment gérer l'agencement de la page ?</a></li>
   <li><a href="https://github.com/mathalea/mathalea/wiki/Comment-faire-un-tableau-de-signes-ou-de-variations-%3F">Comment faire un tableau de signes ou de variations ?</a></li>
+  <li><a href="https://github.com/mathalea/mathalea/wiki/Alignement-des-figures-TikZ">Alignement des figures TikZ</a></li>
+</ul>
+
+#### Autres
+<ul>
   <li><a href="https://github.com/mathalea/mathalea/wiki/Je-reviens-après-une-absence-plus-ou-moins-prolongée,-Que-faire">Comment s'y remettre après une longue absence ?</a></li>
   <li><a href="https://github.com/mathalea/mathalea/wiki/Comportement-différent-suivant-la-version-du-moteur-de-MathALEA">Comment avoir un comportement différent suivant la version de MathALEA ?</a></li>
 </ul>
-
-- [Gérer l'alignement des figures TikZ](https://github.com/mathalea/mathalea/wiki/Alignement-des-figures-TikZ)
 
 ## Pour aller plus loin...
 
