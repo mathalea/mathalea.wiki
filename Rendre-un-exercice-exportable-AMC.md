@@ -19,10 +19,10 @@ MathAlea permet de rendre un exercice utilisable avec AMC (pour [Auto Multiple C
 1. [Charger le code nécessaire](#code_necessaire)
 1. [Définir la correction](#definir_correction)
 1. [Configurer le `typeAMC` choisi](#configurer_type)
-    1. [`qcmMono` et `qcmMult`](#qcmMono_qcmMult)
+    1. [`qcmMono` et `qcmMult`](#qcmmono_qcmmult)
     1. [`AMCOpen`](#amcopen)
-    1. [`AMCNum`, `AMCOpenNum` et `AMCOpenNum✖︎2`](#AMCNum_AMCOpenNum)
-    1. [`AMCHybride`](#AMCHybride)
+    1. [`AMCNum`, `AMCOpenNum` et `AMCOpenNum✖︎2`](#amcnum_amcopennum)
+    1. [`AMCHybride`](#amchybride)
 1. [Plusieurs sorties AMC différentes dans un même exercice](#plusieurs_sorties)
 
     
@@ -35,13 +35,13 @@ export const amcType = 'typeAMC'
 ```
 |Choix de `'typeAMC'`|Description de ce choix|Exercices-témoins|
 |-----|-----|-----|
-|[`'qcmMono'`](#qcmMono_qcmMult)|qcm avec une seule bonne réponse|**6C10-2**|
-|[`'qcmMult'`](#qcmMono_qcmMult)|qcm avec possibilité de plusieurs bonnes réponses ou une unique ou bien aucune|**6N43-2**|
+|[`'qcmMono'`](#qcmmono_qcmmult)|qcm avec une seule bonne réponse|**6C10-2**|
+|[`'qcmMult'`](#qcmmono_qcmmult)|qcm avec possibilité de plusieurs bonnes réponses ou une unique ou bien aucune|**6N43-2**|
 |[`'AMCOpen'`](#amcopen)|question ouverte, avec la possibilité d'afficher ou pas le cadre de saisie qui peut être inutile en géométrie.|**6C10-5** et **6G12-1**|
-|[`'AMCNum'`](#AMCNum_AMCOpenNum)|réponse numérique à coder (AMCNumericChoice dans le langage AMC)|**6C10**|
-|[`'AMCOpenNum'`](#AMCNum_AMCOpenNum)|mélange de `'AMCOpen'` et `'AMCNum'`, une question ouverte et une réponse numérique à coder. Octobre 2021 : il est préférable ne plus utiliser `AMCOpenNum` au profit de `AMCHybride`.|**3G30**|
-|[`'AMCOpenNum✖︎2'`](#AMCNum_AMCOpenNum)|identique à `'AMCOpenNum'` avec deux réponses numériques (`reponse` et `reponse2`). Octobre 2021 : il est préférable ne plus utiliser `AMCOpenNum✖︎2` au profit de `AMCHybride`.|**4C21**|
-|[`'AMCHybride'`](#AMCHybride)|utilisation de plusieurs choix (exclusifs ou répétés) parmi `'qcmMono'`, `'qcmMult'`, `'AMCOpen'` et `'AMCNum'` |**2F10-2**|
+|[`'AMCNum'`](#amcnum_amcopennum)|réponse numérique à coder (AMCNumericChoice dans le langage AMC)|**6C10**|
+|[`'AMCOpenNum'`](#amcnum_amcopennum)|mélange de `'AMCOpen'` et `'AMCNum'`, une question ouverte et une réponse numérique à coder. Octobre 2021 : il est préférable ne plus utiliser `AMCOpenNum` au profit de `AMCHybride`.|**3G30**|
+|[`'AMCOpenNum✖︎2'`](#amcnum_amcopennum)|identique à `'AMCOpenNum'` avec deux réponses numériques (`reponse` et `reponse2`). Octobre 2021 : il est préférable ne plus utiliser `AMCOpenNum✖︎2` au profit de `AMCHybride`.|**4C21**|
+|[`'AMCHybride'`](#amchybride)|utilisation de plusieurs choix (exclusifs ou répétés) parmi `'qcmMono'`, `'qcmMult'`, `'AMCOpen'` et `'AMCNum'` |**2F10-2**|
 
 ## <a id="definir_correction" href="#definir_correction"></a> [2. Définir la correction](#definir_correction)
 
@@ -55,7 +55,7 @@ this.autoCorrection = [] // doit contenir un tableau d'objets avec autant d'él�
 
 Il faut adapter `this.autoCorrection` en le configurant selon le type `AMCType` choisi, comme décrit dans les paragraphes ci-dessous.
 
-## <a id="qcmMono_qcmMult" href="#qcmMono_qcmMult"></a> 3.1. [`qcmMono` et `qcmMult`](#qcmMono_qcmMult)
+## <a id="qcmmono_qcmmult" href="#qcmmono_qcmmult"></a> 3.1. [`qcmMono` et `qcmMult`](#qcmmono_qcmmult)
 
 ```js
 this.autoCorrection[i] = {
@@ -103,14 +103,14 @@ this.autoCorrection = [
 ]
 ```
 
-L'exemple ci-dessus est pour un exercice ne produisant qu'une seule zone de réponse, quel que soit le nombre de questions. Pour une zone de réponse par question, il faut utiliser le type [`AMCHybride`](#AMCHybride). 
+L'exemple ci-dessus est pour un exercice ne produisant qu'une seule zone de réponse, quel que soit le nombre de questions. Pour une zone de réponse par question, il faut utiliser le type [`AMCHybride`](#amchybride). 
 
 |Exercice-témoin avec usage de `AMCOpen` spécifique|Façon utilisée|
 |-----|-----|
 |**4G12**|Figures géométriques à juste valider|
 |**6N30-2**|Placement de point à juste valider|
 
-## <a id="AMCNum_AMCOpenNum" href="#AMCNum_AMCOpenNum"></a> [3.3. `AMCNum`, `AMCOpenNum` et `AMCOpenNum✖︎2`](#AMCNum_AMCOpenNum)
+## <a id="amcnum_amcopennum" href="#amcnum_amcopennum"></a> [3.3. `AMCNum`, `AMCOpenNum` et `AMCOpenNum✖︎2`](#amcnum_amcopennum)
 
 
 ```js
@@ -161,7 +161,7 @@ Les dernières options ajoutées pour `AMCNum` n'ont pas été implémentées po
 
 
 
-## <a id="AMCHybride" href="#AMCHybride"></a> [3.4. `AMCHybride`](#AMCHybride)
+## <a id="amchybride" href="#amchybride"></a> [3.4. `AMCHybride`](#amchybride)
 
 
 Dans ce type, chaque question-réponse peut avoir un type différent. Il y a un seul énoncé, une seule correction et plusieurs champs question-réponse (il faudra donc numéroter les questions dans l'énoncé).
