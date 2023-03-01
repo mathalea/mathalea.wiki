@@ -18,7 +18,7 @@ MathAlea permet de rendre un exercice utilisable avec AMC (pour [Auto Multiple C
 
 1. [Charger le code nécessaire](#code_necessaire)
 1. [Définir la correction](#definir_correction)
-1. [Configurer le `typeAMC` choisi](#configurer_typeAMC)
+1. [Configurer le typeAMC choisi](#configurer_typeAMC)
     1. [`qcmMono` et `qcmMult`](#qcmMono_qcmMult)
     1. [`AMCOpen`](#AMCOpen)
     1. [`AMCNum`, `AMCOpenNum` et `AMCOpenNum✖︎2`](#AMCNum_AMCOpenNum)
