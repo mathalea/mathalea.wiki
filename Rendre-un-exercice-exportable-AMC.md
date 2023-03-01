@@ -20,7 +20,7 @@ MathAlea permet de rendre un exercice utilisable avec AMC (pour [Auto Multiple C
 1. [Définir la correction](#definir_correction)
 1. [Configurer le `typeAMC` choisi](#configurer_type)
     1. [`qcmMono` et `qcmMult`](#qcmMono_qcmMult)
-    1. [`AMCOpen`](#AMCOpen)
+    1. [`AMCOpen`](#amcopen)
     1. [`AMCNum`, `AMCOpenNum` et `AMCOpenNum✖︎2`](#AMCNum_AMCOpenNum)
     1. [`AMCHybride`](#AMCHybride)
 1. [Plusieurs sorties AMC différentes dans un même exercice](#plusieurs_sorties)
@@ -37,7 +37,7 @@ export const amcType = 'typeAMC'
 |-----|-----|-----|
 |[`'qcmMono'`](#qcmMono_qcmMult)|qcm avec une seule bonne réponse|**6C10-2**|
 |[`'qcmMult'`](#qcmMono_qcmMult)|qcm avec possibilité de plusieurs bonnes réponses ou une unique ou bien aucune|**6N43-2**|
-|[`'AMCOpen'`](#AMCOpen)|question ouverte, avec la possibilité d'afficher ou pas le cadre de saisie qui peut être inutile en géométrie.|**6C10-5** et **6G12-1**|
+|[`'AMCOpen'`](#amcopen)|question ouverte, avec la possibilité d'afficher ou pas le cadre de saisie qui peut être inutile en géométrie.|**6C10-5** et **6G12-1**|
 |[`'AMCNum'`](#AMCNum_AMCOpenNum)|réponse numérique à coder (AMCNumericChoice dans le langage AMC)|**6C10**|
 |[`'AMCOpenNum'`](#AMCNum_AMCOpenNum)|mélange de `'AMCOpen'` et `'AMCNum'`, une question ouverte et une réponse numérique à coder. Octobre 2021 : il est préférable ne plus utiliser `AMCOpenNum` au profit de `AMCHybride`.|**3G30**|
 |[`'AMCOpenNum✖︎2'`](#AMCNum_AMCOpenNum)|identique à `'AMCOpenNum'` avec deux réponses numériques (`reponse` et `reponse2`). Octobre 2021 : il est préférable ne plus utiliser `AMCOpenNum✖︎2` au profit de `AMCHybride`.|**4C21**|
@@ -83,7 +83,7 @@ this.autoCorrection[i] = {
 ```
 
 
-## <a id="AMCOpen" href="#AMCOpen"></a> [3.2.`AMCOpen`](#AMCOpen)
+## <a id="amcopen" href="#amcopen"></a> [3.2.`AMCOpen`](#amcopen)
 
 ```js
 this.autoCorrection = [
