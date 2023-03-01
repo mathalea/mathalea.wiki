@@ -199,6 +199,7 @@ this.autoCorrection[i] = {
               exposantNbChiffres: 0, // facultatif (présence de x10^ pour AMC si >0 c'est le nombre de chiffres pour l'exposant). Si la réponse est une puissance, exposantNbChiffres est le nombre de chiffres sur lequel on veut que AMC code l'exposant. Si cette valeur est trop petite ou absente, elle sera automatiquement adaptée pour être la valeur la plus adéquate.
               exposantSigne: false, // (présence d'une case + ou - pour l'exposant précédent)
               approx: 0, // (0 = valeur exacte attendue, sinon valeur de tolérance (voir explication détaillée dans type AMCNum))
+              aussiCorrect: reponsebis, // EE : ce champ est facultatif et permet de proposer une seconde réponse correcte.
               vertical : false, // facultatif. Si true, les cases à cocher seront positionnées verticalement
               nbCols : 4, // Ne fonctionne que si vertical est true. Indique le nb de colonnes dans lesquelles seront positionnées les cases à cocher.
               vhead : 'descriptif#1', // Ne fonctionne que si vertical est true. A commenter (ou supprimer) si vertical est false. Permet d'écrire au-dessus de la colonne de chaque série de cases à cocher un texte.
@@ -235,6 +236,7 @@ this.autoCorrection[i] = {
               exposantNbChiffres: 0, // facultatif (présence de x10^ pour AMC si >0 c'est le nombre de chiffres pour l'exposant). Si la réponse est une puissance, exposantNbChiffres est le nombre de chiffres sur lequel on veut que AMC code l'exposant. Si cette valeur est trop petite ou absente, elle sera automatiquement adaptée pour être la valeur la plus adéquate.
               exposantSigne: false, // (présence d'une case + ou - pour l'exposant précédent)
               approx: 0, // (0 = valeur exacte attendue, sinon valeur de tolérance (voir explication détaillée dans type AMCNum))
+              aussiCorrect: reponsebis, // EE : ce champ est facultatif et permet de proposer une seconde réponse correcte.
               vertical : false, // facultatif. Si true, les cases à cocher seront positionnées verticalement
               nbCols : 4, // Ne fonctionne que si vertical est true. Indique le nb de colonnes dans lesquelles seront positionnées les cases à cocher.
               vhead : 'descriptif#1', // Ne fonctionne que si vertical est true. A commenter (ou supprimer) si vertical est false. Permet d'écrire au-dessus de la colonne de chaque série de cases à cocher un texte.
