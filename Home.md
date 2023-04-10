@@ -1,3 +1,10 @@
+# À partir d'avril 2023, ce dépôt est momentanément en pause. La nouvelle version est disponible sur https://github.com/mathalea/mathaleaV3/.
+
+
+***
+
+
+
 La documentation de MathALÉA est séparée en deux parties :
 * vous êtes actuellement dans la partie qui comporte différents tutoriels écrits par la communauté et conçus pour vous aider à développer des exercices sur MathALÉA ;
 * il y en a une autre générée automatiquement à partir des commentaires du code (JSCode) qui détaille les différentes classes et fonctions existantes :        
