@@ -267,7 +267,6 @@ Pour le type `AMCHybride`, les possibilités étant si nombreuses qu'il ne faut 
 |Exercices-témoins avec `AMCHybride`|TypeAMC utilisés|
 |-----|-----|
 |**6C11-1**|double usage de `AMCNum`|
-|**3A14**|triple usage de `AMCNum`|
 |**6N23-1**|quadruple usage de `AMCNum`|
 |**6C10**|usage simple de `AMCOpen` et usage simple de `AMCNum`|
 |**4G20-6**|usage de `AMCOpen` et double usage de `AMCNum`|
