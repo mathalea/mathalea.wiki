@@ -268,6 +268,7 @@ Pour le type `AMCHybride`, les possibilités étant si nombreuses qu'il ne faut 
 |-----|-----|
 |**6C11-1**|double usage de `AMCNum`|
 |**6N23-1**|quadruple usage de `AMCNum`|
+|**3S14**|usage unique, double ou triple de `AMCNum` selon les valeurs d'un paramètre|
 |**6C10**|usage simple de `AMCOpen` et usage simple de `AMCNum`|
 |**4G20-6**|usage de `AMCOpen` et double usage de `AMCNum`|
 |**6G32-1**|usage multiple de `AMCOpen`|
