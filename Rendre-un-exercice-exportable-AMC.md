@@ -175,7 +175,7 @@ this.autoCorrection[i] = {
   enonceCentre: false, //EE : ce champ est facultatif et permet (si true) de centrer le champ 'enonce' ci-dessus.
   enonceApresNumQuestion: false, // New (12/2022) EE : ce champ est facultatif et permet (si true) de mettre le champ 'enonce' à côté du numéro de question (et non avant par défaut). Ne fonctionne (pour l'instant) que si la première question est AMCNum (pas de besoin autre pour l'instant).
   melange: false, //EE : ce champ est facultatif et permet (si false) de ne pas provoquer le mélange des questions.
-  options: { multicols: true, barreseparation:false, multicolsAll:false, avecSymboleMult: false,, numerotationEnonce: false}, // facultatif.
+  options: { multicols: true, barreseparation:false, multicolsAll:false, avecSymboleMult: false, numerotationEnonce: false}, // facultatif.
   // multicols (par défaut à false) provoque un multicolonnage (sur 2 colonnes par défaut) des propositions : pratique quand on met plusieurs AMCNum. !!! Attention, cela ne fonctionne pas, nativement, pour AMCOpen. !!!
   // barreseparation (par défaut à false) permet de mettre une barre de séparation entre les deux colonnes.
   // multicolsAll (par défaut à false) permet le multicolonnage sur 2 colonnes en incluant l'énoncé. multicolsAll annule multicols.
