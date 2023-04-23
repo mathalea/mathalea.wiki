@@ -89,6 +89,7 @@ this.autoCorrection[i] = {
 this.autoCorrection = [
   { 
     enonce: 'ici la question est posée',
+    numQuestionVisible : true, // En AMCHybride, permet de ne pas afficher le numéro de la question
     propositions: [
       { 
         texte: 'Ce qui apparaitra sur le corrigé',
