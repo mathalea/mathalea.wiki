@@ -1,4 +1,4 @@
-# À partir d'avril 2023, ce dépôt est momentanément en pause. La nouvelle version est disponible sur https://github.com/mathalea/mathaleaV3/.
+# À partir d'avril 2023, ce dépôt n'est plus mis à jour. La nouvelle version est disponible sur https://forge.aeif.fr/coopmaths/mathalea.
 
 
 ***
